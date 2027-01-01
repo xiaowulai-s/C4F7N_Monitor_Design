@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+  <storageModule moduleId="org.eclipse.cdt.core.settings">
+    <cconfiguration id="com.st.stm32cube.ide.mcu.gnuarm.config.elf.debug">
+      <storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.st.stm32cube.ide.mcu.gnuarm.config.elf.debug" moduleId="org.eclipse.cdt.core.settings" name="Debug">
+        <externalSettings/>
+        <extensions>
+          <extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+          <extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+          <extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+          <extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+        </extensions>
+      </storageModule>
+      <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+        <configuration artifactExtension="elf" artifactName="${ProjName}" buildProperties="" cleanCommand="rm -rf" description="" id="com.st.stm32cube.ide.mcu.gnuarm.config.elf.debug" name="Debug" parent="org.eclipse.cdt.build.core.emptycfg">
+          <folderInfo id="com.st.stm32cube.ide.mcu.gnuarm.config.elf.debug.folder" name="/" resourcePath="">
+            <toolChain id="com.st.stm32cube.ide.mcu.gnuarm.toolchain" name="MCU ARM GCC" superClass="org.eclipse.cdt.build.core.prefbase.toolchain" unusedChildren="">
+              <option id="gcc.optimize.option.level" name="Optimization Level" superClass="gnu.c.compiler.option.optimization.level" value="gnu.c.optimization.level.size" valueType="enumerated"/>
+              <targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.ELF" id="com.st.stm32cube.ide.mcu.gnuarm.targetplatform" isAbstract="false" osList="all" superClass="org.eclipse.cdt.build.core.prefbase.targetPlatform"/>
+              <builder buildPath="${workspace_loc:/STM32F407_C4F7N}/Debug" id="com.st.stm32cube.ide.mcu.gnuarm.builder" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="Gnu Make Builder" parallelBuildOn="true" parallelizationNumber="optimal" superClass="org.eclipse.cdt.build.core.settings.default.builder"/>
+              <tool id="gnu.c.compiler" name="GCC C Compiler" superClass="gnu.c.compiler">
+                <option defaultValue="-finput-charset=GBK -fexec-charset=GBK" id="gnu.c.compiler.option.misc.other" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-finput-charset=GBK -fexec-charset=GBK" valueType="string"/>
+                <option defaultValue="gnu.c.compiler.exe.debug.none" id="gnu.c.compiler.option.debug.level" name="Debug Level" superClass="gnu.c.compiler.option.debug.level" valueType="enumerated"/>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                  <listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/Core/Inc}&quot;"/>
+                  <listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/BSP/Inc}&quot;"/>
+                  <listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/App/Inc}&quot;"/>
+                </option>
+                <inputType id="gnu.c.compiler.input.c" name="C Source" superClass="gnu.c.compiler.input.c"/>
+              </tool>
+              <tool id="gnu.assembler" name="GCC Assembler" superClass="gnu.assembler">
+                <inputType id="cdt.managedbuild.tool.gnu.assembler.input" name="Assembly" superClass="cdt.managedbuild.tool.gnu.assembler.input"/>
+              </tool>
+              <tool id="gnu.c.linker" name="GCC C Linker" superClass="gnu.c.linker">
+                <option defaultValue="" id="gnu.c.linker.option.scriptfile" name="Script file (-T)" superClass="gnu.c.linker.option.scriptfile" value="STM32F407ZGTx_FLASH.ld" valueType="string"/>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.linker.option.libs" name="Libraries (-l)" superClass="gnu.c.linker.option.libs" valueType="libs"/>
+              </tool>
+            </toolChain>
+          </folderInfo>
+          <sourceEntries>
+            <entry excluding="Startup_Keil|Tests_PC|docs|tools|drawings" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+          </sourceEntries>
+        </configuration>
+      </storageModule>
+      <storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+    </cconfiguration>
+  </storageModule>
+  <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+    <project id="STM32F407_C4F7N.null.12345" name="STM32F407_C4F7N"/>
+  </storageModule>
+</cproject>

@@ -1,0 +1,34 @@
+# Normalize text files to LF in repo and on checkout to keep cross-platform builds reproducible.
+# (Prevents CRLF breaking GNU ld linker scripts, Makefile, and .sh scripts; GBK encoding of C/H is unaffected.)
+* text=auto eol=lf
+
+*.c text eol=lf
+*.h text eol=lf
+*.s text eol=lf
+*.ld text eol=lf
+*.sct text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+Makefile text eol=lf
+*.mk text eol=lf
+
+# Windows batch files keep CRLF
+*.bat text eol=crlf
+
+# Project files
+*.uvprojx text eol=lf
+*.project text eol=lf
+*.cproject text eol=lf
+*.xml text eol=lf
+*.svg text eol=lf
+*.dxf text eol=lf
+*.hex text eol=lf
+*.map text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Binary assets never convert line endings
+*.png binary
+*.zip binary
+*.axf binary

@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect x="0" y="0" width="420" height="297" fill="#ffffff"/>
+<line x1="3.000" y1="3.000" x2="417.000" y2="3.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="417.000" y1="3.000" x2="417.000" y2="294.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="417.000" y1="294.000" x2="3.000" y2="294.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="3.000" y1="294.000" x2="3.000" y2="3.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="20.000" y1="10.000" x2="412.000" y2="10.000" stroke="#111111" stroke-width="0.700" stroke-linecap="square"/>
+<line x1="412.000" y1="10.000" x2="412.000" y2="289.000" stroke="#111111" stroke-width="0.700" stroke-linecap="square"/>
+<line x1="412.000" y1="289.000" x2="20.000" y2="289.000" stroke="#111111" stroke-width="0.700" stroke-linecap="square"/>
+<line x1="20.000" y1="289.000" x2="20.000" y2="10.000" stroke="#111111" stroke-width="0.700" stroke-linecap="square"/>
+<text x="44.500" y="8.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.60" text-anchor="middle" fill="#111111">1</text>
+<text x="93.500" y="8.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.60" text-anchor="middle" fill="#111111">2</text>
+<line x1="69.000" y1="3.000" x2="69.000" y2="10.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="69.000" y1="289.000" x2="69.000" y2="294.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<text x="142.500" y="8.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.60" text-anchor="middle" fill="#111111">3</text>
+<line x1="118.000" y1="3.000" x2="118.000" y2="10.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="118.000" y1="289.000" x2="118.000" y2="294.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<text x="191.500" y="8.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.60" text-anchor="middle" fill="#111111">4</text>
+<line x1="167.000" y1="3.000" x2="167.000" y2="10.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="167.000" y1="289.000" x2="167.000" y2="294.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<text x="240.500" y="8.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.60" text-anchor="middle" fill="#111111">5</text>
+<line x1="216.000" y1="3.000" x2="216.000" y2="10.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="216.000" y1="289.000" x2="216.000" y2="294.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<text x="289.500" y="8.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.60" text-anchor="middle" fill="#111111">6</text>
+<line x1="265.000" y1="3.000" x2="265.000" y2="10.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="265.000" y1="289.000" x2="265.000" y2="294.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<text x="338.500" y="8.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.60" text-anchor="middle" fill="#111111">7</text>
+<line x1="314.000" y1="3.000" x2="314.000" y2="10.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="314.000" y1="289.000" x2="314.000" y2="294.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<text x="387.500" y="8.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.60" text-anchor="middle" fill="#111111">8</text>
+<line x1="363.000" y1="3.000" x2="363.000" y2="10.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="363.000" y1="289.000" x2="363.000" y2="294.000" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<text x="11.500" y="45.875" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.80" text-anchor="middle" fill="#111111">A</text>
+<text x="11.500" y="115.625" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.80" text-anchor="middle" fill="#111111">B</text>
+<line x1="3.000" y1="79.750" x2="20.000" y2="79.750" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<text x="11.500" y="185.375" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.80" text-anchor="middle" fill="#111111">C</text>
+<line x1="3.000" y1="149.500" x2="20.000" y2="149.500" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<text x="11.500" y="255.125" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.80" text-anchor="middle" fill="#111111">D</text>
+<line x1="3.000" y1="219.250" x2="20.000" y2="219.250" stroke="#111111" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="222.000" y1="266.000" x2="412.000" y2="266.000" stroke="#111111" stroke-width="0.500" stroke-linecap="square"/>
+<line x1="412.000" y1="266.000" x2="412.000" y2="289.000" stroke="#111111" stroke-width="0.500" stroke-linecap="square"/>
+<line x1="412.000" y1="289.000" x2="222.000" y2="289.000" stroke="#111111" stroke-width="0.500" stroke-linecap="square"/>
+<line x1="222.000" y1="289.000" x2="222.000" y2="266.000" stroke="#111111" stroke-width="0.500" stroke-linecap="square"/>
+<line x1="222.000" y1="273.000" x2="412.000" y2="273.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="222.000" y1="281.000" x2="412.000" y2="281.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="340.000" y1="266.000" x2="340.000" y2="289.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="374.000" y1="273.000" x2="374.000" y2="281.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<text x="225.000" y="271.100" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.40" text-anchor="start" fill="#111111" font-weight="bold">全氟异丁腈(C4F7N)泄漏报警监控系统</text>
+<text x="225.000" y="278.600" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.60" text-anchor="start" fill="#111111" font-weight="bold">风机二次控制回路原理图（1# 风机组，2#～4# 相同）</text>
+<text x="225.000" y="286.400" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.60" text-anchor="start" fill="#111111">设计: WorkBuddy   校对: ____   审核: ____</text>
+<text x="343.000" y="271.100" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.40" text-anchor="start" fill="#111111">图号 Dwg No.:</text>
+<text x="343.000" y="278.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.10" text-anchor="start" fill="#111111" font-weight="bold">C4F7N-EL-02</text>
+<text x="377.000" y="271.100" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.30" text-anchor="start" fill="#111111">比例 Scale</text>
+<text x="377.000" y="278.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.90" text-anchor="start" fill="#111111">1:1 (A3)</text>
+<text x="343.000" y="286.400" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="start" fill="#111111">日期: 2027-01-01</text>
+<text x="377.000" y="286.400" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="start" fill="#111111">第1页/共2页</text>
+<text x="216.000" y="17.000" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="4.60" text-anchor="middle" fill="#111111" font-weight="bold">风机二次控制回路原理图（1# 风机组，2#～4# 回路相同）</text>
+<line x1="30.000" y1="26.000" x2="30.000" y2="224.000" stroke="#111111" stroke-width="0.800" stroke-linecap="square"/>
+<text x="30.000" y="23.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.80" text-anchor="middle" fill="#111111">L (AC220V)</text>
+<line x1="398.000" y1="26.000" x2="398.000" y2="224.000" stroke="#111111" stroke-width="0.800" stroke-linecap="square"/>
+<text x="398.000" y="23.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.80" text-anchor="middle" fill="#111111">N (AC220V)</text>
+<line x1="30.000" y1="34.000" x2="45.000" y2="34.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="45.000" y1="34.000" x2="63.000" y2="34.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="48.500" y1="31.600" x2="59.500" y2="31.600" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="59.500" y1="31.600" x2="59.500" y2="36.400" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="59.500" y1="36.400" x2="48.500" y2="36.400" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="48.500" y1="36.400" x2="48.500" y2="31.600" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="48.500" y1="34.000" x2="59.500" y2="34.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<text x="54.000" y="29.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.90" text-anchor="middle" fill="#111111" font-weight="bold">FU1</text>
+<text x="54.000" y="40.000" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.40" text-anchor="middle" fill="#444444">2A</text>
+<line x1="63.000" y1="34.000" x2="80.000" y2="34.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="80.000" y1="34.000" x2="86.000" y2="34.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="86.000" y1="31.500" x2="86.000" y2="36.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="92.000" y1="31.500" x2="92.000" y2="36.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="92.000" y1="34.000" x2="98.000" y2="34.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="86.000" y1="34.000" x2="92.000" y2="34.000" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="88.200" y1="31.800" x2="89.800" y2="36.200" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<line x1="84.800" y1="30.000" x2="93.200" y2="30.000" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<line x1="89.000" y1="30.000" x2="89.000" y2="31.100" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="84.000" y1="27.800" x2="94.000" y2="27.800" stroke="#111111" stroke-width="0.800" stroke-linecap="square"/>
+<line x1="89.000" y1="27.800" x2="89.000" y2="30.000" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="89.000" y="24.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">SB0 急停</text>
+<text x="89.000" y="40.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">11-12 NC</text>
+<line x1="98.000" y1="34.000" x2="115.000" y2="34.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="115.000" y1="34.000" x2="121.000" y2="34.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="121.000" y1="31.500" x2="121.000" y2="36.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="127.000" y1="31.500" x2="127.000" y2="36.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="127.000" y1="34.000" x2="133.000" y2="34.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="121.000" y1="34.000" x2="127.000" y2="34.000" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="123.200" y1="31.800" x2="124.800" y2="36.200" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="124.000" y="28.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">FR1 热继</text>
+<text x="124.000" y="40.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">95-96 NC</text>
+<line x1="133.000" y1="34.000" x2="150.000" y2="34.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="150.000" y1="34.000" x2="150.000" y2="224.000" stroke="#111111" stroke-width="0.700" stroke-linecap="square"/>
+<circle cx="150.000" cy="34.000" r="0.850" fill="#111111" stroke="#111111" stroke-width="0.200"/>
+<text x="150.000" y="229.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.20" text-anchor="middle" fill="#111111">L'</text>
+<text x="90.000" y="58.000" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.80" text-anchor="middle" fill="#444444">公共保护后母线 L'</text>
+<line x1="150.000" y1="62.000" x2="163.000" y2="62.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="163.000" y1="62.000" x2="169.000" y2="62.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="169.000" y1="59.500" x2="169.000" y2="64.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="175.000" y1="59.500" x2="175.000" y2="64.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="175.000" y1="62.000" x2="181.000" y2="62.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="169.000" y1="63.600" x2="174.000" y2="60.600" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="172.000" y="56.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">SA (手动)</text>
+<text x="172.000" y="68.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">13-14</text>
+<line x1="181.000" y1="62.000" x2="194.000" y2="62.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="194.000" y1="62.000" x2="200.000" y2="62.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="200.000" y1="59.500" x2="200.000" y2="64.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="206.000" y1="59.500" x2="206.000" y2="64.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="206.000" y1="62.000" x2="212.000" y2="62.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="200.000" y1="62.000" x2="206.000" y2="62.000" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="202.200" y1="59.800" x2="203.800" y2="64.200" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<line x1="198.800" y1="58.000" x2="207.200" y2="58.000" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<line x1="203.000" y1="58.000" x2="203.000" y2="59.100" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<text x="203.000" y="54.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">SB2 停止</text>
+<text x="203.000" y="68.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">21-22 NC</text>
+<line x1="212.000" y1="62.000" x2="220.000" y2="62.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="220.000" y1="62.000" x2="232.000" y2="62.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="232.000" y1="62.000" x2="238.000" y2="62.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="238.000" y1="59.500" x2="238.000" y2="64.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="244.000" y1="59.500" x2="244.000" y2="64.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="244.000" y1="62.000" x2="250.000" y2="62.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="238.000" y1="63.600" x2="243.000" y2="60.600" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<line x1="236.800" y1="58.000" x2="245.200" y2="58.000" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<line x1="241.000" y1="58.000" x2="241.000" y2="59.100" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<text x="241.000" y="54.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">SB1 启动</text>
+<text x="241.000" y="68.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">13-14</text>
+<line x1="250.000" y1="62.000" x2="262.000" y2="62.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="220.000" y1="62.000" x2="220.000" y2="78.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="220.000" y1="78.000" x2="232.000" y2="78.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="232.000" y1="78.000" x2="238.000" y2="78.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="238.000" y1="75.500" x2="238.000" y2="80.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="244.000" y1="75.500" x2="244.000" y2="80.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="244.000" y1="78.000" x2="250.000" y2="78.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="238.000" y1="79.600" x2="243.000" y2="76.600" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="241.000" y="84.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">KM1自锁 13-14</text>
+<line x1="250.000" y1="78.000" x2="262.000" y2="78.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="262.000" y1="62.000" x2="262.000" y2="78.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="262.000" y1="62.000" x2="338.000" y2="62.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="338.000" y1="62.000" x2="342.500" y2="62.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="342.500" y1="57.800" x2="357.500" y2="57.800" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<line x1="357.500" y1="57.800" x2="357.500" y2="66.200" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<line x1="357.500" y1="66.200" x2="342.500" y2="66.200" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<line x1="342.500" y1="66.200" x2="342.500" y2="57.800" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="350.000" y="63.150" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.40" text-anchor="middle" fill="#111111" font-weight="bold">KM1</text>
+<line x1="357.500" y1="62.000" x2="362.000" y2="62.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<text x="350.000" y="69.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.30" text-anchor="middle" fill="#444444">A1-A2 / AC220V</text>
+<line x1="362.000" y1="62.000" x2="398.000" y2="62.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="150.000" y1="104.000" x2="163.000" y2="104.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="163.000" y1="104.000" x2="169.000" y2="104.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="169.000" y1="101.500" x2="169.000" y2="106.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="175.000" y1="101.500" x2="175.000" y2="106.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="175.000" y1="104.000" x2="181.000" y2="104.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="169.000" y1="105.600" x2="174.000" y2="102.600" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="172.000" y="98.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">SA (自动)</text>
+<text x="172.000" y="110.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">23-24</text>
+<line x1="181.000" y1="104.000" x2="214.000" y2="104.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="214.000" y1="104.000" x2="220.000" y2="104.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="220.000" y1="101.500" x2="220.000" y2="106.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="226.000" y1="101.500" x2="226.000" y2="106.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="226.000" y1="104.000" x2="232.000" y2="104.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="220.000" y1="105.600" x2="225.000" y2="102.600" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="223.000" y="98.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">KA 主控启动</text>
+<text x="223.000" y="110.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">无源干接点 NO</text>
+<line x1="232.000" y1="104.000" x2="278.000" y2="104.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="278.000" y1="62.000" x2="278.000" y2="136.000" stroke="#1a3f8b" stroke-width="0.350" stroke-linecap="square"/>
+<circle cx="278.000" cy="62.000" r="0.850" fill="#111111" stroke="#111111" stroke-width="0.200"/>
+<circle cx="278.000" cy="104.000" r="0.850" fill="#111111" stroke="#111111" stroke-width="0.200"/>
+<text x="283.000" y="96.000" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.40" text-anchor="start" fill="#1a3f8b">自动支路汇合</text>
+<line x1="150.000" y1="136.000" x2="163.000" y2="136.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="163.000" y1="136.000" x2="169.000" y2="136.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="169.000" y1="133.500" x2="169.000" y2="138.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="175.000" y1="133.500" x2="175.000" y2="138.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="175.000" y1="136.000" x2="181.000" y2="136.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="169.000" y1="137.600" x2="174.000" y2="134.600" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="172.000" y="130.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">SA (自动)</text>
+<text x="172.000" y="142.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">33-34</text>
+<line x1="181.000" y1="136.000" x2="214.000" y2="136.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<line x1="214.000" y1="136.000" x2="220.000" y2="136.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="220.000" y1="133.500" x2="220.000" y2="138.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="226.000" y1="133.500" x2="226.000" y2="138.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="226.000" y1="136.000" x2="232.000" y2="136.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="220.000" y1="136.000" x2="226.000" y2="136.000" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="222.200" y1="133.800" x2="223.800" y2="138.200" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<line x1="212.000" y1="128.500" x2="214.200" y2="128.500" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="215.600" y1="128.500" x2="217.800" y2="128.500" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="219.200" y1="128.500" x2="221.400" y2="128.500" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="222.800" y1="128.500" x2="225.000" y2="128.500" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="226.400" y1="128.500" x2="228.600" y2="128.500" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="230.000" y1="128.500" x2="232.200" y2="128.500" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="233.600" y1="128.500" x2="234.000" y2="128.500" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="234.000" y1="128.500" x2="234.000" y2="130.700" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="234.000" y1="132.100" x2="234.000" y2="134.300" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="234.000" y1="135.700" x2="234.000" y2="137.900" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="234.000" y1="139.300" x2="234.000" y2="141.500" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="234.000" y1="142.900" x2="234.000" y2="145.100" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="234.000" y1="146.000" x2="231.800" y2="146.000" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="230.400" y1="146.000" x2="228.200" y2="146.000" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="226.800" y1="146.000" x2="224.600" y2="146.000" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="223.200" y1="146.000" x2="221.000" y2="146.000" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="219.600" y1="146.000" x2="217.400" y2="146.000" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="216.000" y1="146.000" x2="213.800" y2="146.000" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="212.400" y1="146.000" x2="212.000" y2="146.000" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="212.000" y1="146.000" x2="212.000" y2="143.800" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="212.000" y1="142.400" x2="212.000" y2="140.200" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="212.000" y1="138.800" x2="212.000" y2="136.600" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="212.000" y1="135.200" x2="212.000" y2="133.000" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<line x1="212.000" y1="131.600" x2="212.000" y2="129.400" stroke="#444444" stroke-width="0.250" stroke-linecap="square"/>
+<text x="223.000" y="130.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">KA_FS 安全</text>
+<text x="223.000" y="142.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">11-12 NC</text>
+<line x1="232.000" y1="136.000" x2="278.000" y2="136.000" stroke="#111111" stroke-width="0.350" stroke-linecap="square"/>
+<circle cx="278.000" cy="136.000" r="0.850" fill="#111111" stroke="#111111" stroke-width="0.200"/>
+<text x="236.000" y="150.000" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.40" text-anchor="start" fill="#b02020">失电/断线/报警时闭合</text>
+<line x1="150.000" y1="162.000" x2="206.000" y2="162.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="206.000" y1="162.000" x2="212.000" y2="162.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="212.000" y1="159.500" x2="212.000" y2="164.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="218.000" y1="159.500" x2="218.000" y2="164.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="218.000" y1="162.000" x2="224.000" y2="162.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="212.000" y1="163.600" x2="217.000" y2="160.600" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="215.000" y="156.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">KM1</text>
+<text x="215.000" y="168.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">43-44</text>
+<line x1="224.000" y1="162.000" x2="261.000" y2="162.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="261.000" y1="162.000" x2="265.800" y2="162.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<circle cx="270.000" cy="162.000" r="4.200" fill="none" stroke="#111111" stroke-width="0.350"/>
+<line x1="267.200" y1="159.200" x2="272.800" y2="164.800" stroke="#111111" stroke-width="0.280" stroke-linecap="square"/>
+<line x1="267.200" y1="164.800" x2="272.800" y2="159.200" stroke="#111111" stroke-width="0.280" stroke-linecap="square"/>
+<line x1="274.200" y1="162.000" x2="279.000" y2="162.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<text x="270.000" y="156.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">HR</text>
+<text x="270.000" y="169.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#111111">红色运行灯</text>
+<line x1="279.000" y1="162.000" x2="398.000" y2="162.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="150.000" y1="182.000" x2="206.000" y2="182.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="206.000" y1="182.000" x2="212.000" y2="182.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="212.000" y1="179.500" x2="212.000" y2="184.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="218.000" y1="179.500" x2="218.000" y2="184.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="218.000" y1="182.000" x2="224.000" y2="182.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="212.000" y1="182.000" x2="218.000" y2="182.000" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="214.200" y1="179.800" x2="215.800" y2="184.200" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="215.000" y="176.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">KM1</text>
+<text x="215.000" y="188.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">21-22 NC</text>
+<line x1="224.000" y1="182.000" x2="261.000" y2="182.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="261.000" y1="182.000" x2="265.800" y2="182.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<circle cx="270.000" cy="182.000" r="4.200" fill="none" stroke="#111111" stroke-width="0.350"/>
+<line x1="267.200" y1="179.200" x2="272.800" y2="184.800" stroke="#111111" stroke-width="0.280" stroke-linecap="square"/>
+<line x1="267.200" y1="184.800" x2="272.800" y2="179.200" stroke="#111111" stroke-width="0.280" stroke-linecap="square"/>
+<line x1="274.200" y1="182.000" x2="279.000" y2="182.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<text x="270.000" y="176.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">HG</text>
+<text x="270.000" y="189.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#111111">绿色停止灯</text>
+<line x1="279.000" y1="182.000" x2="398.000" y2="182.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="150.000" y1="203.000" x2="191.000" y2="203.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="191.000" y1="203.000" x2="197.000" y2="203.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="197.000" y1="200.500" x2="197.000" y2="205.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="203.000" y1="200.500" x2="203.000" y2="205.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="203.000" y1="203.000" x2="209.000" y2="203.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="197.000" y1="204.600" x2="202.000" y2="201.600" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="200.000" y="197.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">FR1 故障</text>
+<text x="200.000" y="209.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">97-98</text>
+<line x1="209.000" y1="203.000" x2="234.000" y2="203.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="235.000" y1="203.000" x2="239.800" y2="203.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<circle cx="244.000" cy="203.000" r="4.200" fill="none" stroke="#111111" stroke-width="0.350"/>
+<line x1="241.200" y1="200.200" x2="246.800" y2="205.800" stroke="#111111" stroke-width="0.280" stroke-linecap="square"/>
+<line x1="241.200" y1="205.800" x2="246.800" y2="200.200" stroke="#111111" stroke-width="0.280" stroke-linecap="square"/>
+<line x1="248.200" y1="203.000" x2="253.000" y2="203.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<text x="244.000" y="197.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">HY</text>
+<text x="244.000" y="210.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#111111">黄色故障灯</text>
+<line x1="253.000" y1="203.000" x2="398.000" y2="203.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="230.000" y1="203.000" x2="230.000" y2="216.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<circle cx="230.000" cy="203.000" r="0.850" fill="#111111" stroke="#111111" stroke-width="0.200"/>
+<line x1="230.000" y1="216.000" x2="261.000" y2="216.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="261.000" y1="216.000" x2="265.500" y2="216.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<circle cx="270.000" cy="216.000" r="4.500" fill="none" stroke="#111111" stroke-width="0.350"/>
+<text x="270.000" y="217.150" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.50" text-anchor="middle" fill="#111111" font-weight="bold">B</text>
+<line x1="274.500" y1="216.000" x2="279.000" y2="216.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<text x="270.000" y="209.800" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">HA</text>
+<line x1="279.000" y1="216.000" x2="310.000" y2="216.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="310.000" y1="216.000" x2="310.000" y2="203.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<circle cx="310.000" cy="203.000" r="0.850" fill="#111111" stroke="#111111" stroke-width="0.200"/>
+<line x1="25.000" y1="94.000" x2="146.000" y2="94.000" stroke="#444444" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="146.000" y1="94.000" x2="146.000" y2="223.000" stroke="#444444" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="146.000" y1="223.000" x2="25.000" y2="223.000" stroke="#444444" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="25.000" y1="223.000" x2="25.000" y2="94.000" stroke="#444444" stroke-width="0.300" stroke-linecap="square"/>
+<text x="85.500" y="101.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.20" text-anchor="middle" fill="#111111" font-weight="bold">技术说明 NOTES</text>
+<text x="28.000" y="108.000" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">1. SA为LW5D-16凸轮万能转换开关(手动/停止/自动)，</text>
+<text x="28.000" y="112.100" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">   配6组独立触点：13-14手动、23-24与33-34自动、</text>
+<text x="28.000" y="116.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">   43-44手动位反馈、53-54自动位反馈(至XT2)。</text>
+<text x="28.000" y="120.300" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">2. SB1/SB2为非自锁按钮，SB0为自锁蘑菇急停钮。</text>
+<text x="28.000" y="124.400" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">3. KM1自锁回路仅在SA手动支路内(汇合点左侧)，</text>
+<text x="28.000" y="128.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">   自动回路停止命令发出后KM1不会因自锁而保持。</text>
+<text x="28.000" y="132.600" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">4. KA_FS为4PDT中间继电器(MY4N-GS DC24V)，装于</text>
+<text x="28.000" y="136.700" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">   风机箱内，常态由主控DO4干接点接通其DC24V线</text>
+<text x="28.000" y="140.800" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">   圈电源吸合(NC断开)。报警、主控死机/断电或连</text>
+<text x="28.000" y="144.900" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">   线断开时KA_FS释放，11-12闭合自动启动风机。</text>
+<text x="28.000" y="149.000" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">5. KA(KA1～KA4)装于主控箱，其无源干接点引至本</text>
+<text x="28.000" y="153.100" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">   箱自动启动回路(分别对应主控DO5～DO8)。</text>
+<text x="28.000" y="157.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">6. 每台KM线圈并RC吸收器(0.1uF+100Ω/630V)。</text>
+<text x="28.000" y="161.300" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">7. SB2瞬时停止仅在手动档有效；持续停止应置SA</text>
+<text x="28.000" y="165.400" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="start" fill="#111111">   停止档或拍急停SB0，严禁报警时人为停排风。</text>
+<line x1="25.000" y1="232.000" x2="397.000" y2="232.000" stroke="#1a3f8b" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="397.000" y1="232.000" x2="397.000" y2="261.000" stroke="#1a3f8b" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="397.000" y1="261.000" x2="25.000" y2="261.000" stroke="#1a3f8b" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="25.000" y1="261.000" x2="25.000" y2="232.000" stroke="#1a3f8b" stroke-width="0.300" stroke-linecap="square"/>
+<text x="28.000" y="237.600" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.75" text-anchor="start" fill="#1a3f8b">送主控无源干接点反馈区（引至 XT2 端子排，接主控 DC24V 光耦 DI，严禁接入任何 AC220V 强电！）</text>
+<circle cx="48.000" cy="249.000" r="1.300" fill="none" stroke="#111111" stroke-width="0.300"/>
+<circle cx="84.000" cy="249.000" r="1.300" fill="none" stroke="#111111" stroke-width="0.300"/>
+<line x1="49.300" y1="249.000" x2="57.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="57.000" y1="249.000" x2="63.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="63.000" y1="246.500" x2="63.000" y2="251.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="69.000" y1="246.500" x2="69.000" y2="251.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="69.000" y1="249.000" x2="75.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="63.000" y1="250.600" x2="68.000" y2="247.600" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="66.000" y="243.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">KM1</text>
+<text x="66.000" y="255.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">53-54</text>
+<line x1="75.000" y1="249.000" x2="82.700" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<text x="66.000" y="258.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="middle" fill="#111111">XT2:1~2 运行(→DI11)</text>
+<circle cx="137.000" cy="249.000" r="1.300" fill="none" stroke="#111111" stroke-width="0.300"/>
+<circle cx="173.000" cy="249.000" r="1.300" fill="none" stroke="#111111" stroke-width="0.300"/>
+<line x1="138.300" y1="249.000" x2="146.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="146.000" y1="249.000" x2="152.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="152.000" y1="246.500" x2="152.000" y2="251.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="158.000" y1="246.500" x2="158.000" y2="251.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="158.000" y1="249.000" x2="164.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="152.000" y1="250.600" x2="157.000" y2="247.600" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="155.000" y="243.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">FR1</text>
+<text x="155.000" y="255.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">97-98*</text>
+<line x1="164.000" y1="249.000" x2="171.700" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<text x="155.000" y="258.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="middle" fill="#111111">XT2:3~4 故障(→DI12)</text>
+<circle cx="226.000" cy="249.000" r="1.300" fill="none" stroke="#111111" stroke-width="0.300"/>
+<circle cx="262.000" cy="249.000" r="1.300" fill="none" stroke="#111111" stroke-width="0.300"/>
+<line x1="227.300" y1="249.000" x2="235.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="235.000" y1="249.000" x2="241.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="241.000" y1="246.500" x2="241.000" y2="251.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="247.000" y1="246.500" x2="247.000" y2="251.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="247.000" y1="249.000" x2="253.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="241.000" y1="250.600" x2="246.000" y2="247.600" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="244.000" y="243.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">SA</text>
+<text x="244.000" y="255.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">53-54</text>
+<line x1="253.000" y1="249.000" x2="260.700" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<text x="244.000" y="258.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="middle" fill="#111111">XT2:5~6 自动位(→DI9)</text>
+<circle cx="315.000" cy="249.000" r="1.300" fill="none" stroke="#111111" stroke-width="0.300"/>
+<circle cx="351.000" cy="249.000" r="1.300" fill="none" stroke="#111111" stroke-width="0.300"/>
+<line x1="316.300" y1="249.000" x2="324.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="324.000" y1="249.000" x2="330.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="330.000" y1="246.500" x2="330.000" y2="251.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="336.000" y1="246.500" x2="336.000" y2="251.500" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="336.000" y1="249.000" x2="342.000" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<line x1="330.000" y1="249.000" x2="336.000" y2="249.000" stroke="#111111" stroke-width="0.450" stroke-linecap="square"/>
+<line x1="332.200" y1="246.800" x2="333.800" y2="251.200" stroke="#111111" stroke-width="0.400" stroke-linecap="square"/>
+<text x="333.000" y="243.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="3.00" text-anchor="middle" fill="#111111" font-weight="bold">SB0</text>
+<text x="333.000" y="255.200" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.50" text-anchor="middle" fill="#444444">21-22</text>
+<line x1="342.000" y1="249.000" x2="349.700" y2="249.000" stroke="#111111" stroke-width="0.300" stroke-linecap="square"/>
+<text x="333.000" y="258.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.45" text-anchor="middle" fill="#111111">XT2:7~8 急停(→DI6)</text>
+<text x="26.000" y="270.000" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.80" text-anchor="start" fill="#111111" font-weight="bold">补充说明：</text>
+<text x="26.000" y="276.000" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.35" text-anchor="start" fill="#111111">① 接触器 KM 辅助触点不够用时装顶部辅助触点模块 LADN22C（2NO+2NC），分开供电/指示/反馈触点。</text>
+<text x="26.000" y="281.500" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.35" text-anchor="start" fill="#111111">② 反馈区端子 XT2 只接无源触点两端，另一端由主控提供隔离 DC24V 电源，严禁引入 AC220V。</text>
+<text x="26.000" y="287.000" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="2.35" text-anchor="start" fill="#111111">③ SA自动位53-54→XT2:5~6(DI9)、手动位43-44→XT2:9~10(DI10)，两路都接才能准确判别三档。</text>
+</svg>
