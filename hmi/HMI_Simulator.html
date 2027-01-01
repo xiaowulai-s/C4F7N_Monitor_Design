@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全氟异丁腈泄漏报警监控系统 — HMI 三页组态模拟器</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+  body {
+    background: #20262e; color: #263238;
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    min-height: 100vh; display: flex; flex-wrap: wrap; align-items: flex-start;
+    justify-content: center; gap: 20px; padding: 18px;
+  }
+  .panel-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .bezel {
+    background: #11161c; padding: 16px; border-radius: 12px;
+    box-shadow: 0 10px 32px rgba(0,0,0,.45), inset 0 0 0 2px #313b47;
+  }
+  .screen-holder { width: 800px; height: 480px; position: relative; overflow: hidden; border-radius: 4px; background: #EEF2F6; }
+  .screen {
+    position: absolute; left: 0; top: 0; width: 800px; height: 480px;
+    transform-origin: 0 0; background: #EEF2F6; overflow: hidden;
+  }
+  .w { position: absolute; }
+  .topbar { background: #1B3A5C; color: #fff; display: flex; align-items: center; }
+  .title-main { font-size: 22px; font-weight: 700; }
+  .title-sub { font-size: 14px; color: #BFD7F2; }
+  .user-badge {
+    background: #2C5B8C; color: #fff; border-radius: 4px; font-size: 13px;
+    display: flex; align-items: center; justify-content: center; cursor: pointer;
+  }
+  .banner { display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; letter-spacing: .3px; }
+  .b-red { background: #D93025; color: #fff; }
+  .b-amber { background: #F9AB00; color: #212121; }
+  .b-blue { background: #1A73E8; color: #fff; }
+  .b-ok { background: #E6F4EA; color: #137333; }
+  .flash { animation: bl 1s infinite; }
+  @keyframes bl { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  .mute-tag {
+    background: #E8710A; color: #fff; font-size: 11px; border-radius: 3px;
+    display: none; align-items: center; justify-content: center; font-weight: 700;
+  }
+  .card {
+    background: #fff; border: 1px solid #CFD8DC; border-radius: 6px;
+  }
+  .card-title { font-size: 12px; font-weight: 700; color: #263238; }
+  .pill { border-radius: 4px; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .gas-lbl { font-size: 11px; color: #5F6368; }
+  .ppm-val { font-size: 26px; font-weight: 700; line-height: 38px; }
+  .o2-val { font-size: 16px; font-weight: 700; }
+  .lamp-dot { width: 14px; height: 14px; border-radius: 50%; display: inline-block; background: #B0BEC5; vertical-align: middle; border: 1px solid #90A4AE; }
+  .lamp-r { background: #E53935; border-color: #B71C1C; box-shadow: 0 0 5px rgba(229,57,53,.6); }
+  .lamp-y { background: #FDD835; border-color: #F9A825; }
+  .lamp-g { background: #43A047; border-color: #2E7D32; }
+  .nav-btn {
+    border: none; border-radius: 5px; background: #37474F; color: #CFD8DC;
+    font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit;
+  }
+  .nav-btn.active { background: #1A73E8; color: #fff; }
+  .bottombar { background: #263238; }
+  .stat-chip {
+    border-radius: 4px; font-size: 11px; font-weight: 700; display: flex;
+    align-items: center; justify-content: center; background: #B0BEC5; color: #fff;
+  }
+  .fan-sa { font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; border-radius: 4px; color: #fff; }
+  .act-btn {
+    border: none; border-radius: 6px; color: #fff; font-size: 16px; font-weight: 700;
+    cursor: pointer; font-family: inherit; display: flex; align-items: center;
+    justify-content: center; text-align: center; line-height: 1.3;
+  }
+  .act-btn:active { transform: translateY(1px); filter: brightness(.92); }
+  .gbox { background: #fff; border: 1px solid #CFD8DC; border-radius: 6px; }
+  .gbox-hd { background: #E8EFF7; color: #1B3A5C; font-size: 13px; font-weight: 700; display: flex; align-items: center; padding-left: 10px; border-radius: 5px 5px 0 0; }
+  .num-in {
+    border: 1px solid #90A4AE; border-radius: 4px; background: #FAFCFF;
+    font-size: 13px; font-weight: 700; text-align: center; color: #0D47A1; font-family: inherit;
+  }
+  .num-in.dirty { border-color: #F9AB00; background: #FFFDE7; color: #B26A00; }
+  .tog-btn { border: none; border-radius: 4px; color: #fff; font-size: 12px; font-weight: 700; cursor: pointer; font-family: inherit; }
+  .toast {
+    position: absolute; left: 150px; top: 190px; width: 500px; z-index: 50;
+    background: rgba(33,33,33,.94); color: #fff; border-radius: 8px; padding: 18px 22px;
+    display: none; box-shadow: 0 8px 24px rgba(0,0,0,.35); text-align: center;
+  }
+  .toast h3 { font-size: 17px; margin-bottom: 8px; color: #FFD54F; }
+  .toast p { font-size: 14px; line-height: 1.5; margin-bottom: 14px; }
+  .modal { position: absolute; inset: 0; background: rgba(0,0,0,.45); z-index: 60; display: none; align-items: center; justify-content: center; }
+  .modal-box { background: #fff; width: 360px; border-radius: 8px; padding: 20px; text-align: center; box-shadow: 0 10px 28px rgba(0,0,0,.3); }
+  .modal-box h3 { font-size: 17px; color: #1B3A5C; margin-bottom: 12px; }
+  .modal-box input { width: 180px; height: 34px; font-size: 16px; text-align: center; border: 1px solid #90A4AE; border-radius: 4px; letter-spacing: 3px; margin-bottom: 10px; }
+  .modal-box .mrow { display: flex; gap: 12px; justify-content: center; margin-top: 8px; }
+  .mbtn { border: none; border-radius: 4px; padding: 8px 22px; font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; color: #fff; background: #1A73E8; }
+  .mbtn.gray { background: #78909C; }
+
+  .sim-console {
+    width: 360px; background: #2b3440; color: #ECEFF1; border-radius: 10px; padding: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.35); font-size: 13px;
+  }
+  .sim-console h2 { font-size: 16px; color: #90CAF9; margin-bottom: 4px; font-weight: 600; }
+  .sim-console .note { font-size: 12px; color: #B0BEC5; margin-bottom: 12px; line-height: 1.5; }
+  .sim-group { background: #222a34; border-radius: 6px; padding: 10px; margin-bottom: 10px; }
+  .sim-group h3 { font-size: 13px; color: #FFD54F; margin-bottom: 8px; font-weight: 600; }
+  .scen-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .sbtn { border: 1px solid #455A64; background: #37474F; color: #ECEFF1; padding: 7px 6px; border-radius: 4px; font-size: 12px; cursor: pointer; font-family: inherit; }
+  .sbtn:hover { background: #455A64; }
+  .sbtn.danger { border-color: #EF5350; color: #FFCDD2; }
+  .sbtn.ok { border-color: #66BB6A; color: #C8E6C9; }
+  .slider-row { margin: 6px 0; }
+  .slider-row label { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 2px; color: #CFD8DC; }
+  .slider-row input[type=range] { width: 100%; }
+  .reg-table { width: 100%; border-collapse: collapse; font-size: 11px; font-family: Consolas, monospace; }
+  .reg-table td { border-bottom: 1px solid #33414f; padding: 3px 4px; color: #CFD8DC; }
+  .reg-table td:last-child { color: #80DEEA; text-align: right; }
+  .links { font-size: 12px; color: #90A4AE; text-align: center; }
+  .links b { color: #CFD8DC; }
+</style>
+</head>
+<body>
+  <div class="panel-wrap">
+    <div class="bezel">
+      <div class="screen-holder" id="holder">
+        <div class="screen" id="screen">
+          <div class="w topbar" style="left:0;top:0;width:800px;height:52px;">
+            <div class="w title-main" style="left:16px;top:10px;width:420px;height:32px;">全氟异丁腈泄漏报警监控系统</div>
+            <div class="w title-sub" style="left:450px;top:16px;width:200px;height:24px;">Modbus-RTU 主站 · 站号1</div>
+            <div class="w user-badge" id="userBadge" style="left:650px;top:12px;width:134px;height:28px;" title="点击切换登录/注销维护员权限">操作员</div>
+          </div>
+          <div class="w banner b-ok" id="banner" style="left:0;top:52px;width:800px;height:36px;">系统正常 · 室内气体浓度处于安全范围</div>
+          <div class="w mute-tag" id="muteTag" style="left:680px;top:58px;width:110px;height:24px;">已消音·灯不灭</div>
+
+          <div id="page1" class="page">
+            <div id="probeCards"></div>
+            <div class="w" style="left:14px;top:392px;width:772px;height:26px;background:#E0E6ED;border-radius:4px;"></div>
+            <div class="w" id="personTxt" style="left:22px;top:395px;width:150px;height:20px;font-size:12px;font-weight:700;">室内人数：0 人</div>
+            <div class="w stat-chip" id="chip5" style="left:190px;top:395px;width:108px;height:20px;">人员感应有效</div>
+            <div class="w stat-chip" id="chip8" style="left:304px;top:395px;width:108px;height:20px;">检修闭锁中</div>
+            <div class="w stat-chip" id="chip10" style="left:418px;top:395px;width:108px;height:20px;">探头离线故障</div>
+            <div class="w stat-chip" id="chip9" style="left:532px;top:395px;width:108px;height:20px;">急停/断线</div>
+            <div class="w stat-chip" id="chip14" style="left:646px;top:395px;width:108px;height:20px;">语音播报中</div>
+          </div>
+
+          <div id="page2" class="page" style="display:none;">
+            <div id="fanCards"></div>
+            <div class="w" style="left:14px;top:296px;width:780px;height:34px;background:#FFF8E1;border:1px solid #E0C060;border-radius:4px;"></div>
+            <div class="w" id="ventProtectTxt" style="left:24px;top:302px;width:500px;height:22px;font-size:12px;color:#5D4037;">当前排风回路处于安全监视状态</div>
+            <div class="w" id="lastCmdTxt" style="left:530px;top:302px;width:254px;height:22px;font-size:12px;font-weight:700;text-align:right;color:#546E7A;">上次命令：—</div>
+            <button class="w act-btn" style="left:14px;top:338px;width:146px;height:68px;background:#1E8E3E;" onclick="hmiCmd(1)">远程强制排风</button>
+            <button class="w act-btn" style="left:172px;top:338px;width:146px;height:68px;background:#C5221F;" onclick="confirmStopFans()">停止远程排风</button>
+            <button class="w act-btn" style="left:330px;top:338px;width:146px;height:68px;background:#546E7A;" onclick="hmiCmd(3)">语音消音</button>
+            <button class="w act-btn" style="left:488px;top:338px;width:146px;height:68px;background:#1E88E5;" onclick="hmiCmd(5)">取消消音</button>
+            <button class="w act-btn" style="left:646px;top:338px;width:146px;height:68px;background:#757575;" onclick="hmiCmd(4)">人数清零</button>
+          </div>
+
+          <div id="page3" class="page" style="display:none;">
+            <div class="w gbox" style="left:12px;top:94px;width:252px;height:192px;">
+              <div class="w gbox-hd" style="left:0;top:0;width:250px;height:26px;">C₄F₇N 阈值参数 (ppm)</div>
+              <div id="pCol1"></div>
+            </div>
+            <div class="w gbox" style="left:276px;top:94px;width:252px;height:192px;">
+              <div class="w gbox-hd" style="left:0;top:0;width:250px;height:26px;">O₂ 阈值参数（单位 0.1%）</div>
+              <div id="pCol2"></div>
+            </div>
+            <div class="w gbox" style="left:540px;top:94px;width:252px;height:192px;">
+              <div class="w gbox-hd" style="left:0;top:0;width:250px;height:26px;">运行与延时参数</div>
+              <div id="pCol3"></div>
+            </div>
+
+            <div class="w" style="left:12px;top:292px;width:780px;height:30px;background:#FFF8E1;border:1px solid #E0C060;border-radius:4px;font-size:11px;display:flex;align-items:center;padding-left:10px;color:#5D4037;">
+              <span style="width:520px;">氧气值放大 10 倍填写（如 19.5% 输入 195）；先暂存，点“保存并生效”后永久写入 Flash。</span>
+              <span class="w" id="fwVerTxt" style="left:524px;top:6px;width:246px;height:18px;text-align:right;color:#78909C;">固件版本：读取中</span>
+            </div>
+
+            <button class="w tog-btn" id="tog30E" style="left:12px;top:330px;width:180px;height:46px;" onclick="togParam(0x030E)"></button>
+            <button class="w tog-btn" id="tog30F" style="left:200px;top:330px;width:180px;height:46px;" onclick="togParam(0x030F)"></button>
+            <button class="w tog-btn" id="tog310" style="left:388px;top:330px;width:180px;height:46px;" onclick="togParam(0x0310)"></button>
+            <button class="w act-btn" style="left:580px;top:330px;width:212px;height:46px;background:#1B3A5C;" onclick="saveParamsFlow()">保存并生效</button>
+
+            <div class="w" id="saveStatusTxt" style="left:12px;top:392px;width:556px;height:24px;font-size:12px;font-weight:700;color:#37474F;">提示：修改参数后需点击右侧“保存并生效”</div>
+            <button class="w act-btn" style="left:580px;top:386px;width:212px;height:32px;background:#B0BEC5;color:#263238;font-size:13px;" onclick="discardParams()">放弃修改(恢复参数)</button>
+          </div>
+
+          <div class="w bottombar" style="left:0;top:424px;width:800px;height:56px;">
+            <button class="w nav-btn active" id="nav1" style="left:24px;top:8px;width:170px;height:40px;" onclick="switchPage(1)">1 主监控</button>
+            <button class="w nav-btn" id="nav2" style="left:214px;top:8px;width:170px;height:40px;" onclick="switchPage(2)">2 风机控制</button>
+            <button class="w nav-btn" id="nav3" style="left:404px;top:8px;width:170px;height:40px;" onclick="requestPage3()">3 参数设置</button>
+            <div class="w" id="kaBadge" style="left:594px;top:8px;width:182px;height:40px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;background:#2E7D32;border-radius:5px;">排风回路：待机监视中</div>
+          </div>
+
+          <div class="toast" id="toast">
+            <h3 id="toastTitle">操作提示</h3>
+            <p id="toastBody"></p>
+            <button class="mbtn" onclick="hideToast()">我知道了</button>
+          </div>
+
+          <div class="modal" id="loginModal">
+            <div class="modal-box">
+              <h3 id="modalTitle">维护员权限验证</h3>
+              <div style="font-size:13px;color:#666;margin-bottom:10px;">演示密码：<b>13579</b>（投运后由业主修改）</div>
+              <input type="password" id="pwdInput" placeholder="输入密码" maxlength="8"><br>
+              <div style="font-size:12px;color:#D93025;height:18px;" id="pwdErr"></div>
+              <div class="mrow">
+                <button class="mbtn gray" onclick="closeModal()">取消</button>
+                <button class="mbtn" onclick="submitPwd()">确认</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="links">上方触摸屏画面为 <b>800×480</b> 真实尺寸坐标，与《HMI_Screen_Config_Guide.md》逐像素对应</div>
+  </div>
+
+  <div class="sim-console">
+    <h2>工程仿真调试台（模拟探头/现场环境）</h2>
+    <div class="note">本面板模拟现场探头、旋钮与开关的物理输入，<b>不是触摸屏画面内容</b>。所有屏上显示与按钮均通过模拟的 Modbus 寄存器地址读写通信。</div>
+
+    <div class="sim-group">
+      <h3>一键工况注入</h3>
+      <div class="scen-grid">
+        <button class="sbtn ok" onclick="simScenario('normal')">恢复正常环境</button>
+        <button class="sbtn" onclick="simScenario('enter')">人员进入门口</button>
+        <button class="sbtn danger" onclick="simScenario('l1')">C₄F₇N一级泄漏(400ppm)</button>
+        <button class="sbtn danger" onclick="simScenario('l2o2')">O₂严重缺氧(17.5%)</button>
+        <button class="sbtn" onclick="simScenario('off1')">探头2断线故障</button>
+        <button class="sbtn danger" onclick="simScenario('estop')">急停拍下/断线</button>
+        <button class="sbtn" onclick="simScenario('sa_man')">风机1旋钮拨手动</button>
+        <button class="sbtn" onclick="simScenario('sa_auto')">风机1恢复自动档</button>
+        <button class="sbtn" onclick="simScenario('reset_estop')">急停旋回复位</button>
+        <button class="sbtn" onclick="simScenario('leave')">模拟人员离开</button>
+      </div>
+    </div>
+
+    <div class="sim-group">
+      <h3>1号探头气体浓度手调（探头1 / Bus0-1）</h3>
+      <div class="slider-row">
+        <label><span>C₄F₇N 浓度</span><span id="slPpmVal">5 ppm</span></label>
+        <input type="range" id="slPpm" min="0" max="1000" value="5" oninput="simSlide('ppm', this.value)">
+      </div>
+      <div class="slider-row">
+        <label><span>O₂ 浓度</span><span id="slO2Val">20.9 %</span></label>
+        <input type="range" id="slO2" min="15" max="23" step="0.1" value="20.9" oninput="simSlide('o2', this.value)">
+      </div>
+      <div class="slider-row">
+        <label><span>仿真时间倍速（演示延时/吹扫用）</span><span id="spdVal">1×</span></label>
+        <input type="range" id="slSpd" min="1" max="60" step="1" value="1" oninput="simCore.simSpeed = Number(this.value); document.getElementById('spdVal').innerText = this.value + '×';">
+      </div>
+    </div>
+
+    <div class="sim-group">
+      <h3>内部寄存器实时监视（Modbus 数据源）</h3>
+      <table class="reg-table">
+        <tr><td>0x0100 状态字</td><td id="mon0100">0</td></tr>
+        <tr><td>0x0105 主状态机</td><td id="mon0105">0 (正常)</td></tr>
+        <tr><td>0x0107 命令结果</td><td id="mon0107">0</td></tr>
+        <tr><td>0x0300 暂存/生效一级值</td><td id="mon0300">150</td></tr>
+        <tr><td>0x031F 提交魔法字</td><td id="mon031F">—</td></tr>
+      </table>
+    </div>
+
+    <div class="sim-group">
+      <h3>语音播报 / 系统事件日志（最新 8 条）</h3>
+      <div id="simLog" style="font-size:11px;line-height:1.55;color:#A5D6A7;height:150px;overflow:hidden;"></div>
+    </div>
+  </div>
+
+<script>
+// SIM_CORE_START
+const REG_INFO = {
+  PARAM_STAGE_BASE: 0x0300,
+  PARAM_STAGE_COUNT: 19,
+  PARAM_COMMIT_REG: 0x031F,
+  PARAM_COMMIT_MAGIC: 0x5A5A,
+  CMD_BASE: 0x0200
+};
+const DEFAULT_PARAMS = [150,300,120,3,60,195,180,198,3,60,900,600,45,10,1,0,0,2,60];
+
+function createSim() {
+  const st = {
+    nowMs: 0,
+    simSpeed: 1,
+    regs: new Uint16Array(1024),
+    probes: [],
+    fans: [],
+    params: DEFAULT_PARAMS.slice(),
+    pending: DEFAULT_PARAMS.slice(),
+    pendingDirty: false,
+    sysState: 0,
+    remoteVentOn: false,
+    voiceMuted: false,
+    personCount: 0,
+    mmwavePresent: 0,
+    maintLock: 0,
+    estopFault: 0,
+    acLoss: 0,
+    lastCmdResult: 0,
+    flashBusyUntilMs: 0,
+    preventStartMs: -1,
+    powerOnEndMs: 60000,
+    blowdownEndMs: -1,
+    overTime: [],
+    recTimeSec: 0,
+    logs: [],
+    voiceBusyUntilMs: 0,
+    lastVoiceMs: -100000
+  };
+  for (let i = 0; i < 16; i++) {
+    st.probes.push({ enabled: i < 6, ppm: 5, o2: 20.9, temp: 25.0, offline: false, warmupUntilMs: 0, online: i < 6 ? 0 : 3 });
+  }
+  for (let i = 0; i < 4; i++) {
+    st.fans.push({ manPos: 0, autoPos: 1, stopPos: 0, cmdOn: 0, kmRun: 0, frFault: 0, startFail: 0, cmdSinceMs: -1, runHours: 120 + i * 37 });
+  }
+  st.logs.push({ t: '00:00', msg: '上电自检：进入 60s 预吹扫（KA_FS 释放，全风机排风）' });
+  syncRegs(st);
+  return st;
+}
+
+function f32ToRegs(v) {
+  const buf = new ArrayBuffer(4);
+  new DataView(buf).setFloat32(0, v, false);
+  const dv = new DataView(buf);
+  return [dv.getUint16(0, false), dv.getUint16(2, false)];
+}
+
+function isProtectedVentActive(st) {
+  const faultVent = anyEnabledProbeFault(st) && st.params[14] === 1;
+  return st.sysState === 3 || st.sysState === 4 || st.sysState === 2 ||
+         st.nowMs < st.powerOnEndMs || faultVent;
+}
+
+function anyEnabledProbeFault(st) {
+  return st.probes.some(p => p.enabled && p.online === 1);
+}
+
+function syncRegs(st) {
+  let alarmBm = 0, faultBm = 0, offBm = 0, anyL1 = false, anyL2 = false, anyAlmCh = false, calDue = 0;
+  for (let i = 0; i < 16; i++) {
+    const p = st.probes[i];
+    const base = i * 8;
+    const [h1, l1] = f32ToRegs(p.ppm), [h2, l2] = f32ToRegs(p.o2);
+    st.regs[base] = h1; st.regs[base+1] = l1;
+    st.regs[base+2] = h2; st.regs[base+3] = l2;
+    st.regs[base+4] = 0;
+    st.regs[base+5] = p.enabled ? p.online : 3;
+    st.regs[base+6] = Math.round(p.temp * 10) & 0xFFFF;
+    st.regs[base+7] = p.online;
+    if (p.enabled) {
+      if (p.online === 1 || p.offline) faultBm |= (1 << i);
+      if (p.online === 1) offBm |= (1 << i);
+      if (p.ppm >= st.params[0] || p.o2 <= st.params[5]/10) { alarmBm |= (1 << i); anyAlmCh = true; }
+    }
+  }
+  const fanAnyFault = st.fans.some(f => f.frFault || f.startFail);
+  const saWarn = st.sysState >= 3 && st.fans.some(f => !f.autoPos);
+  const anyFault = anyEnabledProbeFault(st) || fanAnyFault || st.estopFault || st.acLoss || saWarn;
+  const anyL1Real = st.sysState === 3, anyL2Real = st.sysState === 4;
+  let sw = 0;
+  if (anyL1Real) sw |= (1 << 0);
+  if (anyL2Real) sw |= (1 << 1);
+  if (anyFault) sw |= (1 << 2);
+  if (st.sysState === 1) sw |= (1 << 3);
+  if (st.sysState === 2) sw |= (1 << 4);
+  if (st.personCount > 0 || st.mmwavePresent) sw |= (1 << 5);
+  if (st.acLoss) sw |= (1 << 6);
+  if (st.maintLock) sw |= (1 << 8);
+  if (st.estopFault) sw |= (1 << 9);
+  if (offBm) sw |= (1 << 10);
+  if (saWarn) sw |= (1 << 11);
+  if (st.remoteVentOn) sw |= (1 << 12);
+  if (st.voiceMuted) sw |= (1 << 13);
+  if (st.nowMs < st.voiceBusyUntilMs) sw |= (1 << 14);
+  if (calDue) sw |= (1 << 15);
+  st.regs[0x0100] = sw;
+  st.regs[0x0101] = alarmBm;
+  st.regs[0x0102] = faultBm;
+  st.regs[0x0103] = st.personCount;
+  st.regs[0x0104] = st.mmwavePresent;
+  st.regs[0x0105] = st.sysState;
+  st.regs[0x0106] = (1 << 8) | 0;
+  st.regs[0x0107] = st.lastCmdResult;
+
+  for (let i = 0; i < 4; i++) {
+    const f = st.fans[i];
+    let w = 0;
+    if (f.cmdOn) w |= 1;
+    if (f.kmRun) w |= 2;
+    if (f.frFault) w |= 4;
+    if (f.manPos) w |= 8;
+    if (f.autoPos) w |= 16;
+    if (f.stopPos) w |= 32;
+    if (f.startFail) w |= 64;
+    st.regs[0x0110 + i*2] = w;
+    st.regs[0x0110 + i*2 + 1] = f.runHours & 0xFFFF;
+  }
+}
+
+function pushLog(st, msg, isVoice) {
+  const sec = Math.floor(st.nowMs / 1000);
+  const mm = String(Math.floor(sec / 60) % 100).padStart(2, '0');
+  const ss = String(sec % 60).padStart(2, '0');
+  st.logs.push({ t: mm + ':' + ss, msg: (isVoice ? '[语音播报] ' : '[事件] ') + msg });
+  if (st.logs.length > 60) st.logs.shift();
+  if (isVoice) st.voiceBusyUntilMs = st.nowMs + 6000;
+}
+
+function runCommand(st, cmd) {
+  if (cmd === 1) {
+    st.remoteVentOn = true;
+    st.lastCmdResult = 1;
+    pushLog(st, '远程强制排风启动（4台风机全部投入，KA_FS释放）', false);
+    syncRegs(st);
+    return { ok: true, value: cmd };
+  }
+  if (cmd === 2) {
+    if (isProtectedVentActive(st)) {
+      st.lastCmdResult = 2;
+      syncRegs(st);
+      return { ok: false, ex: 4, msg: '当前处于报警/吹扫/安全保护排风状态，禁止停止风机' };
+    }
+    st.remoteVentOn = false;
+    st.lastCmdResult = 1;
+    pushLog(st, '远程排风已停止（无安全保护排风条件）', false);
+    syncRegs(st);
+    return { ok: true, value: cmd };
+  }
+  if (cmd === 3) {
+    st.voiceMuted = true; st.lastCmdResult = 1;
+    pushLog(st, '已执行语音消音（报警红灯与排风保持运行）', false);
+    syncRegs(st);
+    return { ok: true, value: cmd };
+  }
+  if (cmd === 4) {
+    st.personCount = 0; st.lastCmdResult = 1;
+    pushLog(st, '室内人数计数已清零', false);
+    syncRegs(st);
+    return { ok: true, value: cmd };
+  }
+  if (cmd === 5) {
+    st.voiceMuted = false; st.lastCmdResult = 1;
+    pushLog(st, '取消消音，恢复语音报警提示', false);
+    syncRegs(st);
+    return { ok: true, value: cmd };
+  }
+  st.lastCmdResult = 3;
+  syncRegs(st);
+  return { ok: false, ex: 3, msg: '非法命令字' };
+}
+
+function simWriteHolding(st, addr, value) {
+  if (addr === 0x0200) {
+    const r = runCommand(st, value);
+    r.echo = value;
+    return r;
+  }
+  if (addr === 0x0201) { st.regs[0x0201] = value & 0xFFFF; return { ok: true, value }; }
+  if (addr >= REG_INFO.PARAM_STAGE_BASE && addr < REG_INFO.PARAM_STAGE_BASE + REG_INFO.PARAM_STAGE_COUNT) {
+    st.pending[addr - REG_INFO.PARAM_STAGE_BASE] = value & 0xFFFF;
+    st.pendingDirty = true;
+    return { ok: true, value };
+  }
+  if (addr === REG_INFO.PARAM_COMMIT_REG) {
+    st.regs[addr] = value & 0xFFFF;
+    if (value !== REG_INFO.PARAM_COMMIT_MAGIC) return { ok: false, ex: 3, msg: '参数提交魔法字错误' };
+    if (!st.pendingDirty) return { ok: true, unchanged: true };
+    const p = st.pending;
+    if (!(p[2] < p[0] && p[0] < p[1]) || !(p[6] < p[5] && p[5] < p[7])) {
+      return { ok: false, ex: 3, msg: '交叉阈值/恢复回差关系校验失败，参数拒绝保存' };
+    }
+    st.params = p.slice();
+    st.params[14] = st.params[14] ? 1 : 0;
+    st.pendingDirty = false;
+    st.flashBusyUntilMs = st.nowMs + 1200;
+    pushLog(st, '参数已校验通过并写入 Flash 双备份区（扇区10/11），参数序号已递增', false);
+    syncRegs(st);
+    return { ok: true, value: 0 };
+  }
+  return { ok: false, ex: 2, msg: '该寄存器为只读区域，不可写' };
+}
+
+function simReadHolding(st, addr, count) {
+  const out = [];
+  for (let i = 0; i < count; i++) {
+    const a = addr + i;
+    if (a >= REG_INFO.PARAM_STAGE_BASE && a < REG_INFO.PARAM_STAGE_BASE + REG_INFO.PARAM_STAGE_COUNT) {
+      out.push(st.pending[a - REG_INFO.PARAM_STAGE_BASE]);
+    } else {
+      out.push(st.regs[a] || 0);
+    }
+  }
+  return out;
+}
+
+function simStep(st, realDtMs) {
+  const dtMs = realDtMs * st.simSpeed;
+  st.nowMs += dtMs;
+  const now = st.nowMs;
+  const th1 = st.params[0], th2 = st.params[1], rec = st.params[2];
+  const o1 = st.params[5] / 10, o2th2 = st.params[6] / 10, orec = st.params[7] / 10;
+  const tonSec = st.params[3], toffSec = st.params[4];
+  const dtSec = dtMs / 1000;
+
+  let hardL1 = false, hardL2 = false, aboveSlowL1 = false;
+  for (const p of st.probes) {
+    if (!p.enabled) continue;
+    if (p.offline) { p.online = 1; continue; }
+    if (p.ppm >= 800) { hardL2 = true; }
+    if (p.o2 <= o2th2 || p.ppm >= th2) { hardL2 = true; }
+    if (p.ppm >= th1 || p.o2 <= o1) aboveSlowL1 = true;
+  }
+
+  if (hardL2) {
+    st.overTimeL2 = (st.overTimeL2 || 0) + dtSec;
+    if (st.overTimeL2 >= 1.0 && st.sysState < 4) {
+      st.sysState = 4; st.recTimeSec = 0;
+      pushLog(st, '二级严重报警：浓度严重超标或严重缺氧，人员立即撤离，严禁盲目施救！', !st.voiceMuted);
+    }
+  } else {
+    st.overTimeL2 = 0;
+  }
+
+  if (st.sysState < 4) {
+    if (aboveSlowL1) {
+      st.overTimeL1 = (st.overTimeL1 || 0) + dtSec;
+      if (st.overTimeL1 >= tonSec && st.sysState < 3) {
+        st.sysState = 3; st.recTimeSec = 0;
+        pushLog(st, '一级报警：C₄F₇N 浓度超标或氧气偏低，事故风机已联动启动！', !st.voiceMuted);
+      }
+    } else {
+      st.overTimeL1 = 0;
+    }
+  }
+
+  const allBelowRec = st.probes.every(p => !p.enabled || p.offline || (p.ppm < rec && p.o2 > orec));
+  if ((st.sysState === 3 || st.sysState === 4) && allBelowRec && !anyEnabledProbeFault(st)) {
+    st.recTimeSec += dtSec;
+    if (st.recTimeSec >= toffSec) {
+      st.sysState = 2;
+      st.blowdownEndMs = now + st.params[11] * 1000;
+      st.recTimeSec = 0;
+      pushLog(st, '报警浓度已恢复并持续确认，进入吹扫阶段（保持事故排风，红灯可熄）', !st.voiceMuted);
+    }
+  } else {
+    st.recTimeSec = 0;
+  }
+
+  if (st.sysState === 2 && now >= st.blowdownEndMs) {
+    st.sysState = (st.personCount > 0 && !st.maintLock) ? 1 : 0;
+    if (st.sysState === 1) st.preventStartMs = now;
+    pushLog(st, '吹扫计时完成，退出吹扫状态', false);
+  }
+
+  if (st.sysState === 0 && (st.personCount > 0 || st.mmwavePresent) && !st.maintLock) {
+    st.sysState = 1;
+    st.preventStartMs = now;
+    pushLog(st, '检测到人员进入，进入预通风状态并播报当前气体浓度', !st.voiceMuted);
+  }
+
+  if (st.sysState === 0 || st.sysState === 1) {
+    const preActive = !st.maintLock && (st.remoteVentOn || (st.personCount > 0 && !st.maintLock));
+    if (st.sysState === 1 && !preActive && now - st.preventStartMs >= st.params[10] * 1000) {
+      st.sysState = 0;
+      pushLog(st, '预通风最小运行时间已到且无继续排风请求，退出预通风', false);
+    }
+  }
+
+  const faultVent = anyEnabledProbeFault(st) && st.params[14] === 1;
+  const forceVent = st.sysState >= 2 || st.sysState === 3 || st.sysState === 4 || now < st.powerOnEndMs || faultVent;
+  for (let i = 0; i < 4; i++) {
+    const f = st.fans[i];
+    const preventActive = (st.sysState === 1 && !st.maintLock);
+    const kaWanted = forceVent || st.remoteVentOn || (preventActive && i < st.params[17]);
+    f.cmdOn = kaWanted ? 1 : 0;
+    const kmPhys = (f.autoPos && f.cmdOn && !f.frFault) ? 1 : f.kmRun;
+    if (f.autoPos && f.cmdOn) {
+      f.kmRun = f.frFault ? 0 : 1;
+      if (!f.kmRun) {
+        if (f.cmdSinceMs < 0) f.cmdSinceMs = now;
+        f.startFail = (now - f.cmdSinceMs >= st.params[13] * 1000) ? 1 : 0;
+      } else {
+        f.cmdSinceMs = -1; f.startFail = 0;
+      }
+    } else {
+      f.kmRun = (f.manPos && f.kmRun && !forceVent) ? f.kmRun : (f.autoPos ? 0 : f.kmRun);
+      if (!f.autoPos && forceVent) f.kmRun = 0;
+      f.cmdSinceMs = -1; f.startFail = 0;
+    }
+    void kmPhys;
+  }
+
+  if ((st.sysState === 3 || st.sysState === 4) && !st.voiceMuted) {
+    if (now - st.lastVoiceMs >= 10000) {
+      st.lastVoiceMs = now;
+      const p0 = st.probes[0];
+      pushLog(st, (st.sysState === 4 ? '严重报警！氧气浓度偏低，人员立即撤离监控室！' : '警报！室内气体浓度异常，事故排风已启动，请注意安全！') + `（当前全氟异丁腈约${Math.round(p0.ppm)}ppm）`, true);
+    }
+  }
+  if ((st.personCount > 0 || st.mmwavePresent) && st.sysState < 3 && now - st.lastVoiceMs >= st.params[12]*1000 && st.sysState !== 2) {
+    if (st.personCount !== st.lastVoicePersonCount) {
+      st.lastVoiceMs = now;
+      st.lastVoicePersonCount = st.personCount;
+      pushLog(st, `请注意，当前室内全氟异丁腈浓度${Math.round(st.probes[0].ppm)}ppm，氧气浓度${st.probes[0].o2.toFixed(1)}%，风机已开启。`, !st.voiceMuted);
+    }
+  }
+  syncRegs(st);
+}
+// SIM_CORE_END
+
+const simCore = createSim();
+let curPage = 1;
+let isMaint = false;
+let modalPurpose = '';
+let lastParamsCommitted = DEFAULT_PARAMS.slice();
+let stagedUiDirty = new Set();
+
+function fitScreen() {
+  const holder = document.getElementById('holder');
+  const maxW = Math.min(800, window.innerWidth - 420);
+  const scale = Math.max(0.5, Math.min(1, maxW / 800));
+  holder.style.width = (800 * scale) + 'px';
+  holder.style.height = (480 * scale) + 'px';
+  document.getElementById('screen').style.transform = 'scale(' + scale + ')';
+}
+window.addEventListener('resize', fitScreen);
+
+function buildStaticDom() {
+  const pc = document.getElementById('probeCards');
+  const pos = [[14,96],[277,96],[540,96],[14,244],[277,244],[540,244]];
+  const busInfo = ['Bus0·站号1','Bus0·站号2','Bus0·站号3','Bus1·站号1','Bus1·站号2','Bus1·站号3'];
+  for (let i = 0; i < 6; i++) {
+    const [x, y] = pos[i];
+    const div = document.createElement('div');
+    div.className = 'w card';
+    div.style.cssText = `left:${x}px;top:${y}px;width:246px;height:140px;`;
+    div.innerHTML = `
+      <div class="w card-title" style="left:10px;top:8px;width:150px;height:22px;">${i+1}# 探头 (${busInfo[i]})</div>
+      <div class="w pill" id="pcPill${i}" style="left:170px;top:8px;width:66px;height:22px;background:#43A047;">正常</div>
+      <div class="w gas-lbl" style="left:12px;top:36px;width:130px;height:18px;">全氟异丁腈 C₄F₇N</div>
+      <div class="w ppm-val" id="pcPpm${i}" style="left:12px;top:54px;width:140px;height:40px;color:#137333;">5.0</div>
+      <div class="w gas-lbl" style="left:154px;top:70px;width:36px;height:20px;">ppm</div>
+      
+      
+      <div class="w gas-lbl" style="left:12px;top:96px;width:60px;height:18px;">氧气 O₂</div>
+      <div class="w o2-val" id="pcO2${i}" style="left:66px;top:95px;width:72px;height:20px;color:#137333;">20.9%</div>
+      <div class="w gas-lbl" style="left:146px;top:96px;width:90px;height:18px;" id="pcTemp${i}">25℃</div>
+      <div class="w stat-chip" id="pcAlmDot${i}" style="left:10px;top:115px;width:110px;height:19px;">报警灯 · 正常</div>
+      <div class="w stat-chip" id="pcFltDot${i}" style="left:126px;top:115px;width:110px;height:19px;">故障灯 · 无</div>`;
+    pc.appendChild(div);
+  }
+
+  const fc = document.getElementById('fanCards');
+  for (let i = 0; i < 4; i++) {
+    const x = [14,212,410,608][i];
+    const div = document.createElement('div');
+    div.className = 'w card';
+    div.style.cssText = `left:${x}px;top:96px;width:186px;height:192px;`;
+    div.innerHTML = `
+      <div class="w card-title" style="left:12px;top:8px;width:162px;height:24px;font-size:14px;">${i+1}# 事故排风机</div>
+      <div class="w fan-sa" id="fSa${i}" style="left:12px;top:38px;width:162px;height:30px;background:#43A047;">自动 AUTO</div>
+      <div class="w" style="left:12px;top:80px;width:162px;height:22px;font-size:11px;display:flex;align-items:center;gap:6px;"><span class="lamp-dot" id="fCmd${i}"></span>主控启动命令</div>
+      <div class="w" style="left:12px;top:106px;width:162px;height:22px;font-size:11px;display:flex;align-items:center;gap:6px;"><span class="lamp-dot" id="fRun${i}"></span>接触器KM运行反馈</div>
+      <div class="w" style="left:12px;top:132px;width:162px;height:22px;font-size:11px;display:flex;align-items:center;gap:6px;"><span class="lamp-dot" id="fFlt${i}"></span>热继/启动失败故障</div>
+      <div class="w" style="left:12px;top:160px;width:162px;height:24px;font-size:12px;color:#37474F;" id="fHrs${i}">累计运行：0 h</div>`;
+    fc.appendChild(div);
+  }
+
+  function makePRows(containerId, list, pitch) {
+    const c = document.getElementById(containerId);
+    list.forEach((item, idx) => {
+      const [lbl, addr, lo, hi] = item;
+      const r = document.createElement('div');
+      r.className = 'w';
+      r.style.cssText = `left:0px;top:${30 + idx * pitch}px;width:252px;height:24px;`;
+      const lab = document.createElement('div');
+      lab.className = 'w';
+      lab.style.cssText = 'left:8px;top:2px;width:138px;height:20px;font-size:11px;color:#263238;white-space:nowrap;overflow:hidden;';
+      lab.innerText = lbl;
+      r.appendChild(lab);
+      const inp = document.createElement('input');
+      inp.className = 'w num-in';
+      inp.type = 'number';
+      inp.id = 'pin' + addr;
+      inp.min = lo; inp.max = hi;
+      inp.style.cssText = 'left:154px;top:0px;width:88px;height:24px;';
+      inp.addEventListener('change', () => {
+        let v = parseInt(inp.value, 10);
+        if (isNaN(v)) v = DEFAULT_PARAMS[addr - 0x0300];
+        if (v < lo) { v = lo; inp.value = v; }
+        if (v > hi) { v = hi; inp.value = v; }
+        simWriteHolding(simCore, addr, v);
+        stagedUiDirty.add(addr);
+        inp.classList.add('dirty');
+        document.getElementById('saveStatusTxt').innerText = '参数已暂存，尚未写入Flash — 请点击右下角“保存并生效”';
+        document.getElementById('saveStatusTxt').style.color = '#B26A00';
+      });
+      r.appendChild(inp);
+      c.appendChild(r);
+    });
+  }
+
+  makePRows('pCol1', [
+    ['一级报警阈值(ppm)', 0x0300, 50, 1000],
+    ['二级报警阈值(ppm)', 0x0301, 60, 2000],
+    ['恢复回差值(<一级)', 0x0302, 10, 999],
+    ['报警确认延时(s)', 0x0303, 1, 30],
+    ['恢复确认延时(s)', 0x0304, 10, 600]
+  ], 28);
+
+  makePRows('pCol2', [
+    ['一级欠氧(195=19.5%)', 0x0305, 180, 205],
+    ['二级欠氧(180=18.0%)', 0x0306, 150, 203],
+    ['恢复值(198>一级)', 0x0307, 181, 210],
+    ['报警确认延时(s)', 0x0308, 1, 30],
+    ['恢复确认延时(s)', 0x0309, 10, 600]
+  ], 28);
+
+  makePRows('pCol3', [
+    ['预通风最小运行(s)', 0x030A, 60, 7200],
+    ['报警后吹扫时间(s)', 0x030B, 60, 3600],
+    ['语音防重复间隔(s)', 0x030C, 10, 300],
+    ['风机反馈超时(s)', 0x030D, 5, 30],
+    ['预通风风机台数(台)', 0x0311, 1, 4],
+    ['上电自检吹扫(s)', 0x0312, 0, 600]
+  ], 25);
+  fitScreen();
+}
+
+function switchPage(n) {
+  curPage = n;
+  for (let i = 1; i <= 3; i++) {
+    document.getElementById('page' + i).style.display = (i === n) ? 'block' : 'none';
+    document.getElementById('nav' + i).classList.toggle('active', i === n);
+  }
+  if (n === 3) refreshParamInputsFromSim();
+}
+
+function requestPage3() {
+  if (isMaint) { switchPage(3); return; }
+  modalPurpose = 'openPage3';
+  document.getElementById('modalTitle').innerText = '参数设置页需要维护员权限';
+  document.getElementById('pwdInput').value = '';
+  document.getElementById('pwdErr').innerText = '';
+  document.getElementById('loginModal').style.display = 'flex';
+}
+
+function toggleAuth() {
+  if (isMaint) {
+    isMaint = false;
+    document.getElementById('userBadge').innerText = '操作员';
+    pushLog(simCore, '维护员已注销，退回操作员身份（自动权限保护）', false);
+    if (curPage === 3) switchPage(1);
+  } else {
+    modalPurpose = 'login';
+    document.getElementById('modalTitle').innerText = '维护员登录';
+    document.getElementById('pwdInput').value = '';
+    document.getElementById('pwdErr').innerText = '';
+    document.getElementById('loginModal').style.display = 'flex';
+  }
+}
+document.getElementById('userBadge').addEventListener('click', toggleAuth);
+
+function closeModal() { document.getElementById('loginModal').style.display = 'none'; }
+function submitPwd() {
+  const v = document.getElementById('pwdInput').value.trim();
+  if (v !== '13579') { document.getElementById('pwdErr').innerText = '密码错误，请重新输入'; return; }
+  isMaint = true;
+  document.getElementById('userBadge').innerText = '维护员(已授权)';
+  pushLog(simCore, '维护员登录成功（操作日志记录）', false);
+  closeModal();
+  if (modalPurpose === 'openPage3') switchPage(3);
+  if (modalPurpose === 'saveParams') doSaveParamsWrite();
+}
+
+function showToast(title, body) {
+  document.getElementById('toastTitle').innerText = title;
+  document.getElementById('toastBody').innerText = body;
+  document.getElementById('toast').style.display = 'block';
+}
+function hideToast() { document.getElementById('toast').style.display = 'none'; }
+
+function hmiCmd(cmd) {
+  simWriteHolding(simCore, 0x0201, 0);
+  const r = simWriteHolding(simCore, 0x0200, cmd);
+  if (!r.ok && r.ex === 4) {
+    showToast('操作已被安全联锁拒绝（异常码 04）', r.msg + '。界面右上“上次命令”已同步显示为“安全拒绝”，报警排风不受影响。');
+  } else if (r.ok) {
+    pushLog(simCore, `HMI 按钮写入命令寄存器 0x0200 = ${cmd} 成功`, false);
+  }
+}
+
+function confirmStopFans() {
+  if (confirm('确认停止远程强制排风？\n（注意：若当前处于报警、吹扫或故障保护排风状态，主控将拒绝执行）')) {
+    hmiCmd(2);
+  }
+}
+
+function refreshParamInputsFromSim() {
+  const vals = simReadHolding(simCore, 0x0300, 19);
+  for (let i = 0; i < 19; i++) {
+    const el = document.getElementById('pin' + (0x0300 + i));
+    if (el && document.activeElement !== el) el.value = vals[i];
+    if (el) el.classList.remove('dirty');
+  }
+  stagedUiDirty.clear();
+}
+
+function togParam(addr) {
+  const cur = simReadHolding(simCore, addr, 1)[0];
+  simWriteHolding(simCore, addr, cur ? 0 : 1);
+  document.getElementById('saveStatusTxt').innerText = '开关参数已暂存，点击“保存并生效”后写入主控';
+}
+
+function discardParams() {
+  for (let i = 0; i < 19; i++) simWriteHolding(simCore, 0x0300 + i, lastParamsCommitted[i]);
+  simCore.pendingDirty = false;
+  simCore.pending = lastParamsCommitted.slice();
+  refreshParamInputsFromSim();
+  document.getElementById('saveStatusTxt').innerText = '已恢复为最近确认参数，未保存的暂存修改已撤销';
+  document.getElementById('saveStatusTxt').style.color = '#137333';
+}
+
+function saveParamsFlow() {
+  if (!isMaint) {
+    modalPurpose = 'saveParams';
+    document.getElementById('modalTitle').innerText = '保存参数需要维护员密码';
+    document.getElementById('pwdInput').value = '';
+    document.getElementById('pwdErr').innerText = '';
+    document.getElementById('loginModal').style.display = 'flex';
+    return;
+  }
+  doSaveParamsWrite();
+}
+
+function doSaveParamsWrite() {
+  const pv = simReadHolding(simCore, 0x0300, 19);
+  if (!(pv[2] < pv[0] && pv[0] < pv[1]) || !(pv[6] < pv[5] && pv[5] < pv[7])) {
+    document.getElementById('saveStatusTxt').innerText = '未发送：回差关系错误（须满足恢复<一级<二级，O₂二级<一级<恢复）';
+    document.getElementById('saveStatusTxt').style.color = '#D93025';
+    return;
+  }
+  const wr = simWriteHolding(simCore, 0x031F, 0x5A5A);
+  const stTxt = document.getElementById('saveStatusTxt');
+  if (!wr.ok) {
+    stTxt.innerText = '保存被拒绝（Modbus异常码03）：' + wr.msg;
+    stTxt.style.color = '#D93025';
+    return;
+  }
+  stTxt.innerText = '正在保存到内部Flash双备份区（约1.2秒，期间主控擦写Flash）...';
+  stTxt.style.color = '#1A73E8';
+  setTimeout(() => {
+    const back = simReadHolding(simCore, 0x0300, 19);
+    const ok = back.every((v, idx) => v === pv[idx]);
+    lastParamsCommitted = back.slice();
+    refreshParamInputsFromSim();
+    if (ok) {
+      stTxt.innerText = '保存成功！参数已写入双备份Flash并永久生效（已记SOE事件）';
+      stTxt.style.color = '#137333';
+    } else {
+      stTxt.innerText = '参数已按安全规则微调，请核对回显值';
+      stTxt.style.color = '#F9AB00';
+    }
+    void ok;
+  }, 1250);
+}
+
+function simScenario(name) {
+  const st = simCore;
+  if (name === 'normal') {
+    st.probes.forEach(p => { if (p.enabled) { p.ppm = 5; p.o2 = 20.9; p.offline = false; p.online = 0; } });
+    st.maintLock = 0;
+  } else if (name === 'enter') {
+    st.personCount = Math.min(99, st.personCount + 1);
+    st.mmwavePresent = 1;
+    if (st.sysState === 0) { st.sysState = 1; st.preventStartMs = st.nowMs; }
+  } else if (name === 'l1') {
+    st.probes[0].ppm = 400; st.probes[0].o2 = 20.9;
+  } else if (name === 'l2o2') {
+    st.probes[1].o2 = 17.5; st.probes[1].ppm = 25;
+  } else if (name === 'off1') {
+    st.probes[1].offline = true; st.probes[1].online = 1;
+  } else if (name === 'estop') {
+    st.estopFault = 1;
+  } else if (name === 'reset_estop') {
+    st.estopFault = 0;
+  } else if (name === 'sa_man') {
+    st.fans[0].manPos = 1; st.fans[0].autoPos = 0; st.fans[0].stopPos = 0;
+  } else if (name === 'sa_auto') {
+    st.fans[0].manPos = 0; st.fans[0].autoPos = 1; st.fans[0].stopPos = 0;
+  } else if (name === 'leave') {
+    st.personCount = 0; st.mmwavePresent = 0;
+  }
+  document.getElementById('slPpm').value = Math.min(1000, st.probes[0].ppm);
+  document.getElementById('slPpmVal').innerText = Math.round(st.probes[0].ppm) + ' ppm';
+  document.getElementById('slO2').value = st.probes[0].o2;
+  document.getElementById('slO2Val').innerText = st.probes[0].o2.toFixed(1) + ' %';
+  syncRegs(st);
+  simStep(st, 10);
+}
+
+function simSlide(kind, val) {
+  if (kind === 'ppm') {
+    simCore.probes[0].ppm = Number(val);
+    document.getElementById('slPpmVal').innerText = val + ' ppm';
+  } else {
+    simCore.probes[0].o2 = Number(val);
+    document.getElementById('slO2Val').innerText = Number(val).toFixed(1) + ' %';
+  }
+  syncRegs(simCore);
+  simStep(simCore, 50);
+}
+
+function setChip(el, on, activeBg, text) {
+  el.style.background = on ? activeBg : '#CFD8DC'; el.style.color = on ? '#FFFFFF' : '#37474F';
+  el.innerText = text || el.innerText;
+}
+
+let blinkPhase = false;
+function renderUi() {
+  blinkPhase = !blinkPhase;
+  simStep(simCore, 500);
+  const R = (a, n=1) => simReadHolding(simCore, a, n);
+  const sw = R(0x0100)[0], st = R(0x0105)[0];
+
+  const banner = document.getElementById('banner');
+  banner.className = 'w banner';
+  if (st === 4) {
+    banner.classList.add('b-red', 'flash');
+    banner.innerText = '【严重报警】气体泄漏或严重缺氧，人员立即撤离！严禁盲目进入施救！';
+  } else if (st === 3) {
+    banner.classList.add('b-red');
+    banner.style.opacity = blinkPhase ? '1' : '0.55';
+    if (st !== 4) setTimeout(() => banner.style.opacity = '1', 300);
+    banner.innerText = '【一级报警】C₄F₇N 浓度超标或氧气偏低，事故风机已联动排风！';
+  } else if (sw & ((1<<2) | (1<<9) | (1<<10) | (1<<11))) {
+    banner.classList.add('b-amber');
+    banner.innerText = '【设备告警】存在探头离线/故障、急停或风机档位异常，请检查故障详情！';
+  } else if (st === 1 || st === 2) {
+    banner.classList.add('b-blue');
+    banner.innerText = st === 1 ? '【通风运行中】人员进入/远程预通风排风进行中……' : '【吹扫进行中】报警已恢复，事故风机继续吹扫换气……';
+  } else {
+    banner.classList.add('b-ok');
+    banner.innerText = '系统正常 · 室内气体浓度处于安全范围';
+  }
+
+  document.getElementById('muteTag').style.display = (sw & (1 << 13)) ? 'flex' : 'none';
+  document.getElementById('personTxt').innerText = '室内人数：' + R(0x0103)[0] + ' 人';
+  setChip(document.getElementById('chip5'), sw & (1<<5), '#00897B', '人员感应有效');
+  setChip(document.getElementById('chip8'), sw & (1<<8), '#F9AB00', '检修闭锁中');
+  setChip(document.getElementById('chip10'), sw & (1<<10), '#D93025', '探头离线故障');
+  setChip(document.getElementById('chip9'), sw & (1<<9), '#D93025', '急停/断线');
+  setChip(document.getElementById('chip14'), sw & (1<<14), '#1E8E3E', '语音播报中');
+
+  const almBm = R(0x0101)[0], fltBm = R(0x0102)[0];
+  const liveP1 = simCore.params[0], liveO1 = simCore.params[5]/10;
+  for (let i = 0; i < 6; i++) {
+    const b = i * 8;
+    const regs = R(b, 6);
+    const ab = new ArrayBuffer(4); const dv = new DataView(ab);
+    dv.setUint16(0, regs[0]); dv.setUint16(2, regs[1]);
+    const ppm = dv.getFloat32(0);
+    dv.setUint16(0, regs[2]); dv.setUint16(2, regs[3]);
+    const o2 = dv.getFloat32(0);
+    const onl = regs[5];
+    const pill = document.getElementById('pcPill' + i);
+    const map = {0:['正常','#43A047'],1:['离线','#E53935'],2:['预热','#1E88E5'],3:['停用','#90A4AE']};
+    pill.innerText = map[onl][0]; pill.style.background = map[onl][1];
+    const ppmEl = document.getElementById('pcPpm' + i);
+    ppmEl.innerText = onl === 1 ? '----' : ppm.toFixed(1);
+    ppmEl.style.color = ppm >= liveP1 ? '#D93025' : (ppm >= 80 ? '#F57C00' : '#137333');
+    const o2El = document.getElementById('pcO2' + i);
+    o2El.innerText = onl === 1 ? '---' : o2.toFixed(1) + '%';
+    o2El.style.color = o2 <= liveO1 ? '#D93025' : (o2 < 20.2 ? '#F57C00' : '#137333');
+    const tmpRegs = R(b+6, 1);
+    document.getElementById('pcTemp' + i).innerText = (tmpRegs[0]/10).toFixed(0) + ' ℃';
+    const ca = document.getElementById('pcAlmDot' + i), cf = document.getElementById('pcFltDot' + i);
+    ca.style.background = (almBm & (1<<i)) ? '#D93025' : '#ECEFF1'; ca.style.color = (almBm & (1<<i)) ? '#FFFFFF' : '#78909C';
+    ca.innerText = (almBm & (1<<i)) ? '● 报警中' : '○ 报警正常';
+    cf.style.background = (fltBm & (1<<i)) ? '#F9AB00' : '#ECEFF1'; cf.style.color = (fltBm & (1<<i)) ? '#212121' : '#78909C';
+    cf.innerText = (fltBm & (1<<i)) ? '▲ 故障' : '△ 无故障';
+  }
+
+  for (let i = 0; i < 4; i++) {
+    const w = R(0x0110 + i*2, 2);
+    const ws = w[0];
+    const sa = document.getElementById('fSa' + i);
+    if (ws & 16) { sa.innerText = '自动 AUTO'; sa.style.background = '#43A047'; }
+    else if (ws & 8) { sa.innerText = '手动 MAN'; sa.style.background = '#1E88E5'; }
+    else { sa.innerText = '停止 STOP'; sa.style.background = '#E53935'; }
+    document.getElementById('fCmd' + i).className = 'lamp-dot' + ((ws & 1) ? ' lamp-g' : '');
+    document.getElementById('fRun' + i).className = 'lamp-dot' + ((ws & 2) ? ' lamp-g' : '');
+    document.getElementById('fFlt' + i).className = 'lamp-dot' + ((ws & (4 | 64)) ? ' lamp-r' : '');
+    document.getElementById('fHrs' + i).innerText = '累计运行：' + w[1] + ' h';
+  }
+  const protect = (sw & (1 | 2 | 16 | 32)) || (simCore.nowMs < simCore.powerOnEndMs) || (simCore.faultVentActive);
+  const isF1On = (R(0x0110)[0] & 1) !== 0;
+  document.getElementById('ventProtectTxt').innerText = (sw & (8 | 16 | 2048)) || isF1On
+    ? '当前处于强制排风/预通风/吹扫保护状态，风机受安全联锁保护（远程停风将被拒绝）'
+    : '当前排风回路处于安全监视状态（可执行远程启停测试）';
+  void protect;
+  const lcr = R(0x0107)[0], lcEl = document.getElementById('lastCmdTxt');
+  const lcm = {0:['上次命令：—','#546E7A'],1:['上次命令：已执行成功','#137333'],2:['上次命令：安全拒绝（报警中禁停风）','#D93025'],3:['上次命令：参数非法','#F57C00']};
+  lcEl.innerText = lcm[lcr][0]; lcEl.style.color = lcm[lcr][1];
+
+  const kaB = document.getElementById('kaBadge');
+  if (isF1On) { kaB.innerText = '事故排风：KA_FS释放强排中'; kaB.style.background = '#C62828'; }
+  else { kaB.innerText = '排风回路：KA_FS吸合待机'; kaB.style.background = '#2E7D32'; }
+
+  if (curPage === 3) {
+    const pv = simReadHolding(simCore, 0x0300, 19);
+    const tg = (id, on, onTxt, offTxt, onBg, offBg) => {
+      const b = document.getElementById(id);
+      b.innerText = on ? onTxt : offTxt; b.style.background = on ? onBg : offBg;
+    };
+    tg('tog30E', pv[14], '故障自动排风：开(1)', '故障自动排风：关(0)', '#1E8E3E', '#D93025');
+    tg('tog30F', pv[15], '停机方式：参考毫米波', '停机方式：纯延时(稳妥)', '#F57C00', '#1E8E3E');
+    tg('tog310', pv[16], '门禁联动：启用(1)', '门禁联动：禁用(0)', '#1E88E5', '#78909C');
+    const fv = R(0x0106)[0];
+    document.getElementById('fwVerTxt').innerText = '固件版本：V' + (fv >> 8) + '.' + (fv & 0xFF) + '（Flash双备份存储）';
+  }
+
+  document.getElementById('mon0100').innerText = '0x' + sw.toString(16).toUpperCase().padStart(4,'0') + ' (' + sw + ')';
+  document.getElementById('mon0105').innerText = st + ' (' + ['正常','预通风','吹扫','一级报警','二级报警'][st] + ')';
+  document.getElementById('mon0107').innerText = lcr;
+  document.getElementById('mon0300').innerText = simCore.params[0] + ' / 暂存:' + R(0x0300)[0];
+  document.getElementById('mon031F').innerText = simCore.regs[0x031F] ? '0x' + simCore.regs[0x031F].toString(16) : '—';
+
+  const lg = simCore.logs.slice(-8).reverse().map(x => `<div>[${x.t}] ${x.msg}</div>`).join('');
+  document.getElementById('simLog').innerHTML = lg;
+}
+setInterval(renderUi, 500);
+
+buildStaticDom();
+refreshParamInputsFromSim();
+const qp = new URLSearchParams(window.location.search);
+if (qp.get('page')) { const pn = Number(qp.get('page')); if (pn >= 1 && pn <= 3) switchPage(pn); }
+renderUi();
+</script>
+</body>
+</html>
