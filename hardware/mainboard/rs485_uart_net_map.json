@@ -1,0 +1,42 @@
+[
+  {
+    "role": "探头总线 Bus0（站号1~3）",
+    "transceiver": "ADM2587EBRWZ",
+    "mcu_tx_port": "PA9",
+    "mcu_rx_port": "PA10",
+    "mcu_de_port": "PA8",
+    "net_tx": "USART1_TX",
+    "net_rx": "USART1_RX",
+    "net_de": "USART1_DE"
+  },
+  {
+    "role": "探头总线 Bus1（站号1~3）",
+    "transceiver": "ADM2587EBRWZ",
+    "mcu_tx_port": "PD5",
+    "mcu_rx_port": "PD6",
+    "mcu_de_port": "PD4",
+    "net_tx": "USART2_TX",
+    "net_rx": "USART2_RX",
+    "net_de": "USART2_DE"
+  },
+  {
+    "role": "探头总线 Bus2（备用扩展）",
+    "transceiver": "ADM2587EBRWZ",
+    "mcu_tx_port": "PB10",
+    "mcu_rx_port": "PB11",
+    "mcu_de_port": "PD11",
+    "net_tx": "USART3_TX",
+    "net_rx": "USART3_RX",
+    "net_de": "USART3_DE"
+  },
+  {
+    "role": "HMI 触摸屏总线（UART4 Modbus-RTU）",
+    "transceiver": "ADM2587EBRWZ",
+    "mcu_tx_port": "PC10",
+    "mcu_rx_port": "PC11",
+    "mcu_de_port": "PD12",
+    "net_tx": "UART4_TX",
+    "net_rx": "UART4_RX",
+    "net_de": "UART4_DE"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "desc": "UART5 北向串口服务器 TX",
+    "mcu_port": "PC12",
+    "net": "UART5_TX"
+  },
+  {
+    "desc": "UART5 北向串口服务器 RX",
+    "mcu_port": "PD2",
+    "net": "UART5_RX"
+  },
+  {
+    "desc": "TTS 模块串口 TX (MCU->模块RXD)",
+    "mcu_port": "PC6",
+    "net": "USART6_TX"
+  },
+  {
+    "desc": "TTS 模块串口 RX (模块TXD->MCU)",
+    "mcu_port": "PC7",
+    "net": "USART6_RX"
+  },
+  {
+    "desc": "TTS 忙信号 BUSY 输入",
+    "mcu_port": "PC8",
+    "net": "TTS_BUSY"
+  },
+  {
+    "desc": "W25Q128 SPI SCK",
+    "mcu_port": "PB13",
+    "net": "SPI2_SCK"
+  },
+  {
+    "desc": "W25Q128 SPI MISO",
+    "mcu_port": "PB14",
+    "net": "SPI2_MISO"
+  },
+  {
+    "desc": "W25Q128 SPI MOSI",
+    "mcu_port": "PB15",
+    "net": "SPI2_MOSI"
+  },
+  {
+    "desc": "W25Q128 片选 CS",
+    "mcu_port": "PG7",
+    "net": "FLASH_CS"
+  },
+  {
+    "desc": "microSD 片选 CS",
+    "mcu_port": "PG8",
+    "net": "SD_CS"
+  },
+  {
+    "desc": "I2C1 SCL (DS3231/AT24C32)",
+    "mcu_port": "PB8",
+    "net": "I2C1_SCL"
+  },
+  {
+    "desc": "I2C1 SDA (DS3231/AT24C32)",
+    "mcu_port": "PB9",
+    "net": "I2C1_SDA"
+  },
+  {
+    "desc": "外置看门狗 WDI 喂狗",
+    "mcu_port": "PB12",
+    "net": "WDT_WDI"
+  },
+  {
+    "desc": "运行 LED (高电平点亮)",
+    "mcu_port": "PF11",
+    "net": "LED_RUN"
+  },
+  {
+    "desc": "故障 LED (高电平点亮)",
+    "mcu_port": "PF12",
+    "net": "LED_FAULT"
+  },
+  {
+    "desc": "通信 LED (预留)",
+    "mcu_port": "PF13",
+    "net": "LED_COMM"
+  },
+  {
+    "desc": "本地蜂鸣器驱动",
+    "mcu_port": "PF14",
+    "net": "BUZZER_DRV"
+  },
+  {
+    "desc": "以太网 PHY 硬复位 (预留)",
+    "mcu_port": "PG15",
+    "net": "ETH_RESET"
+  }
+]

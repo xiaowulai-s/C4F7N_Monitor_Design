@@ -1,0 +1,119 @@
+{
+  "project_name": "C4F7N_MainCtrl_Board",
+  "mcu": "STM32F407ZGT6 (LQFP-144)",
+  "board_outline_mm": {
+    "width": 180.0,
+    "height": 140.0,
+    "corner_radius": 3.0
+  },
+  "layers_recommended": 4,
+  "stackup_note": "L1 信号/器件, L2 完整地平面 GND(逻辑侧), L3 电源分割/局部地(隔离带下方禁止铺铜), L4 信号/端子",
+  "mounting_holes_mm": [
+    {
+      "ref": "H1",
+      "x": 5.0,
+      "y": 5.0,
+      "drill": 3.2,
+      "pad": 6.0
+    },
+    {
+      "ref": "H2",
+      "x": 175.0,
+      "y": 5.0,
+      "drill": 3.2,
+      "pad": 6.0
+    },
+    {
+      "ref": "H3",
+      "x": 5.0,
+      "y": 135.0,
+      "drill": 3.2,
+      "pad": 6.0
+    },
+    {
+      "ref": "H4",
+      "x": 175.0,
+      "y": 135.0,
+      "drill": 3.2,
+      "pad": 6.0
+    }
+  ],
+  "placement_zones": [
+    {
+      "zone": "Z1_电源输入与降压",
+      "rect_mm": [
+        12,
+        10,
+        45,
+        50
+      ],
+      "parts": "J1 DC24V端子, F1保险, D1防反接, D2 SMBJ33A, SCT2430降压, AMS1117-3.3 LDO",
+      "note": "靠板边进线，电容紧贴VIN/SW回路最短"
+    },
+    {
+      "zone": "Z2_隔离RS485×4",
+      "rect_mm": [
+        12,
+        52,
+        50,
+        122
+      ],
+      "parts": "4× ADM2587EBRWZ (U10~U13) + SM712 + GDT + 120R拨码 + 485端子沿左边缘X=3排列",
+      "note": "每路独立GND_ISO_x铜皮，隔离带宽度≥8mm内禁止任何层铺铜/走线，爬电≥8mm"
+    },
+    {
+      "zone": "Z3_MCU核心与存储时钟",
+      "rect_mm": [
+        65,
+        40,
+        115,
+        90
+      ],
+      "parts": "U3 STM32F407ZGT6居中(90,65), 8MHz晶振贴近PH0/PH1, SWD插座上方边, W25Q128与microSD靠右侧, DS3231SN+电池座+AT24C32+TPL5010靠下中",
+      "note": "晶振下方不走线不铺地干扰，VCAP电容紧贴VCAP脚"
+    },
+    {
+      "zone": "Z4_DI光耦阵列32路",
+      "rect_mm": [
+        55,
+        105,
+        135,
+        125
+      ],
+      "parts": "8× TLP291-4 (U20~U27) + 32路限流/泄放电阻/保护二极管 + 32路输入端子沿下边缘(Y=137)排列",
+      "note": "端子侧24V/隔离地与MCU侧逻辑GND爬电≥6mm；DI6急停回路上拉正确"
+    },
+    {
+      "zone": "Z5_继电器DO×12与端子",
+      "rect_mm": [
+        130,
+        12,
+        176,
+        110
+      ],
+      "parts": "12× G5NB-1A-E继电器(RL1~RL12) + S8050驱动阵列 + 12路干接点端子沿右边缘(X=177)排列",
+      "note": "触点COM/NO回路与线圈驱动侧开槽隔离或≥6mm间距；DO4 KA_FS回路丝印加粗标‘KA_FS’"
+    },
+    {
+      "zone": "Z6_TTS_北向_指示预留",
+      "rect_mm": [
+        120,
+        108,
+        168,
+        124
+      ],
+      "parts": "J_TTS 6P插座, J_NORTH UART5串口服务器插座, 音频变压器, LED1~3(PF11~13), 蜂鸣器驱动LS1, LAN8720A PHY预留区(DNP可选)与RJ45靠右上",
+      "note": "RJ45带变压器就近板边，RMII走线等长预留（固件默认走UART5串口服务器）"
+    }
+  ],
+  "rule_priorities_mm": {
+    "signal_track_width": 0.25,
+    "power_5v_3v3_track_width": 0.5,
+    "power_24v_track_width": 0.8,
+    "clearance_signal": 0.2,
+    "clearance_iso_boundary": 8.0,
+    "clearance_relay_contact_to_coil": 6.0,
+    "via_drill": 0.3,
+    "via_diameter": 0.6
+  }
+}

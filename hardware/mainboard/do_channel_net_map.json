@@ -1,0 +1,122 @@
+[
+  {
+    "do_num": 1,
+    "mcu_port": "PF6",
+    "gpio_port": "GPIOF",
+    "gpio_pin": "GPIO_PIN_6",
+    "mcu_net": "DO1_STROBE_IN",
+    "relay_refdes": "RL1",
+    "transistor_refdes": "Q1",
+    "desc": "DO1  Indoor red strobe"
+  },
+  {
+    "do_num": 2,
+    "mcu_port": "PF7",
+    "gpio_port": "GPIOF",
+    "gpio_pin": "GPIO_PIN_7",
+    "mcu_net": "DO2_STROBE_OUT",
+    "relay_refdes": "RL2",
+    "transistor_refdes": "Q2",
+    "desc": "DO2  Outdoor strobe"
+  },
+  {
+    "do_num": 3,
+    "mcu_port": "PF8",
+    "gpio_port": "GPIOF",
+    "gpio_pin": "GPIO_PIN_8",
+    "mcu_net": "DO3_FAULT_LAMP",
+    "relay_refdes": "RL3",
+    "transistor_refdes": "Q3",
+    "desc": "DO3  Fault yellow lamp"
+  },
+  {
+    "do_num": 4,
+    "mcu_port": "PG0",
+    "gpio_port": "GPIOG",
+    "gpio_pin": "GPIO_PIN_0",
+    "mcu_net": "DO4_KA_FS_EN",
+    "relay_refdes": "RL4",
+    "transistor_refdes": "Q4",
+    "desc": "DO4  KA_FS coil-enable dry contact (1 = energized)"
+  },
+  {
+    "do_num": 5,
+    "mcu_port": "PG1",
+    "gpio_port": "GPIOG",
+    "gpio_pin": "GPIO_PIN_1",
+    "mcu_net": "DO5_KA1",
+    "relay_refdes": "RL5",
+    "transistor_refdes": "Q5",
+    "desc": "DO5  KA1 fan1 command"
+  },
+  {
+    "do_num": 6,
+    "mcu_port": "PG2",
+    "gpio_port": "GPIOG",
+    "gpio_pin": "GPIO_PIN_2",
+    "mcu_net": "DO6_KA2",
+    "relay_refdes": "RL6",
+    "transistor_refdes": "Q6",
+    "desc": "DO6  KA2 fan2 command"
+  },
+  {
+    "do_num": 7,
+    "mcu_port": "PG3",
+    "gpio_port": "GPIOG",
+    "gpio_pin": "GPIO_PIN_3",
+    "mcu_net": "DO7_KA3",
+    "relay_refdes": "RL7",
+    "transistor_refdes": "Q7",
+    "desc": "DO7  KA3 fan3 command"
+  },
+  {
+    "do_num": 8,
+    "mcu_port": "PG4",
+    "gpio_port": "GPIOG",
+    "gpio_pin": "GPIO_PIN_4",
+    "mcu_net": "DO8_KA4",
+    "relay_refdes": "RL8",
+    "transistor_refdes": "Q8",
+    "desc": "DO8  KA4 fan4 command"
+  },
+  {
+    "do_num": 9,
+    "mcu_port": "PG5",
+    "gpio_port": "GPIOG",
+    "gpio_pin": "GPIO_PIN_5",
+    "mcu_net": "DO9_TOTAL_LEAK",
+    "relay_refdes": "RL9",
+    "transistor_refdes": "Q9",
+    "desc": "DO9  Total leak dry contact"
+  },
+  {
+    "do_num": 10,
+    "mcu_port": "PG6",
+    "gpio_port": "GPIOG",
+    "gpio_pin": "GPIO_PIN_6",
+    "mcu_net": "DO10_TOTAL_FAULT",
+    "relay_refdes": "RL10",
+    "transistor_refdes": "Q10",
+    "desc": "DO10 Total fault dry contact"
+  },
+  {
+    "do_num": 11,
+    "mcu_port": "PB0",
+    "gpio_port": "GPIOB",
+    "gpio_pin": "GPIO_PIN_0",
+    "mcu_net": "DO11_ACCESS",
+    "relay_refdes": "RL11",
+    "transistor_refdes": "Q11",
+    "desc": "DO11 Access control linkage"
+  },
+  {
+    "do_num": 12,
+    "mcu_port": "PB1",
+    "gpio_port": "GPIOB",
+    "gpio_pin": "GPIO_PIN_1",
+    "mcu_net": "DO12_SPARE",
+    "relay_refdes": "RL12",
+    "transistor_refdes": "Q12",
+    "desc": "DO12 Spare / amp enable"
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "di_num": 1,
+    "mcu_port": "PE0",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_0",
+    "mcu_net": "DI1_IN",
+    "active_high": 0,
+    "desc": "DI1  Door outer beam"
+  },
+  {
+    "di_num": 2,
+    "mcu_port": "PE1",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_1",
+    "mcu_net": "DI2_IN",
+    "active_high": 0,
+    "desc": "DI2  Door inner beam"
+  },
+  {
+    "di_num": 3,
+    "mcu_port": "PE4",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_4",
+    "mcu_net": "DI3_IN",
+    "active_high": 0,
+    "desc": "DI3  mmWave person present"
+  },
+  {
+    "di_num": 4,
+    "mcu_port": "PE5",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_5",
+    "mcu_net": "DI4_IN",
+    "active_high": 0,
+    "desc": "DI4  Mute button"
+  },
+  {
+    "di_num": 5,
+    "mcu_port": "PE6",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_6",
+    "mcu_net": "DI5_IN",
+    "active_high": 0,
+    "desc": "DI5  Reset button"
+  },
+  {
+    "di_num": 6,
+    "mcu_port": "PE7",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_7",
+    "mcu_net": "DI6_IN",
+    "active_high": 1,
+    "desc": "DI6  ESTOP status (NC contact: high = estop / broken wire)"
+  },
+  {
+    "di_num": 7,
+    "mcu_port": "PE8",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_8",
+    "mcu_net": "DI7_IN",
+    "active_high": 0,
+    "desc": "DI7  Maintenance lock"
+  },
+  {
+    "di_num": 8,
+    "mcu_port": "PE9",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_9",
+    "mcu_net": "DI8_IN",
+    "active_high": 0,
+    "desc": "DI8  Door magnet"
+  },
+  {
+    "di_num": 9,
+    "mcu_port": "PE10",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_10",
+    "mcu_net": "DI9_IN",
+    "active_high": 0,
+    "desc": "DI9  Fan1 SA auto"
+  },
+  {
+    "di_num": 10,
+    "mcu_port": "PE11",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_11",
+    "mcu_net": "DI10_IN",
+    "active_high": 0,
+    "desc": "DI10 Fan1 SA manual"
+  },
+  {
+    "di_num": 11,
+    "mcu_port": "PE12",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_12",
+    "mcu_net": "DI11_IN",
+    "active_high": 0,
+    "desc": "DI11 Fan1 KM run"
+  },
+  {
+    "di_num": 12,
+    "mcu_port": "PE13",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_13",
+    "mcu_net": "DI12_IN",
+    "active_high": 0,
+    "desc": "DI12 Fan1 FR fault"
+  },
+  {
+    "di_num": 13,
+    "mcu_port": "PE14",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_14",
+    "mcu_net": "DI13_IN",
+    "active_high": 0,
+    "desc": "DI13 Fan2 SA auto"
+  },
+  {
+    "di_num": 14,
+    "mcu_port": "PE15",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_15",
+    "mcu_net": "DI14_IN",
+    "active_high": 0,
+    "desc": "DI14 Fan2 SA manual"
+  },
+  {
+    "di_num": 15,
+    "mcu_port": "PB5",
+    "gpio_port": "GPIOB",
+    "gpio_pin": "GPIO_PIN_5",
+    "mcu_net": "DI15_KM2_RUN",
+    "active_high": 0,
+    "desc": "DI15 Fan2 KM run"
+  },
+  {
+    "di_num": 16,
+    "mcu_port": "PD3",
+    "gpio_port": "GPIOD",
+    "gpio_pin": "GPIO_PIN_3",
+    "mcu_net": "DI16_FR2_FAULT",
+    "active_high": 0,
+    "desc": "DI16 Fan2 FR fault"
+  },
+  {
+    "di_num": 17,
+    "mcu_port": "PE2",
+    "gpio_port": "GPIOE",
+    "gpio_pin": "GPIO_PIN_2",
+    "mcu_net": "DI17_IN",
+    "active_high": 0,
+    "desc": "DI17 Fan3 SA auto"
+  },
+  {
+    "di_num": 18,
+    "mcu_port": "PB7",
+    "gpio_port": "GPIOB",
+    "gpio_pin": "GPIO_PIN_7",
+    "mcu_net": "DI18_SA3_MAN",
+    "active_high": 0,
+    "desc": "DI18 Fan3 SA manual"
+  },
+  {
+    "di_num": 19,
+    "mcu_port": "PD0",
+    "gpio_port": "GPIOD",
+    "gpio_pin": "GPIO_PIN_0",
+    "mcu_net": "DI19_KM3_RUN",
+    "active_high": 0,
+    "desc": "DI19 Fan3 KM run"
+  },
+  {
+    "di_num": 20,
+    "mcu_port": "PD1",
+    "gpio_port": "GPIOD",
+    "gpio_pin": "GPIO_PIN_1",
+    "mcu_net": "DI20_FR3_FAULT",
+    "active_high": 0,
+    "desc": "DI20 Fan3 FR fault"
+  },
+  {
+    "di_num": 21,
+    "mcu_port": "PD8",
+    "gpio_port": "GPIOD",
+    "gpio_pin": "GPIO_PIN_8",
+    "mcu_net": "DI21_SA4_AUTO",
+    "active_high": 0,
+    "desc": "DI21 Fan4 SA auto"
+  },
+  {
+    "di_num": 22,
+    "mcu_port": "PD9",
+    "gpio_port": "GPIOD",
+    "gpio_pin": "GPIO_PIN_9",
+    "mcu_net": "DI22_SA4_MAN",
+    "active_high": 0,
+    "desc": "DI22 Fan4 SA manual"
+  },
+  {
+    "di_num": 23,
+    "mcu_port": "PD10",
+    "gpio_port": "GPIOD",
+    "gpio_pin": "GPIO_PIN_10",
+    "mcu_net": "DI23_KM4_RUN",
+    "active_high": 0,
+    "desc": "DI23 Fan4 KM run"
+  },
+  {
+    "di_num": 24,
+    "mcu_port": "PD13",
+    "gpio_port": "GPIOD",
+    "gpio_pin": "GPIO_PIN_13",
+    "mcu_net": "DI24_FR4_FAULT",
+    "active_high": 0,
+    "desc": "DI24 Fan4 FR fault"
+  },
+  {
+    "di_num": 25,
+    "mcu_port": "PD14",
+    "gpio_port": "GPIOD",
+    "gpio_pin": "GPIO_PIN_14",
+    "mcu_net": "DI25_AC_LOSS",
+    "active_high": 0,
+    "desc": "DI25 AC loss signal (active when closed)"
+  },
+  {
+    "di_num": 26,
+    "mcu_port": "PD15",
+    "gpio_port": "GPIOD",
+    "gpio_pin": "GPIO_PIN_15",
+    "mcu_net": "DI26_SPARE",
+    "active_high": 0,
+    "desc": "DI26 Spare"
+  },
+  {
+    "di_num": 27,
+    "mcu_port": "PF0",
+    "gpio_port": "GPIOF",
+    "gpio_pin": "GPIO_PIN_0",
+    "mcu_net": "DI27_IN",
+    "active_high": 0,
+    "desc": "DI27 Spare"
+  },
+  {
+    "di_num": 28,
+    "mcu_port": "PF1",
+    "gpio_port": "GPIOF",
+    "gpio_pin": "GPIO_PIN_1",
+    "mcu_net": "DI28_IN",
+    "active_high": 0,
+    "desc": "DI28 Spare"
+  },
+  {
+    "di_num": 29,
+    "mcu_port": "PF2",
+    "gpio_port": "GPIOF",
+    "gpio_pin": "GPIO_PIN_2",
+    "mcu_net": "DI29_IN",
+    "active_high": 0,
+    "desc": "DI29 Spare"
+  },
+  {
+    "di_num": 30,
+    "mcu_port": "PF3",
+    "gpio_port": "GPIOF",
+    "gpio_pin": "GPIO_PIN_3",
+    "mcu_net": "DI30_IN",
+    "active_high": 0,
+    "desc": "DI30 Spare"
+  },
+  {
+    "di_num": 31,
+    "mcu_port": "PF4",
+    "gpio_port": "GPIOF",
+    "gpio_pin": "GPIO_PIN_4",
+    "mcu_net": "DI31_IN",
+    "active_high": 0,
+    "desc": "DI31 Spare"
+  },
+  {
+    "di_num": 32,
+    "mcu_port": "PF5",
+    "gpio_port": "GPIOF",
+    "gpio_pin": "GPIO_PIN_5",
+    "mcu_net": "DI32_IN",
+    "active_high": 0,
+    "desc": "DI32 Spare"
+  }
+]
