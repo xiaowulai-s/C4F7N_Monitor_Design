@@ -33,6 +33,7 @@
 | `README.md` | 本文件：总览、快速开始与换机指南 |
 | `docs/Handover_Document.md` | **项目交接文档**：交付清单、工具物料、30 分钟冒烟验证、串口/DI/DO/端子接线速查、二次开发 10 条红线、测试验收与后续路线 |
 | `docs/Project_Memory.md` | **项目记忆文档**：业务需求、安全底线、用户与环境硬约束、架构决策原因、历史踩坑排障（GBK、`useFile`、MicroLIB 等）、测试基线与 Backlog |
+| `docs/Development_Plan.md` | **开发计划表**：16 周基线排期（含春节停工缓冲与长交期备料策略）、M0～M8 里程碑门禁、WBS 工时与验收标准分解表、采购货期表、风险应对与 Git 协作规范（含 Mermaid 甘特图） |
 | `release/` | **已验证预编译固件**：Keil ARMCC V5.06 实测生成的 `STM32F407_C4F7N.hex`（直接烧录）、`.axf`（调试符号）、`.map` 及 `RELEASE_NOTES.md`（尺寸、SHA256 校验值） |
 | `.gitignore` | Git 忽略规则（忽略编译产物、Keil 临时文件，方便用 Git 管理源码并推送到私有仓库换机开发） |
 | `docs/Design_Specification.md` | **主设计方案文档**：《电力行业全氟异丁腈泄漏报警监控系统软硬件选型及详细设计方案》（已同步最新 MCU 型号、4PDT 继电器、滤波与快通道参数） |
