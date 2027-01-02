@@ -1,0 +1,13 @@
+{
+ "pagesDone": 10,
+ "schDrcCounts": {
+  "warn|SHOWFLOATING": 19,
+  "warn|SHOWDANDLING": 13,
+  "warn|OBJECTOUTSIDESHEET": 979,
+  "warn|ATTRMATCHCODE": 2,
+  "warn|CHECKFLOATPIN": 4
+ },
+ "totalSchIssues": 1017,
+ "epro2Saved": true,
+ "epro2Size": 945716
+}

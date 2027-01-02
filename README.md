@@ -45,6 +45,7 @@
 | `drawings/Fan_Control_Schematic_Sheet2.*` | **第 2 张风机图纸**：`.dxf` + `.png` + `.svg`，三相主回路（4 台）、KA_FS 本地电源与线圈控制回路、RC 吸收器、XT1/XT2/XT3 端子排接线表 |
 | `docs/HMI_Screen_Config_Guide.md` | **HMI 三页组态配置说明书**：主监控/风机控制/参数设置逐像素坐标、变量绑定、按钮动作序列、密码权限、MCGS 与威纶通驱动及超时（≥5000ms）详细设置 |
 | `hmi/` | **HMI 组态交付包**：`HMI_Tags_Modbus.csv`（118 标签库）、`HMI_Simulator.html`（可在浏览器直接操作的三页高保真模拟器，内置真实点表与状态机）、`test_hmi_sim.js`（25 断言测试）、`screenshots/`（三页效果截图） |
+| `hardware/mainboard/` | **主控板画板投板成果**（嘉立创官方 `lceda-pro` CLI 绘制）：10 页原理图（上板 396 器件网表与固件 100% 对账）+ **240×180mm 四层 PCB（原生 DRC 0 违规、0 未布通）**，含**可直接上传下单的 Gerber zip、BOM（.csv/.xlsx）、贴片坐标 CSV**（在 `manufacturing/`）、原生工程 **`C4F7N_MainCtrl_RevA.epro2`**、正反面 Gerber 预览图及《README_PCB_Design_and_Order.md》下单与电路修正说明 |
 | `firmware/` | **完整 Keil / STM32CubeIDE 固件工程**（STM32F407ZGT6），核心逻辑经 PC 测试验证（107 断言全通过） |
 | `firmware/STM32F407_C4F7N.uvprojx` | Keil uVision 5 工程文件（直接双击打开按 F7 编译） |
 | `firmware/.project`、`firmware/.cproject` | STM32CubeIDE / Eclipse CDT 工程文件 |

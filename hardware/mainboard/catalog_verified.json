@@ -1,0 +1,5014 @@
+{
+ "MCU": {
+  "name": "STM32F407ZGT6",
+  "uuid": "98f7de915eed43f68e03f4f1bc728578",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "STM32F407ZGT6.1"
+  ],
+  "symbolUuid": "73bf39db9bbe49789362173bf37ab7d5",
+  "footprintUuid": "f44c06303e5f47b2ac89d4069d6ea143",
+  "designator": "U?",
+  "c": "C19156",
+  "manufacturerPart": "STM32F407ZGT6",
+  "lcscName": "带DSP和FPU的高性能基础系列ARM Cortex-M4 MCU，具有1 MB Flash、168 MHz CPU、ART加速器、以太网和FSMC",
+  "class": "Extended Part",
+  "key": "MCU",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -45,
+     "minY": -365,
+     "maxX": 45,
+     "maxY": 365
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "PE2",
+      "x": -55,
+      "y": 355,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "PE3",
+      "x": -55,
+      "y": 345,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "PE4",
+      "x": -55,
+      "y": 335,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "PE5",
+      "x": -55,
+      "y": 325,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "5",
+      "pinName": "PE6",
+      "x": -55,
+      "y": 315,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "6",
+      "pinName": "VBAT",
+      "x": -55,
+      "y": 305,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "7",
+      "pinName": "PC13",
+      "x": -55,
+      "y": 295,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "8",
+      "pinName": "PC14",
+      "x": -55,
+      "y": 285,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "9",
+      "pinName": "PC15",
+      "x": -55,
+      "y": 275,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "10",
+      "pinName": "PF0",
+      "x": -55,
+      "y": 265,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "11",
+      "pinName": "PF1",
+      "x": -55,
+      "y": 255,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "12",
+      "pinName": "PF2",
+      "x": -55,
+      "y": 245,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "13",
+      "pinName": "PF3",
+      "x": -55,
+      "y": 235,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "14",
+      "pinName": "PF4",
+      "x": -55,
+      "y": 225,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "15",
+      "pinName": "PF5",
+      "x": -55,
+      "y": 215,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "16",
+      "pinName": "VSS",
+      "x": -55,
+      "y": 205,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "17",
+      "pinName": "VDD",
+      "x": -55,
+      "y": 195,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "18",
+      "pinName": "PF6",
+      "x": -55,
+      "y": 185,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "19",
+      "pinName": "PF7",
+      "x": -55,
+      "y": 175,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "20",
+      "pinName": "PF8",
+      "x": -55,
+      "y": 165,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "21",
+      "pinName": "PF9",
+      "x": -55,
+      "y": 155,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "22",
+      "pinName": "PF10",
+      "x": -55,
+      "y": 145,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "23",
+      "pinName": "PH0",
+      "x": -55,
+      "y": 135,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "24",
+      "pinName": "PH1",
+      "x": -55,
+      "y": 125,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "25",
+      "pinName": "NRST",
+      "x": -55,
+      "y": 115,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "26",
+      "pinName": "PC0",
+      "x": -55,
+      "y": 105,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "27",
+      "pinName": "PC1",
+      "x": -55,
+      "y": 95,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "28",
+      "pinName": "PC2",
+      "x": -55,
+      "y": 85,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "29",
+      "pinName": "PC3",
+      "x": -55,
+      "y": 75,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "30",
+      "pinName": "VDD",
+      "x": -55,
+      "y": 65,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "31",
+      "pinName": "VSSA",
+      "x": -55,
+      "y": 55,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "32",
+      "pinName": "VREF+",
+      "x": -55,
+      "y": 45,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "33",
+      "pinName": "VDDA",
+      "x": -55,
+      "y": 35,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "34",
+      "pinName": "PA0",
+      "x": -55,
+      "y": 25,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "35",
+      "pinName": "PA1",
+      "x": -55,
+      "y": 15,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "36",
+      "pinName": "PA2",
+      "x": -55,
+      "y": 5,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "37",
+      "pinName": "PA3",
+      "x": -55,
+      "y": -5,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "38",
+      "pinName": "VSS",
+      "x": -55,
+      "y": -15,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "39",
+      "pinName": "VDD",
+      "x": -55,
+      "y": -25,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "40",
+      "pinName": "PA4",
+      "x": -55,
+      "y": -35,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "41",
+      "pinName": "PA5",
+      "x": -55,
+      "y": -45,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "42",
+      "pinName": "PA6",
+      "x": -55,
+      "y": -55,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "43",
+      "pinName": "PA7",
+      "x": -55,
+      "y": -65,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "44",
+      "pinName": "PC4",
+      "x": -55,
+      "y": -75,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "45",
+      "pinName": "PC5",
+      "x": -55,
+      "y": -85,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "46",
+      "pinName": "PB0",
+      "x": -55,
+      "y": -95,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "47",
+      "pinName": "PB1",
+      "x": -55,
+      "y": -105,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "48",
+      "pinName": "PB2",
+      "x": -55,
+      "y": -115,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "49",
+      "pinName": "PF11",
+      "x": -55,
+      "y": -125,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "50",
+      "pinName": "PF12",
+      "x": -55,
+      "y": -135,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "51",
+      "pinName": "VSS",
+      "x": -55,
+      "y": -145,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "52",
+      "pinName": "VDD",
+      "x": -55,
+      "y": -155,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "53",
+      "pinName": "PF13",
+      "x": -55,
+      "y": -165,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "54",
+      "pinName": "PF14",
+      "x": -55,
+      "y": -175,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "55",
+      "pinName": "PF15",
+      "x": -55,
+      "y": -185,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "56",
+      "pinName": "PG0",
+      "x": -55,
+      "y": -195,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "57",
+      "pinName": "PG1",
+      "x": -55,
+      "y": -205,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "58",
+      "pinName": "PE7",
+      "x": -55,
+      "y": -215,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "59",
+      "pinName": "PE8",
+      "x": -55,
+      "y": -225,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "60",
+      "pinName": "PE9",
+      "x": -55,
+      "y": -235,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "61",
+      "pinName": "VSS",
+      "x": -55,
+      "y": -245,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "62",
+      "pinName": "VDD",
+      "x": -55,
+      "y": -255,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "63",
+      "pinName": "PE10",
+      "x": -55,
+      "y": -265,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "64",
+      "pinName": "PE11",
+      "x": -55,
+      "y": -275,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "65",
+      "pinName": "PE12",
+      "x": -55,
+      "y": -285,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "66",
+      "pinName": "PE13",
+      "x": -55,
+      "y": -295,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "67",
+      "pinName": "PE14",
+      "x": -55,
+      "y": -305,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "68",
+      "pinName": "PE15",
+      "x": -55,
+      "y": -315,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "69",
+      "pinName": "PB10",
+      "x": -55,
+      "y": -325,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "70",
+      "pinName": "PB11",
+      "x": -55,
+      "y": -335,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "71",
+      "pinName": "VCAP_1",
+      "x": -55,
+      "y": -345,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "72",
+      "pinName": "VDD",
+      "x": -55,
+      "y": -355,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "73",
+      "pinName": "PB12",
+      "x": 55,
+      "y": -355,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "74",
+      "pinName": "PB13",
+      "x": 55,
+      "y": -345,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "75",
+      "pinName": "PB14",
+      "x": 55,
+      "y": -335,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "76",
+      "pinName": "PB15",
+      "x": 55,
+      "y": -325,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "77",
+      "pinName": "PD8",
+      "x": 55,
+      "y": -315,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "78",
+      "pinName": "PD9",
+      "x": 55,
+      "y": -305,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "79",
+      "pinName": "PD10",
+      "x": 55,
+      "y": -295,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "80",
+      "pinName": "PD11",
+      "x": 55,
+      "y": -285,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "81",
+      "pinName": "PD12",
+      "x": 55,
+      "y": -275,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "82",
+      "pinName": "PD13",
+      "x": 55,
+      "y": -265,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "83",
+      "pinName": "VSS",
+      "x": 55,
+      "y": -255,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "84",
+      "pinName": "VDD",
+      "x": 55,
+      "y": -245,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "85",
+      "pinName": "PD14",
+      "x": 55,
+      "y": -235,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "86",
+      "pinName": "PD15",
+      "x": 55,
+      "y": -225,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "87",
+      "pinName": "PG2",
+      "x": 55,
+      "y": -215,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "88",
+      "pinName": "PG3",
+      "x": 55,
+      "y": -205,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "89",
+      "pinName": "PG4",
+      "x": 55,
+      "y": -195,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "90",
+      "pinName": "PG5",
+      "x": 55,
+      "y": -185,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "91",
+      "pinName": "PG6",
+      "x": 55,
+      "y": -175,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "92",
+      "pinName": "PG7",
+      "x": 55,
+      "y": -165,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "93",
+      "pinName": "PG8",
+      "x": 55,
+      "y": -155,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "94",
+      "pinName": "VSS",
+      "x": 55,
+      "y": -145,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "95",
+      "pinName": "VDD",
+      "x": 55,
+      "y": -135,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "96",
+      "pinName": "PC6",
+      "x": 55,
+      "y": -125,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "97",
+      "pinName": "PC7",
+      "x": 55,
+      "y": -115,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "98",
+      "pinName": "PC8",
+      "x": 55,
+      "y": -105,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "99",
+      "pinName": "PC9",
+      "x": 55,
+      "y": -95,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "100",
+      "pinName": "PA8",
+      "x": 55,
+      "y": -85,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "101",
+      "pinName": "PA9",
+      "x": 55,
+      "y": -75,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "102",
+      "pinName": "PA10",
+      "x": 55,
+      "y": -65,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "103",
+      "pinName": "PA11",
+      "x": 55,
+      "y": -55,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "104",
+      "pinName": "PA12",
+      "x": 55,
+      "y": -45,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "105",
+      "pinName": "PA13",
+      "x": 55,
+      "y": -35,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "106",
+      "pinName": "VCAP_2",
+      "x": 55,
+      "y": -25,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "107",
+      "pinName": "VSS",
+      "x": 55,
+      "y": -15,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "108",
+      "pinName": "VDD",
+      "x": 55,
+      "y": -5,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "109",
+      "pinName": "PA14",
+      "x": 55,
+      "y": 5,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "110",
+      "pinName": "PA15",
+      "x": 55,
+      "y": 15,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "111",
+      "pinName": "PC10",
+      "x": 55,
+      "y": 25,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "112",
+      "pinName": "PC11",
+      "x": 55,
+      "y": 35,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "113",
+      "pinName": "PC12",
+      "x": 55,
+      "y": 45,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "114",
+      "pinName": "PD0",
+      "x": 55,
+      "y": 55,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "115",
+      "pinName": "PD1",
+      "x": 55,
+      "y": 65,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "116",
+      "pinName": "PD2",
+      "x": 55,
+      "y": 75,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "117",
+      "pinName": "PD3",
+      "x": 55,
+      "y": 85,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "118",
+      "pinName": "PD4",
+      "x": 55,
+      "y": 95,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "119",
+      "pinName": "PD5",
+      "x": 55,
+      "y": 105,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "120",
+      "pinName": "VSS",
+      "x": 55,
+      "y": 115,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "121",
+      "pinName": "VDD",
+      "x": 55,
+      "y": 125,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "122",
+      "pinName": "PD6",
+      "x": 55,
+      "y": 135,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "123",
+      "pinName": "PD7",
+      "x": 55,
+      "y": 145,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "124",
+      "pinName": "PG9",
+      "x": 55,
+      "y": 155,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "125",
+      "pinName": "PG10",
+      "x": 55,
+      "y": 165,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "126",
+      "pinName": "PG11",
+      "x": 55,
+      "y": 175,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "127",
+      "pinName": "PG12",
+      "x": 55,
+      "y": 185,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "128",
+      "pinName": "PG13",
+      "x": 55,
+      "y": 195,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "129",
+      "pinName": "PG14",
+      "x": 55,
+      "y": 205,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "130",
+      "pinName": "VSS",
+      "x": 55,
+      "y": 215,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "131",
+      "pinName": "VDD",
+      "x": 55,
+      "y": 225,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "132",
+      "pinName": "PG15",
+      "x": 55,
+      "y": 235,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "133",
+      "pinName": "PB3",
+      "x": 55,
+      "y": 245,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "134",
+      "pinName": "PB4",
+      "x": 55,
+      "y": 255,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "135",
+      "pinName": "PB5",
+      "x": 55,
+      "y": 265,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "136",
+      "pinName": "PB6",
+      "x": 55,
+      "y": 275,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "137",
+      "pinName": "PB7",
+      "x": 55,
+      "y": 285,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "138",
+      "pinName": "BOOT0",
+      "x": 55,
+      "y": 295,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "139",
+      "pinName": "PB8",
+      "x": 55,
+      "y": 305,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "140",
+      "pinName": "PB9",
+      "x": 55,
+      "y": 315,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "141",
+      "pinName": "PE0",
+      "x": 55,
+      "y": 325,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "142",
+      "pinName": "PE1",
+      "x": 55,
+      "y": 335,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "143",
+      "pinName": "PDR_ON",
+      "x": 55,
+      "y": 345,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "144",
+      "pinName": "VDD",
+      "x": 55,
+      "y": 355,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "RS485": {
+  "name": "ADM2587EBRWZ",
+  "uuid": "f0660e7838064dd0b6cef2677d056f4f",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "ADM2587EBRWZ.1"
+  ],
+  "symbolUuid": "ec002d1d99404d6988f0200955fda7e0",
+  "footprintUuid": "c804b9b8a7874c08a1fad3e9a4543140",
+  "designator": "U?",
+  "c": "C5119494",
+  "manufacturerPart": "ADM2587EBRWZ",
+  "lcscName": "信号和电源隔离的RS-485收发器，具有±15 kV静电放电保护",
+  "class": "Extended Part",
+  "key": "RS485",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -45,
+     "minY": -55,
+     "maxX": 45,
+     "maxY": 55
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "GND1",
+      "x": -55,
+      "y": 45,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "VCC",
+      "x": -55,
+      "y": 35,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "GND1",
+      "x": -55,
+      "y": 25,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "RxD",
+      "x": -55,
+      "y": 15,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "5",
+      "pinName": "RE#",
+      "x": -55,
+      "y": 5,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "6",
+      "pinName": "DE",
+      "x": -55,
+      "y": -5,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "7",
+      "pinName": "TxD",
+      "x": -55,
+      "y": -15,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "8",
+      "pinName": "VCC",
+      "x": -55,
+      "y": -25,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "9",
+      "pinName": "GND1",
+      "x": -55,
+      "y": -35,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "10",
+      "pinName": "GND1",
+      "x": -55,
+      "y": -45,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "11",
+      "pinName": "GND2",
+      "x": 55,
+      "y": -45,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "12",
+      "pinName": "VISOOUT",
+      "x": 55,
+      "y": -35,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "13",
+      "pinName": "Y",
+      "x": 55,
+      "y": -25,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "14",
+      "pinName": "GND2",
+      "x": 55,
+      "y": -15,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "15",
+      "pinName": "Z",
+      "x": 55,
+      "y": -5,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "16",
+      "pinName": "GND2",
+      "x": 55,
+      "y": 5,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "17",
+      "pinName": "B",
+      "x": 55,
+      "y": 15,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "18",
+      "pinName": "A",
+      "x": 55,
+      "y": 25,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "19",
+      "pinName": "VISOIN",
+      "x": 55,
+      "y": 35,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "20",
+      "pinName": "GND2",
+      "x": 55,
+      "y": 45,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "LDO": {
+  "name": "AMS1117-3.3",
+  "uuid": "710e85d0901e4548925bb3e21a646fdd",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "AMS1117-3.3_C2891839.1"
+  ],
+  "symbolUuid": "f9bf0646a08f40bebd227f0a9ae9831c",
+  "footprintUuid": "20c29e37a9b84b4197418483096f9c05",
+  "designator": "U?",
+  "c": "C2891839",
+  "manufacturerPart": "AMS1117-3.3",
+  "lcscName": "3.3V 1A 12V",
+  "class": "Extended Part",
+  "key": "LDO",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -50,
+     "minY": -20,
+     "maxX": 40,
+     "maxY": 20
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "ADJ(GND)",
+      "x": -60,
+      "y": 10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "VOUT",
+      "x": -60,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "VIN",
+      "x": -60,
+      "y": -10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "VOUT",
+      "x": 50,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "DCDC": {
+  "name": "SCT2430STER",
+  "uuid": "cc2310e3bd4249c2b3fd5ce8844e4f85",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "SCT2430STER.1"
+  ],
+  "symbolUuid": "d5790ab30a304950b414356468871acd",
+  "footprintUuid": "236714646ca442a4843d26e3285daa73",
+  "designator": "U?",
+  "c": "C509397",
+  "manufacturerPart": "SCT2430STER",
+  "lcscName": "降压型 3.5A 3.8V~40V",
+  "class": "Extended Part",
+  "key": "DCDC",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -40,
+     "minY": -30,
+     "maxX": 40,
+     "maxY": 30
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "BOOT",
+      "x": -50,
+      "y": 10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "VIN",
+      "x": -50,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "EN",
+      "x": -50,
+      "y": -10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "RT/CLK",
+      "x": -50,
+      "y": -20,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "5",
+      "pinName": "FB",
+      "x": 50,
+      "y": -20,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "6",
+      "pinName": "COMP",
+      "x": 50,
+      "y": -10,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "7",
+      "pinName": "GND",
+      "x": 50,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "8",
+      "pinName": "SW",
+      "x": 50,
+      "y": 10,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "9",
+      "pinName": "EP",
+      "x": 50,
+      "y": 20,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "TVS_33V": {
+  "name": "SMBJ33A",
+  "uuid": "000fa8690a19459cb77d1e983aa1ad3a",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "SMBJ33A_C2925492.1"
+  ],
+  "symbolUuid": "8a86ac8d38f54f9cac1e602112aaaf0c",
+  "footprintUuid": "9ec3f99b2ffc4a6e9e1f062c8e0edab8",
+  "designator": "U?",
+  "c": "C2925492",
+  "manufacturerPart": "SMBJ33A",
+  "lcscName": "单向TVS 33V截止 峰值浪涌电流：11.3A",
+  "class": "Extended Part",
+  "key": "TVS_33V",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -9.5,
+     "maxX": 10.5,
+     "maxY": 9.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "C",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "A",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "TVS_485": {
+  "name": "CDSOT23-SM712-L",
+  "uuid": "62acbd85f9384bf78a768679181c2242",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CDSOT23-SM712-L.1"
+  ],
+  "symbolUuid": "43dce45cb5cf4c9196af54ee7895e75f",
+  "footprintUuid": "bdad16194d454cb292a50525f39c3ffd",
+  "designator": "D?",
+  "c": "C20617305",
+  "manufacturerPart": "CDSOT23-SM712-L",
+  "lcscName": "TVS 12V 7V截止 峰值脉冲电流：8A@8/20us",
+  "class": "Extended Part",
+  "key": "TVS_485",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -23.5,
+     "minY": -20.5,
+     "maxX": 13.5,
+     "maxY": 12.5
+    },
+    "pins": [
+     {
+      "pinNumber": "3",
+      "pinName": "3",
+      "x": -5,
+      "y": 30,
+      "side": "top",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -15,
+      "y": -20,
+      "side": "bottom",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 5,
+      "y": -20,
+      "side": "bottom",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "D_SS34": {
+  "name": "SS34_C8678",
+  "uuid": "009407eaaa604eb9b6f73cc3868f316d",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "SS34_C8678.1"
+  ],
+  "symbolUuid": "1730ed4965bc440d83c57d584a9d6a67",
+  "footprintUuid": "ae5b4041eac34ae3a0a27232f2a98886",
+  "designator": "D?",
+  "c": "C8678",
+  "manufacturerPart": "SS34",
+  "lcscName": "电压:40V 电流:3A",
+  "class": "Basic Part",
+  "key": "D_SS34",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -7.5,
+     "minY": -8.5,
+     "maxX": 5.5,
+     "maxY": 8.5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "A",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 15
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "K",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 15
+     }
+    ]
+   }
+  ]
+ },
+ "D_1N4007": {
+  "name": "1N4007(M7)SMA",
+  "uuid": "2cbdd518e5b749049a5db85d12ed7b0f",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "1N4007(M7)SMA.1"
+  ],
+  "symbolUuid": "98a66075f7be4c45bd1e16b0bb472dbd",
+  "footprintUuid": "a9e571e53dc545f1b1fbfa8a37500b34",
+  "designator": "U?",
+  "c": "C2972759",
+  "manufacturerPart": "1N4007(M7)SMA",
+  "lcscName": "1kV 1A",
+  "class": "Extended Part",
+  "key": "D_1N4007",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -7.5,
+     "maxX": 10.5,
+     "maxY": 7.5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "K",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "A",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "D_1N4148": {
+  "name": "1N4148WS_C2128",
+  "uuid": "b1fbc6c9168c437ab79ee93b712a902c",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "1N4148WS T4.1"
+  ],
+  "symbolUuid": "e454cc26c81749b3800a2233d75afb0c",
+  "footprintUuid": "346e4bfebbd04c04a9f80bbf27c6dd6a",
+  "designator": "D?",
+  "c": "C2128",
+  "manufacturerPart": "1N4148WS",
+  "lcscName": "丝印T4 100V 150mA",
+  "class": "Basic Part",
+  "key": "D_1N4148",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -5.5,
+     "minY": -6.5,
+     "maxX": 5.5,
+     "maxY": 6.5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "A",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 15
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "K",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 15
+     }
+    ]
+   }
+  ]
+ },
+ "D_BAT54S": {
+  "name": "BAT54WS_C388592",
+  "uuid": "7554dd2343cf492296f29b2b6cde5506",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "BAT54WS_C388592.1"
+  ],
+  "symbolUuid": "12aee8de8259440288c543ee2d6a38d0",
+  "footprintUuid": "346e4bfebbd04c04a9f80bbf27c6dd6a",
+  "designator": "D?",
+  "c": "C388592",
+  "manufacturerPart": "BAT54WS",
+  "lcscName": "电压:30V 电流:100mA",
+  "class": "Extended Part",
+  "key": "D_BAT54S",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -8.5,
+     "minY": -7.5,
+     "maxX": 5.5,
+     "maxY": 8.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "K",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 15
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "A",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 15
+     }
+    ]
+   }
+  ]
+ },
+ "Q_NPN": {
+  "name": "S8050-SOT-23",
+  "uuid": "1f1384a498d444c6bfeabd5a7e5779d5",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "S8050-SOT-23.1"
+  ],
+  "symbolUuid": "f19f5206816e4c85b5af08b92137250e",
+  "footprintUuid": "1392d19fb3e6495da41dcea8ac868dd8",
+  "designator": "Q?",
+  "c": "C50229533",
+  "manufacturerPart": "S8050-SOT-23",
+  "lcscName": "NPN硅晶体管，与S8550互补，有TO-92和SOT-23封装",
+  "class": "Extended Part",
+  "key": "Q_NPN",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -0.5,
+     "minY": -10.5,
+     "maxX": 10.5,
+     "maxY": 10.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "B",
+      "x": -10,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "C",
+      "x": 10,
+      "y": 20,
+      "side": "top",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "E",
+      "x": 10,
+      "y": -20,
+      "side": "bottom",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "RELAY_24V": {
+  "name": "G5NB-1A-E-DC24",
+  "uuid": "3d2189f6d05348f9a249a05aff7a1647",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "G5NB-1A-E DC24_C1524496.1"
+  ],
+  "symbolUuid": "e6ea384074b345e793cc56027d90c9af",
+  "footprintUuid": "98cd7853afe642f0b160dd8ad656bf8b",
+  "designator": "K?",
+  "c": "C1524496",
+  "manufacturerPart": "G5NB-1A-E-DC24",
+  "lcscName": "24V 5A 一组常开:1A(单刀单掷-常开)",
+  "class": "Extended Part",
+  "key": "RELAY_24V",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -50,
+     "minY": -20,
+     "maxX": 40,
+     "maxY": 20.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -30,
+      "y": -40,
+      "side": "bottom",
+      "length": 20
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 0,
+      "y": -40,
+      "side": "bottom",
+      "length": 20
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "3",
+      "x": 30,
+      "y": -40,
+      "side": "bottom",
+      "length": 20
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "4",
+      "x": -30,
+      "y": 40,
+      "side": "top",
+      "length": 20
+     }
+    ]
+   }
+  ]
+ },
+ "RTC": {
+  "name": "DS3231SN#",
+  "uuid": "e063db2c40e045e49674439b0b457352",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "DS3231SN#_C722469.1"
+  ],
+  "symbolUuid": "cfc696b566e6426d9357f0ef54fe0bf9",
+  "footprintUuid": "ea37b9227ce544de86397151aabe4a4c",
+  "designator": "U?",
+  "c": "C722469",
+  "manufacturerPart": "DS3231SN#",
+  "lcscName": "极高精度 I2C 集成实时时钟/温度补偿晶体振荡器/晶体",
+  "class": "Extended Part",
+  "key": "RTC",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -50,
+     "minY": -50,
+     "maxX": 40,
+     "maxY": 40
+    },
+    "pins": [
+     {
+      "pinNumber": "16",
+      "pinName": "SCL",
+      "x": 50,
+      "y": 40,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "15",
+      "pinName": "SDA",
+      "x": 50,
+      "y": 30,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "14",
+      "pinName": "VBAT",
+      "x": 50,
+      "y": 20,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "13",
+      "pinName": "GND",
+      "x": 50,
+      "y": 10,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "12",
+      "pinName": "N.C.",
+      "x": 50,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "11",
+      "pinName": "N.C.",
+      "x": 50,
+      "y": -10,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "10",
+      "pinName": "N.C.",
+      "x": 50,
+      "y": -20,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "9",
+      "pinName": "N.C.",
+      "x": 50,
+      "y": -30,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "8",
+      "pinName": "N.C.",
+      "x": -60,
+      "y": -30,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "7",
+      "pinName": "N.C.",
+      "x": -60,
+      "y": -20,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "6",
+      "pinName": "N.C.",
+      "x": -60,
+      "y": -10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "5",
+      "pinName": "N.C.",
+      "x": -60,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "RST#",
+      "x": -60,
+      "y": 10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "INT#/SQW",
+      "x": -60,
+      "y": 20,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "VCC",
+      "x": -60,
+      "y": 30,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "32KHZ",
+      "x": -60,
+      "y": 40,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "EEPROM": {
+  "name": "AT24C32D-SSHM-B",
+  "uuid": "ce2d6b556fe748fda732eefe4ad64e18",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "AT24C32D-SSHM-B.1"
+  ],
+  "symbolUuid": "cb89eed1fe404ea7a3fd5fff0c5c09ac",
+  "footprintUuid": "2e6932429ae745aea190762fe65ff34b",
+  "designator": "U?",
+  "c": "C615462",
+  "manufacturerPart": "AT24C32D-SSHM-B",
+  "lcscName": "AT24C32D-SSHM-B",
+  "class": "Extended Part",
+  "key": "EEPROM",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -25,
+     "minY": -25,
+     "maxX": 25,
+     "maxY": 25
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "A0",
+      "x": -35,
+      "y": 15,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "A1",
+      "x": -35,
+      "y": 5,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "A2",
+      "x": -35,
+      "y": -5,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "GND",
+      "x": -35,
+      "y": -15,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "5",
+      "pinName": "SDA",
+      "x": 35,
+      "y": -15,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "6",
+      "pinName": "SCL",
+      "x": 35,
+      "y": -5,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "7",
+      "pinName": "WP",
+      "x": 35,
+      "y": 5,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "8",
+      "pinName": "Vcc",
+      "x": 35,
+      "y": 15,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "FLASH": {
+  "name": "W25Q128JVSIQ",
+  "uuid": "fbdc8044d4b74ca5bf582d0db61383af",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "W25Q128JVSIQTR.1"
+  ],
+  "symbolUuid": "72cfb7a5f53c4d968f75786b530c12c1",
+  "footprintUuid": "6d483e710cad491795538023d8895be1",
+  "designator": "U?",
+  "c": "C97521",
+  "manufacturerPart": "W25Q128JVSIQ",
+  "lcscName": "编带 支持双路/四路SPI接口的3V、128Mbit 串行闪存",
+  "class": "Basic Part",
+  "key": "FLASH",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -40,
+     "minY": -27,
+     "maxX": 40,
+     "maxY": 27
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "CS#",
+      "x": -50,
+      "y": 15,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "DO",
+      "x": -50,
+      "y": 5,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "IO2",
+      "x": -50,
+      "y": -5,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "GND",
+      "x": -50,
+      "y": -15,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "5",
+      "pinName": "DI",
+      "x": 50,
+      "y": -15,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "6",
+      "pinName": "CLK",
+      "x": 50,
+      "y": -5,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "7",
+      "pinName": "IO3",
+      "x": 50,
+      "y": 5,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "8",
+      "pinName": "VCC",
+      "x": 50,
+      "y": 15,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "WDT": {
+  "name": "TPL5010DDCR",
+  "uuid": "66c1866589fe4fe9a09358f12110aef5",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "TPL5010DDCR.1"
+  ],
+  "symbolUuid": "754448ec70654528bea1a3f5293b55e4",
+  "footprintUuid": "47d9e12405e949c2b190fdcf22199fbb",
+  "designator": "U?",
+  "c": "C473912",
+  "manufacturerPart": "TPL5010DDCR",
+  "lcscName": "具备看门狗功能的纳瓦级功耗系统定时器",
+  "class": "Extended Part",
+  "key": "WDT",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -60,
+     "minY": -20,
+     "maxX": 60,
+     "maxY": 20
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "VDD",
+      "x": -70,
+      "y": 10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "GND",
+      "x": -70,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "DELAY/M_RST",
+      "x": -70,
+      "y": -10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "DONE",
+      "x": 70,
+      "y": -10,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "5",
+      "pinName": "WAKE",
+      "x": 70,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "6",
+      "pinName": "RSTn",
+      "x": 70,
+      "y": 10,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "ETH_PHY": {
+  "name": "LAN8720A-CP-TR",
+  "uuid": "c8d0b1824ffd4bcd9a0fc8fbaae66344",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "LAN8720A-CP-TR.1"
+  ],
+  "symbolUuid": "403b0d9c700d41e197f1e50f70fb1ced",
+  "footprintUuid": "474b7d2cca9c4e368d6daad308ce8155",
+  "designator": "U?",
+  "c": "C45223",
+  "manufacturerPart": "LAN8720A-CP-TR",
+  "lcscName": "小型RMIl 10/100以太网收发器，支持HP Auto-MDIX",
+  "class": "Extended Part",
+  "key": "ETH_PHY",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -90,
+     "minY": -70,
+     "maxX": 90,
+     "maxY": 70
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "VDD2A",
+      "x": -100,
+      "y": 50,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "LED2/nINTSEL",
+      "x": -100,
+      "y": 40,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "LED1/REGOFF",
+      "x": -100,
+      "y": 30,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "XTAL2",
+      "x": -100,
+      "y": 20,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "5",
+      "pinName": "XTAL1/CLKIN",
+      "x": -100,
+      "y": 10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "6",
+      "pinName": "VDDCR",
+      "x": -100,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "7",
+      "pinName": "RXD1/MODE1",
+      "x": -100,
+      "y": -10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "8",
+      "pinName": "RXD0/MODE0",
+      "x": -100,
+      "y": -20,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "9",
+      "pinName": "VDDIO",
+      "x": -100,
+      "y": -30,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "10",
+      "pinName": "RXER/PHYAD0",
+      "x": -100,
+      "y": -40,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "11",
+      "pinName": "CRS_DV/MODE2",
+      "x": -100,
+      "y": -50,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "12",
+      "pinName": "MDIO",
+      "x": -100,
+      "y": -60,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "13",
+      "pinName": "MDC",
+      "x": 100,
+      "y": -60,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "14",
+      "pinName": "nINT/REFCLKO",
+      "x": 100,
+      "y": -50,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "15",
+      "pinName": "nRST",
+      "x": 100,
+      "y": -40,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "16",
+      "pinName": "TXEN",
+      "x": 100,
+      "y": -30,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "17",
+      "pinName": "TXD0",
+      "x": 100,
+      "y": -20,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "18",
+      "pinName": "TXD1",
+      "x": 100,
+      "y": -10,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "19",
+      "pinName": "VDD1A",
+      "x": 100,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "20",
+      "pinName": "TXN",
+      "x": 100,
+      "y": 10,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "21",
+      "pinName": "TXP",
+      "x": 100,
+      "y": 20,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "22",
+      "pinName": "RXN",
+      "x": 100,
+      "y": 30,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "23",
+      "pinName": "RXP",
+      "x": 100,
+      "y": 40,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "24",
+      "pinName": "RBIAS",
+      "x": 100,
+      "y": 50,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "25",
+      "pinName": "EP",
+      "x": 100,
+      "y": 60,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "RJ45": {
+  "name": "HR911105A_C12074",
+  "uuid": "2e885c0ce7204691b1040f25216c14e0",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "HR911105A_C12074.1"
+  ],
+  "symbolUuid": "bcef417e86d74e26a602a98d0a6e954c",
+  "footprintUuid": "fe74267fcf154c4bbc81c5fcabd3e3c3",
+  "designator": "J?",
+  "c": "C12074",
+  "manufacturerPart": "HR911105A",
+  "lcscName": "直插 带LED",
+  "class": "Extended Part",
+  "key": "RJ45",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -90.5,
+     "minY": -90,
+     "maxX": 90,
+     "maxY": 90
+    },
+    "pins": [
+     {
+      "pinNumber": "6",
+      "pinName": "RD-",
+      "x": -110,
+      "y": 70,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "5",
+      "pinName": "5",
+      "x": -110,
+      "y": 60,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "RD+",
+      "x": -110,
+      "y": 50,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "TD+",
+      "x": -110,
+      "y": 10,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "4",
+      "x": -110,
+      "y": 20,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "TD-",
+      "x": -110,
+      "y": 30,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "7",
+      "pinName": "NC",
+      "x": -110,
+      "y": -10,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "8",
+      "pinName": "CHS GND",
+      "x": -110,
+      "y": -20,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "9",
+      "pinName": "9",
+      "x": -110,
+      "y": -40,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "10",
+      "pinName": "10",
+      "x": -110,
+      "y": -50,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "11",
+      "pinName": "11",
+      "x": -110,
+      "y": -80,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "12",
+      "pinName": "12",
+      "x": -110,
+      "y": -70,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "SH1",
+      "pinName": "SH1",
+      "x": 110,
+      "y": -60,
+      "side": "right",
+      "length": 20
+     },
+     {
+      "pinNumber": "SH2",
+      "pinName": "SH2",
+      "x": 110,
+      "y": -80,
+      "side": "right",
+      "length": 20
+     }
+    ]
+   }
+  ]
+ },
+ "BEAD": {
+  "name": "BLM18PG121SN1D",
+  "uuid": "23a291ab27a541929bca72e15b923ccd",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "BLM18PG121SN1D_C14709.1"
+  ],
+  "symbolUuid": "f23227b7e9cd4b6dac1b7161c05e367a",
+  "footprintUuid": "369762e5ba6942f8b95f861c27425f7c",
+  "designator": "L?",
+  "c": "C14709",
+  "manufacturerPart": "BLM18PG121SN1D",
+  "lcscName": "单路 0603磁珠 阻抗120Ω@100MHz",
+  "class": "Basic Part",
+  "key": "BEAD",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -17.40030749080188,
+     "minY": -4.8329037129996895,
+     "maxX": 17.182740634441018,
+     "maxY": 0.4453213224481444
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 3
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 3
+     }
+    ]
+   }
+  ]
+ },
+ "IND_10U": {
+  "name": "CKCS8040-10uH/M",
+  "uuid": "218ae1f0837e418098009ed10ac8f87d",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CKCS8040-10UH/M.1"
+  ],
+  "symbolUuid": "94be6dbfb07049e5a91bf1b4df6920e6",
+  "footprintUuid": "7c852d90c7004be4be4afcaf84401b34",
+  "designator": "L?",
+  "c": "C354639",
+  "manufacturerPart": "CKCS8040-10uH/M",
+  "lcscName": "10uH ±20% 3.6A",
+  "class": "Extended Part",
+  "key": "IND_10U",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -16.499999999999986,
+     "minY": -4.500050059290671,
+     "maxX": 16.500049999985535,
+     "maxY": 0.5200000000029864
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 4
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 4
+     }
+    ]
+   }
+  ]
+ },
+ "XTAL_8M": {
+  "name": "X22EL89COI-111YLC-8M",
+  "uuid": "65f2dfd160ca44039d8428f83ddffc51",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "X22EL89COI-111YLC-8M.1"
+  ],
+  "symbolUuid": "ef7df42960394833ad2b1e73c03467c2",
+  "footprintUuid": "ce558765ed07476b8fe574b158253218",
+  "designator": "X?",
+  "c": "C42448903",
+  "manufacturerPart": "X22EL89COI-111YLC-8M",
+  "lcscName": "YSX320GA 8MHZ 12PF ±10PPM -40~85℃ (±20PPM)",
+  "class": "Extended Part",
+  "key": "XTAL_8M",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -7.5,
+     "maxX": 10.5,
+     "maxY": 7.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "XTAL_25M": {
+  "name": "XXCEELNANF-25MHZ",
+  "uuid": "45e0c084f97d4686b77f81cb24efcdc3",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "XXCEELNANF-25MHZ.1"
+  ],
+  "symbolUuid": "7ca13145621f465dbe2cc72d9142cd9b",
+  "footprintUuid": "7ad2c95bfc5a4739a91ef8a01dcb9dc1",
+  "designator": "X?",
+  "c": "C117869",
+  "manufacturerPart": "XXCEELNANF-25MHZ",
+  "lcscName": "25MHz ±30ppm 10pF",
+  "class": "Extended Part",
+  "key": "XTAL_25M",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -20.5,
+     "minY": -20,
+     "maxX": 20.5,
+     "maxY": 20
+    },
+    "pins": [
+     {
+      "pinNumber": "4",
+      "pinName": "GND",
+      "x": -30,
+      "y": 10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "GND",
+      "x": 30,
+      "y": -10,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "OSC1",
+      "x": -30,
+      "y": -10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "OSC2",
+      "x": 30,
+      "y": 10,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "LED_R": {
+  "name": "KT-0603R",
+  "uuid": "044668f4d8a64015bfbf32f95a0f5c4c",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "KT-0603R.1"
+  ],
+  "symbolUuid": "bcddfae8744546fc94f42ec3b23dc337",
+  "footprintUuid": "62b10f25130548cc8d861cd3df9de79c",
+  "designator": "LED?",
+  "c": "C2286",
+  "manufacturerPart": "KT-0603R",
+  "lcscName": "0603 红灯 高亮",
+  "class": "Basic Part",
+  "key": "LED_R",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -15,
+     "minY": -8,
+     "maxX": 5,
+     "maxY": 17
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "K",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 15
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "A",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 15
+     }
+    ]
+   }
+  ]
+ },
+ "LED_G": {
+  "name": "KT-0603G",
+  "uuid": "17e44128d9844dfbbaa973c52676ba94",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "0603 Green 509-620mcd.1"
+  ],
+  "symbolUuid": "f08da72b9d7f45febf4832ec10eadf2f",
+  "footprintUuid": "52397efb0c114c5ca131f1a452e65163",
+  "designator": "LED?",
+  "c": "C12624",
+  "manufacturerPart": "KT-0603G",
+  "lcscName": "0603 翠绿 高亮",
+  "class": "Extended Part",
+  "key": "LED_G",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -15.5,
+     "minY": -17.5,
+     "maxX": 5.5,
+     "maxY": 8.5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "A",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 15
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "K",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 15
+     }
+    ]
+   }
+  ]
+ },
+ "LED_Y": {
+  "name": "KT-0603Y",
+  "uuid": "4b4ca746c49046d2bac3797fec08faf2",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "0603YYellow light 90-110.1"
+  ],
+  "symbolUuid": "6e259aca91094e038ad8c5c878d3650b",
+  "footprintUuid": "c860716f67464bd9a89f0b87ed0556b3",
+  "designator": "LED?",
+  "c": "C2287",
+  "manufacturerPart": "KT-0603Y",
+  "lcscName": "0603 黄灯 高亮",
+  "class": "Extended Part",
+  "key": "LED_Y",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -5.5,
+     "minY": -12.5,
+     "maxX": 15.5,
+     "maxY": 13.5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "K",
+      "x": 20,
+      "y": -5,
+      "side": "right",
+      "length": 15
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "A",
+      "x": -20,
+      "y": -5,
+      "side": "left",
+      "length": 15
+     }
+    ]
+   }
+  ]
+ },
+ "SW_DIP1": {
+  "name": "DSIC01LSGET",
+  "uuid": "c360b0ab6abd43b28bac259e10ba4d47",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "DSIC01LSGET_C402914.1"
+  ],
+  "symbolUuid": "023e61bda37b43be83b04257396f1647",
+  "footprintUuid": "3690b13025104bbe9b044d590236c034",
+  "designator": "SW?",
+  "c": "C402914",
+  "manufacturerPart": "DSIC01LSGET",
+  "lcscName": "平拨,凸起式 1位",
+  "class": "Extended Part",
+  "key": "SW_DIP1",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -20.5,
+     "maxX": 10.5,
+     "maxY": 20.5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "A2",
+      "x": 0,
+      "y": -30,
+      "side": "bottom",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "A1",
+      "x": 0,
+      "y": 30,
+      "side": "top",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "SW_TACT": {
+  "name": "TS-1088-AR02026",
+  "uuid": "da3958165e554bb1bbba8c07a2bda7a3",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "TS-1088-AR02026.1"
+  ],
+  "symbolUuid": "c3087379ae104ecabd09a7f5b78db4c1",
+  "footprintUuid": "db3bfeef71f34042ae3f17175e607d63",
+  "designator": "SW?",
+  "c": "C52175904",
+  "manufacturerPart": "TS-1088-AR02026",
+  "lcscName": "3.9mm*3mm*2mm 12V 50mA",
+  "class": "Extended Part",
+  "key": "SW_TACT",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -20.5,
+     "minY": -7.5,
+     "maxX": 20.5,
+     "maxY": 0.5000000000000004
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -30,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 30,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "BUZZER": {
+  "name": "TMB12A05",
+  "uuid": "21989be0f242489086523a63d41e04d7",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "TMB12A05_C781860.1"
+  ],
+  "symbolUuid": "a025d6d4313f4312a958d2ec84622523",
+  "footprintUuid": "7e7dc36c97de4e34bf6f8168571c1221",
+  "designator": "BUZZER?",
+  "c": "C781860",
+  "manufacturerPart": "TMB12A05",
+  "lcscName": "有源电磁式蜂鸣器",
+  "class": "Extended Part",
+  "key": "BUZZER",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -23.5,
+     "maxX": 10.5,
+     "maxY": 23.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -30,
+      "y": 10,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": -30,
+      "y": -10,
+      "side": "left",
+      "length": 20
+     }
+    ]
+   }
+  ]
+ },
+ "BAT_HOLDER": {
+  "name": "KH-BS1220-2-SMT",
+  "uuid": "63fb42fb6be14fc488a563d3c1b91d05",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "KH-BS1220-2-SMT.1"
+  ],
+  "symbolUuid": "b15b2c6ab2fd42988ef2be8967210182",
+  "footprintUuid": "5d795f6c45514ae8b8ed6c209c630ca6",
+  "designator": "U?",
+  "c": "C5365932",
+  "manufacturerPart": "KH-BS1220-2-SMT",
+  "lcscName": "电池底座 适用电池:CR1220",
+  "class": "Extended Part",
+  "key": "BAT_HOLDER",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -9.5,
+     "maxX": 10.5,
+     "maxY": 7.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "CONN_2P": {
+  "name": "KF128-5.0-2P",
+  "uuid": "b9b264d6c4fb4942b99271a28c6c6adc",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "KF128-5.0-2P.1"
+  ],
+  "symbolUuid": "fea4325aab6f4013b8555b508132ce24",
+  "footprintUuid": "0ade5ff2d32d49c09edf59e4bf899da2",
+  "designator": "U?",
+  "c": "C474950",
+  "manufacturerPart": "KF128-5.0-2P",
+  "lcscName": "1x2P 5mm 直插 排数:1 每排P数:2",
+  "class": "Extended Part",
+  "key": "CONN_2P",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -15,
+     "maxX": 10,
+     "maxY": 15
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 5,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": -20,
+      "y": -5,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "CONN_3P": {
+  "name": "KF128-5.0-3P",
+  "uuid": "2fd3af1219734997a2a2bec46273fc4a",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "KF128-5.0-3P.1"
+  ],
+  "symbolUuid": "157af2a639d24b7a8ffce8cc4bd47bb4",
+  "footprintUuid": "b81710ddea884e188f0e179460b0bc21",
+  "designator": "U?",
+  "c": "C474951",
+  "manufacturerPart": "KF128-5.0-3P",
+  "lcscName": "1x3P 5mm 直插 排数:1 每排P数:3",
+  "class": "Extended Part",
+  "key": "CONN_3P",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -20,
+     "maxX": 10,
+     "maxY": 20
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "3",
+      "x": -20,
+      "y": -10,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "CONN_4P": {
+  "name": "KF128-5.0-4P",
+  "uuid": "7f63cce158b946d7a285095b827cb8d8",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "KF128-5.0-4P.1"
+  ],
+  "symbolUuid": "ebcb9840f0704ac096fa76c70d8e5c69",
+  "footprintUuid": "19e59a3477f44c15ad39404e076bafae",
+  "designator": "U?",
+  "c": "C46970683",
+  "manufacturerPart": "KF128-5.0-4P",
+  "lcscName": "KF128-5.0-4P",
+  "class": "Extended Part",
+  "key": "CONN_4P",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": 0,
+     "minY": -30,
+     "maxX": 20,
+     "maxY": 20
+    },
+    "pins": [
+     {
+      "pinNumber": "4",
+      "pinName": "4",
+      "x": -10,
+      "y": -10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "3",
+      "x": -10,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": -10,
+      "y": 10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -10,
+      "y": 20,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "CONN_5P": {
+  "name": "KF128-5.0-5P",
+  "uuid": "a0e9e55256844f408da2a30b39a9c4d5",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "KF128-5.0-5P.1"
+  ],
+  "symbolUuid": "5775321915054001a6f2de8491dc07a5",
+  "footprintUuid": "225a49a3b3f0498cb5689cb5562c4e8a",
+  "designator": "U?",
+  "c": "C49339888",
+  "manufacturerPart": "KF128-5.0-5P",
+  "lcscName": "KF128-5.0-5P",
+  "class": "Extended Part",
+  "key": "CONN_5P",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -30,
+     "maxX": 10,
+     "maxY": 30
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 20,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": -20,
+      "y": 10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "3",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "4",
+      "x": -20,
+      "y": -10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "5",
+      "pinName": "5",
+      "x": -20,
+      "y": -20,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "HDR_4P": {
+  "name": "单排直插排针 1*4P 2.54mm",
+  "uuid": "0eff65726a5a4b7b92218883685538f1",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "1*4P 2.54MM.1"
+  ],
+  "symbolUuid": "0c4f4799295845e980fa4101dc47a73b",
+  "footprintUuid": "3eda600b7fdf40adb430407acbed2215",
+  "designator": "U?",
+  "c": "C2887121",
+  "manufacturerPart": "单排直插排针 1*4P 2.54mm",
+  "lcscName": "单排直插排针 1*4P 2.54mm",
+  "class": "Extended Part",
+  "key": "HDR_4P",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -25,
+     "maxX": 10,
+     "maxY": 25
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 15,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": -20,
+      "y": 5,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "3",
+      "x": -20,
+      "y": -5,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "4",
+      "x": -20,
+      "y": -15,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_100N": {
+  "name": "CC0603X7R50V104KN",
+  "uuid": "4b3eb2f90f1e4f8fa8e5ae35947b0811",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CC0603X7R50V104KN.1"
+  ],
+  "symbolUuid": "e4f4012323204c57b16b725b21a6bcf3",
+  "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+  "designator": "C?",
+  "c": "C53084449",
+  "manufacturerPart": "CC0603X7R50V104KN",
+  "lcscName": "100nF ±10% 50V",
+  "class": "Extended Part",
+  "key": "C_100N",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -8.5,
+     "maxX": 10.5,
+     "maxY": 8.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_2U2": {
+  "name": "CL10A225KO8NNNC",
+  "uuid": "6190094a031a4d0abfa2344d5a476e28",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CL10A225KO8NNNC.1"
+  ],
+  "symbolUuid": "0a34d8376e93480098d57d024896cc28",
+  "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+  "designator": "C?",
+  "c": "C23630",
+  "manufacturerPart": "CL10A225KO8NNNC",
+  "lcscName": "2.2uF ±10% 16V",
+  "class": "Basic Part",
+  "key": "C_2U2",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -5.5,
+     "minY": -8.5,
+     "maxX": 5.5,
+     "maxY": 8.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -15,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 15,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_10U": {
+  "name": "CL10A106KP8NNNC",
+  "uuid": "80646d555bcf4558bdde69f7f0e5dc8d",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CL10A106KP8NNNC.1"
+  ],
+  "symbolUuid": "05254382fb9c403fb13b612218a7ea4f",
+  "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+  "designator": "C?",
+  "c": "C19702",
+  "manufacturerPart": "CL10A106KP8NNNC",
+  "lcscName": "10uF ±10% 10V",
+  "class": "Basic Part",
+  "key": "C_10U",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -8.5,
+     "maxX": 10.5,
+     "maxY": 8.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_22U_0805": {
+  "name": "CL21A226MAQNNNE",
+  "uuid": "159c3da60be9490abf4e97599788a0d5",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CL21A226MAQNNNE.1"
+  ],
+  "symbolUuid": "a945ad0780e84529829fad9eef7941b6",
+  "footprintUuid": "ccb32feceadc4298b406326a506ce8e7",
+  "designator": "C?",
+  "c": "C45783",
+  "manufacturerPart": "CL21A226MAQNNNE",
+  "lcscName": "22uF ±20% 25V",
+  "class": "Basic Part",
+  "key": "C_22U_0805",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -8,
+     "maxX": 10,
+     "maxY": 8
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_10U_0805": {
+  "name": "CL21A106KAYNNNE",
+  "uuid": "f0c7df795bfa440791f22a6df319d993",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CL21A106KAYNNNE_C2980800.1"
+  ],
+  "symbolUuid": "b7e8811d3113481c845f3be2813a33c8",
+  "footprintUuid": "ccb32feceadc4298b406326a506ce8e7",
+  "designator": "C?",
+  "c": "C2980800",
+  "manufacturerPart": "CL21A106KAYNNNE",
+  "lcscName": "CL21A106KAYNNNE",
+  "class": "Extended Part",
+  "key": "C_10U_0805",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -8,
+     "minY": -10,
+     "maxX": 8,
+     "maxY": 10
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 0,
+      "y": 20,
+      "side": "top",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": 0,
+      "y": -20,
+      "side": "bottom",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_1U_0805": {
+  "name": "CT41G-0805-2X1-50V-1uF-K(N)",
+  "uuid": "38a2a254e816493eaf107e20ba91efc0",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CT41G-0805-2X1-50V-1μF-K(N).1"
+  ],
+  "symbolUuid": "7bcb5802b778444b92151f1edf5b54b7",
+  "footprintUuid": "ccb32feceadc4298b406326a506ce8e7",
+  "designator": "C?",
+  "c": "C141772",
+  "manufacturerPart": "CT41G-0805-2X1-50V-1uF-K(N)",
+  "lcscName": "1uF ±10% 50V",
+  "class": "Extended Part",
+  "key": "C_1U_0805",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -8.5,
+     "minY": -10.5,
+     "maxX": 8.5,
+     "maxY": 10.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": 0,
+      "y": -20,
+      "side": "bottom",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 0,
+      "y": 20,
+      "side": "top",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_47U_50V": {
+  "name": "RVT47UF50V67RV0029",
+  "uuid": "68e00a85ed024ed0a061fc209d8eb7df",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "RVT47UF50V67RV0029.1"
+  ],
+  "symbolUuid": "16b1fbe298254764a3c04373ff6c415d",
+  "footprintUuid": "f2cfcefe880841b4a5348c62efb1c770",
+  "designator": "C?",
+  "c": "C2887275",
+  "manufacturerPart": "RVT47UF50V67RV0029",
+  "lcscName": "47uF ±20% 50V",
+  "class": "Extended Part",
+  "key": "C_47U_50V",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -7.529999999999993,
+     "maxX": 10.5,
+     "maxY": 7.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_27P": {
+  "name": "CSA0603C0G270J500JT",
+  "uuid": "8cec5423db4c4fa5b620407d83a684e4",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CSA0603C0G270J500JT.1"
+  ],
+  "symbolUuid": "8c9a755c1a58487999ac8076bdfa561b",
+  "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+  "designator": "C?",
+  "c": "C18220912",
+  "manufacturerPart": "CSA0603C0G270J500JT",
+  "lcscName": "27pF ±5% 50V",
+  "class": "Extended Part",
+  "key": "C_27P",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -8.5,
+     "maxX": 10.5,
+     "maxY": 8.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_18P": {
+  "name": "CGA0603C0G180J500JT",
+  "uuid": "7a415c59d9ce408592f1329eb9541dfd",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CGA0603C0G180J500JT.1"
+  ],
+  "symbolUuid": "b52948eb2585444398f85645e62376e2",
+  "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+  "designator": "C?",
+  "c": "C45359934",
+  "manufacturerPart": "CGA0603C0G180J500JT",
+  "lcscName": "18pF ±5% 50V",
+  "class": "",
+  "key": "C_18P",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -8.5,
+     "maxX": 10.5,
+     "maxY": 8.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_1N": {
+  "name": "CC0603KPX7R9BB102",
+  "uuid": "50f0b8238c804dd8b48591231469ba5d",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CC0603KPX7R9BB102.1"
+  ],
+  "symbolUuid": "cede10e13791408eb3b44bafd961285c",
+  "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+  "designator": "C?",
+  "c": "C1853077",
+  "manufacturerPart": "CC0603KPX7R9BB102",
+  "lcscName": "1nF ±10% 50V",
+  "class": "Extended Part",
+  "key": "C_1N",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -8.5,
+     "maxX": 10.5,
+     "maxY": 8.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_10K": {
+  "name": "0603WAF1002T5E",
+  "uuid": "b948db94476e4027ac8953235755ec96",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "0603WAF1002T5E.1"
+  ],
+  "symbolUuid": "e23085a8f904493eb2ce369cbc1b267c",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C25804",
+  "manufacturerPart": "0603WAF1002T5E",
+  "lcscName": "厚膜电阻 10kΩ ±1% 100mW",
+  "class": "Basic Part",
+  "key": "R_10K",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -4,
+     "maxX": 10,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_1K": {
+  "name": "0603WAF1001T5E",
+  "uuid": "18db11499a04403ba8c98e2f7a687fbc",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "0603WAF1001T5E.1"
+  ],
+  "symbolUuid": "25bf754adc304483add0d0d9357319e3",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C21190",
+  "manufacturerPart": "0603WAF1001T5E",
+  "lcscName": "1kΩ ±1% 100mW 厚膜电阻",
+  "class": "Basic Part",
+  "key": "R_1K",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -4,
+     "maxX": 10,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_100R": {
+  "name": "0603WAF1000T5E",
+  "uuid": "5303080f43d74b41ae76fc5142aa97e5",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "0603WAF1000T5E.1"
+  ],
+  "symbolUuid": "22d0f9a0d19246ba9a49e0617e0d8ef8",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C22775",
+  "manufacturerPart": "0603WAF1000T5E",
+  "lcscName": "100Ω ±1% 100mW 厚膜电阻",
+  "class": "Basic Part",
+  "key": "R_100R",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -4,
+     "maxX": 10,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_100K": {
+  "name": "0603WAF1003T5E",
+  "uuid": "40ff282b3d594c33b798d1707d8406cb",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "0603WAF1003T5E.1"
+  ],
+  "symbolUuid": "6d3562bdc96243ae97feaf073d2c8f4e",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C25803",
+  "manufacturerPart": "0603WAF1003T5E",
+  "lcscName": "厚膜电阻 100kΩ ±1% 100mW",
+  "class": "Basic Part",
+  "key": "R_100K",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -4,
+     "maxX": 10,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_22R": {
+  "name": "0603WAF220JT5E",
+  "uuid": "dc350a4449fc446cb76492694e54aa4c",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "0603WAF220JT5E.1"
+  ],
+  "symbolUuid": "7b764cce74a145b9b19cbfb2cf5035e3",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C23345",
+  "manufacturerPart": "0603WAF220JT5E",
+  "lcscName": "22Ω ±1% 100mW 厚膜电阻",
+  "class": "Basic Part",
+  "key": "R_22R",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -4,
+     "maxX": 10,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_2K": {
+  "name": "RMC06032K1%N",
+  "uuid": "12e2f2015cb04d009ccebbfd44208923",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "RMC06032K1%N.1"
+  ],
+  "symbolUuid": "bd92f3beb4174c1695ed2b65247dfa23",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C269421",
+  "manufacturerPart": "RMC06032K1%N",
+  "lcscName": "厚膜电阻 2kΩ ±1% 100mW",
+  "class": "Extended Part",
+  "key": "R_2K",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -4,
+     "maxX": 10,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_4K7": {
+  "name": "HoLTT0603-1/10W-4.7K-1%",
+  "uuid": "dbf34257462145a8b9c176dda48ee0d3",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "HOLTT0603-1/10W-4.7K-1%.1"
+  ],
+  "symbolUuid": "4339e43a85d54a589ae23f0e595d629a",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C2904521",
+  "manufacturerPart": "HoLTT0603-1/10W-4.7K-1%",
+  "lcscName": "厚膜电阻 4.7kΩ ±1% 100mW",
+  "class": "Extended Part",
+  "key": "R_4K7",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -5,
+     "maxX": 10,
+     "maxY": 5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_680R": {
+  "name": "RMC06036801%N",
+  "uuid": "e7f79cf58d0e484d8d8cab9f9b322277",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "RMC06036801%N.1"
+  ],
+  "symbolUuid": "e4111380e2324dadb34c2cbb5be557d7",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C325626",
+  "manufacturerPart": "RMC06036801%N",
+  "lcscName": "厚膜电阻 680Ω ±1% 100mW",
+  "class": "Extended Part",
+  "key": "R_680R",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -4,
+     "maxX": 10,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_1K5": {
+  "name": "RMC06031.5K1%N",
+  "uuid": "751cc97db9c34c9181c1f9d17ce76fb2",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "RMC06031.5K1%N.1"
+  ],
+  "symbolUuid": "69d941fc621d4e4b99c4399d81746fb2",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C269443",
+  "manufacturerPart": "RMC06031.5K1%N",
+  "lcscName": "厚膜电阻 1.5kΩ ±1% 100mW",
+  "class": "Extended Part",
+  "key": "R_1K5",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -4,
+     "maxX": 10,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_2K2": {
+  "name": "RMC06032.2K1%N",
+  "uuid": "1c1bd25678664396b831f7df074be2c9",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "RMC06032.2K1%N.1"
+  ],
+  "symbolUuid": "da381d5f2eee4a4fb48d5a993eec4ff8",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C325591",
+  "manufacturerPart": "RMC06032.2K1%N",
+  "lcscName": "2.2kΩ ±1% 100mW",
+  "class": "Extended Part",
+  "key": "R_2K2",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -4,
+     "maxX": 10,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_53K6": {
+  "name": "RMC060353.6K1%N",
+  "uuid": "e0340f89b1ba4f58b0d1946f8f10c086",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "RMC060353.6K1%N.1"
+  ],
+  "symbolUuid": "cbac47b02bed493795ebda2c5334d90a",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C269499",
+  "manufacturerPart": "RMC060353.6K1%N",
+  "lcscName": "厚膜电阻 53.6kΩ ±1% 100mW",
+  "class": "Extended Part",
+  "key": "R_53K6",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -4,
+     "maxX": 10,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_10K2": {
+  "name": "RMC060310.2K1%N",
+  "uuid": "656bc147adfc48ba9c19c905fdcdb27c",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "RMC060310.2K1%N.1"
+  ],
+  "symbolUuid": "c75ac9aa5fc04aa1ae9be9e37684e3db",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C269897",
+  "manufacturerPart": "RMC060310.2K1%N",
+  "lcscName": "厚膜电阻 10.2kΩ ±1% 100mW",
+  "class": "Extended Part",
+  "key": "R_10K2",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -4,
+     "maxX": 10,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_3N3": {
+  "name": "06035C332K4Z2A",
+  "uuid": "fd0be9fa6e97403eb334ddc2b86b0667",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "06035C332K4Z2A.1"
+  ],
+  "symbolUuid": "d15ad156b0fa4ba980a068454486dc4d",
+  "footprintUuid": "76d6c29a47804db487f8a92b2621751b",
+  "designator": "U?",
+  "c": "C5348547",
+  "manufacturerPart": "06035C332K4Z2A",
+  "lcscName": "3.3nF ±10% 50V",
+  "value": "3.3nF",
+  "class": "Extended Part",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -8.5,
+     "maxX": 10.5,
+     "maxY": 8.5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_200K": {
+  "name": "ERA-3AED204V",
+  "uuid": "b2be528fb13346f2a6734d80f103af86",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "ERA-3AED204V.1"
+  ],
+  "symbolUuid": "15d8aeb316d84f36ad6aba35d5c35f2f",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C2092627",
+  "manufacturerPart": "ERA-3AED204V",
+  "lcscName": "薄膜电阻 200kΩ ±0.5% 100mW",
+  "value": "200kΩ",
+  "class": "Extended Part",
+  "key": "R_200K",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -5,
+     "maxX": 10,
+     "maxY": 5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_1M": {
+  "name": "AC0603FR-131ML",
+  "uuid": "d37d4bb3e90e470baab9fbd3511273e6",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "AC0603FR-131ML.1"
+  ],
+  "symbolUuid": "27c97e47bb004552ae77da9ae3475920",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "designator": "R?",
+  "c": "C3997405",
+  "manufacturerPart": "AC0603FR-131ML",
+  "lcscName": "厚膜电阻 1MΩ ±1% 100mW",
+  "value": "1MΩ",
+  "class": "Extended Part",
+  "key": "R_1M",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -5,
+     "maxX": 10,
+     "maxY": 5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_10R_0805": {
+  "name": "CRCW080510R0JNEAHP",
+  "uuid": "eafb54aed0e141c7b08ce90e2f3aa815",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CRCW080510R0JNEAHP.1"
+  ],
+  "symbolUuid": "2ad03d50a6db45c4b284852d70ae87fd",
+  "footprintUuid": "6cfdf2d0c1ca4752bd1a0125f55b71e9",
+  "designator": "R?",
+  "c": "C844390",
+  "manufacturerPart": "CRCW080510R0JNEAHP",
+  "lcscName": "厚膜电阻 10Ω ±5% 500mW",
+  "value": "10Ω",
+  "class": "Extended Part",
+  "key": "R_10R_0805",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -5,
+     "maxX": 10,
+     "maxY": 5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "C_4U7_50V": {
+  "name": "CGA0805X7R475K500MT",
+  "uuid": "b29e2d39d2fb42bc9e47a4767ff79c5b",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "CGA0805X7R475K500MT.1"
+  ],
+  "symbolUuid": "1dad143ff7e4418ab13de6fd40b51dc2",
+  "footprintUuid": "ccb32feceadc4298b406326a506ce8e7",
+  "designator": "C?",
+  "c": "C6119944",
+  "manufacturerPart": "CGA0805X7R475K500MT",
+  "lcscName": "4.7uF ±10% 50V",
+  "value": "4.7uF",
+  "class": "Extended Part",
+  "key": "C_4U7_50V",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -8.5,
+     "maxX": 10.5,
+     "maxY": 8.5
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "OPTO": {
+  "name": "LTV-817S-TA1-C",
+  "uuid": "94b92fd4314c44a989f28fa11fba3d03",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "subPartNames": [
+   "LTV-817S-TA1-C.1"
+  ],
+  "symbolUuid": "4212562a16fc4630bc47d40c636960ff",
+  "footprintUuid": "0565fa1ab6394613a6201b702f57bf60",
+  "designator": "U?",
+  "c": "C109227",
+  "manufacturerPart": "LTV-817S-TA1-C",
+  "lcscName": "DC输入 隔离电压(rms):5000V",
+  "key": "OPTO",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -25.5,
+     "minY": -17,
+     "maxX": 25.5,
+     "maxY": 17
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -45,
+      "y": 10,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": -45,
+      "y": -10,
+      "side": "left",
+      "length": 20
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "3",
+      "x": 45,
+      "y": -10,
+      "side": "right",
+      "length": 20
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "4",
+      "x": 45,
+      "y": 10,
+      "side": "right",
+      "length": 20
+     }
+    ]
+   }
+  ]
+ },
+ "HDR_5P": {
+  "name": "2.54mm 1*5P 直排针",
+  "uuid": "e2ae8b0c17dd425aa2f9a1952b667332",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "symbolUuid": "0af053a4335049cc88e1bf679efb2bba",
+  "footprintUuid": "5674daca25334cc8852b80aa853eefb5",
+  "c": "C50951",
+  "manufacturerPart": "2.54mm 1*5P 直排针",
+  "lcscName": "2.54mm 1*5P 直排针",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -30,
+     "maxX": 10,
+     "maxY": 30
+    },
+    "pins": [
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 20,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": -20,
+      "y": 10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "3",
+      "pinName": "3",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "4",
+      "pinName": "4",
+      "x": -20,
+      "y": -10,
+      "side": "left",
+      "length": 10
+     },
+     {
+      "pinNumber": "5",
+      "pinName": "5",
+      "x": -20,
+      "y": -20,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "PPTC": {
+  "name": "SMD100L-60V",
+  "uuid": "0037858ea210490599dc4b9fdaac8862",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "symbolUuid": "215330ff34904965adf2e7c36f45eab2",
+  "footprintUuid": "3ee2c03302994efaae5ec25912fe452b",
+  "c": "C6851474",
+  "manufacturerPart": "SMD100L-60V",
+  "lcscName": "60V 1A",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10.5,
+     "minY": -4,
+     "maxX": 10.5,
+     "maxY": 4
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_20K": {
+  "name": "ABD03K203JT",
+  "uuid": "f9f9452204f44bf6bac12714c7ad3fd8",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "symbolUuid": "7c903a5f8519452fafd6c934e0f961e4",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "c": "C5139561",
+  "manufacturerPart": "ABD03K203JT",
+  "lcscName": "厚膜电阻 20kΩ ±5% 100mW",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -5,
+     "maxX": 10,
+     "maxY": 5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_16K9": {
+  "name": "GR0603F16K9T5G00",
+  "uuid": "aa66474fa3cb4b3eb08ec60f85a1b900",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "symbolUuid": "e5d4cfd0025545a5b16c50d4c1bbfb52",
+  "footprintUuid": "50b4943912284dab97752312e589e9e2",
+  "c": "C49653866",
+  "manufacturerPart": "GR0603F16K9T5G00",
+  "lcscName": "厚膜电阻 16.9kΩ ±1% 100mW",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -5,
+     "maxX": 10,
+     "maxY": 5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ },
+ "R_120": {
+  "name": "HRC0805F1200FNTN",
+  "uuid": "921f6ba3356a440b8f751ed183f89d8f",
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "symbolUuid": "5831d7c6abe647c1aa4a5a2d1bee7c68",
+  "footprintUuid": "6cfdf2d0c1ca4752bd1a0125f55b71e9",
+  "c": "C54921099",
+  "manufacturerPart": "HRC0805F1200FNTN",
+  "lcscName": "厚膜电阻 120Ω ±1% 125mW",
+  "geometry": [
+   {
+    "subPartName": "",
+    "bodyBBox": {
+     "minX": -10,
+     "minY": -5,
+     "maxX": 10,
+     "maxY": 5
+    },
+    "pins": [
+     {
+      "pinNumber": "2",
+      "pinName": "2",
+      "x": 20,
+      "y": 0,
+      "side": "right",
+      "length": 10
+     },
+     {
+      "pinNumber": "1",
+      "pinName": "1",
+      "x": -20,
+      "y": 0,
+      "side": "left",
+      "length": 10
+     }
+    ]
+   }
+  ]
+ }
+}

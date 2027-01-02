@@ -1,0 +1,393 @@
+{
+ "checkedAssignedPins": 1135,
+ "mismatches": [
+  {
+   "des": "U8",
+   "pin": "1",
+   "expected": "ETHR_3V3A",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "2",
+   "expected": "ETHR_3V3",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "3",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "4",
+   "expected": "ETHR_XTAL2",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "5",
+   "expected": "ETHR_XTAL1",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "6",
+   "expected": "ETHR_VDDCR",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "7",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "8",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "9",
+   "expected": "ETHR_3V3",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "10",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "11",
+   "expected": "ETHR_CRS_DV",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "12",
+   "expected": "ETHR_MDIO",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "13",
+   "expected": "ETHR_MDC",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "14",
+   "expected": "ETHR_REFCLKO",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "15",
+   "expected": "ETHR_NRST",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "16",
+   "expected": "ETHR_TXEN",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "17",
+   "expected": "ETHR_TXD0",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "18",
+   "expected": "ETHR_TXD1",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "19",
+   "expected": "ETHR_3V3A",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "20",
+   "expected": "ETHR_TXN",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "21",
+   "expected": "ETHR_TXP",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "22",
+   "expected": "ETHR_RXN",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "23",
+   "expected": "ETHR_RXP",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "24",
+   "expected": "ETHR_RBIAS",
+   "actual": ""
+  },
+  {
+   "des": "U8",
+   "pin": "25",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "C49",
+   "pin": "1",
+   "expected": "ETHR_VDDCR",
+   "actual": ""
+  },
+  {
+   "des": "C49",
+   "pin": "2",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "C50",
+   "pin": "1",
+   "expected": "ETHR_VDDCR",
+   "actual": ""
+  },
+  {
+   "des": "C50",
+   "pin": "2",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "C51",
+   "pin": "1",
+   "expected": "ETHR_3V3",
+   "actual": ""
+  },
+  {
+   "des": "C51",
+   "pin": "2",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "C52",
+   "pin": "1",
+   "expected": "ETHR_3V3A",
+   "actual": ""
+  },
+  {
+   "des": "C52",
+   "pin": "2",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "C53",
+   "pin": "1",
+   "expected": "ETHR_3V3",
+   "actual": ""
+  },
+  {
+   "des": "C53",
+   "pin": "2",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "C54",
+   "pin": "1",
+   "expected": "ETHR_VDDCR",
+   "actual": ""
+  },
+  {
+   "des": "C54",
+   "pin": "2",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "R28",
+   "pin": "2",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "R28",
+   "pin": "1",
+   "expected": "ETHR_RBIAS",
+   "actual": ""
+  },
+  {
+   "des": "R29",
+   "pin": "2",
+   "expected": "ETHR_NRST",
+   "actual": ""
+  },
+  {
+   "des": "R29",
+   "pin": "1",
+   "expected": "ETHR_3V3",
+   "actual": ""
+  },
+  {
+   "des": "C55",
+   "pin": "1",
+   "expected": "ETHR_NRST",
+   "actual": ""
+  },
+  {
+   "des": "C55",
+   "pin": "2",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "Y2",
+   "pin": "4",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "Y2",
+   "pin": "2",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "Y2",
+   "pin": "1",
+   "expected": "ETHR_XTAL1",
+   "actual": ""
+  },
+  {
+   "des": "Y2",
+   "pin": "3",
+   "expected": "ETHR_XTAL2",
+   "actual": ""
+  },
+  {
+   "des": "C56",
+   "pin": "1",
+   "expected": "ETHR_XTAL1",
+   "actual": ""
+  },
+  {
+   "des": "C56",
+   "pin": "2",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "C57",
+   "pin": "1",
+   "expected": "ETHR_XTAL2",
+   "actual": ""
+  },
+  {
+   "des": "C57",
+   "pin": "2",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "6",
+   "expected": "ETHR_RXN",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "5",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "3",
+   "expected": "ETHR_RXP",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "1",
+   "expected": "ETHR_TXP",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "4",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "2",
+   "expected": "ETHR_TXN",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "7",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "9",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "10",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "11",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "12",
+   "expected": "GND",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "SH1",
+   "expected": "CHASSIS_GND",
+   "actual": ""
+  },
+  {
+   "des": "J7",
+   "pin": "SH2",
+   "expected": "CHASSIS_GND",
+   "actual": ""
+  }
+ ],
+ "unexpectedConnectedCount": 0,
+ "unexpectedConnectedSample": [],
+ "dnpStillConvertToPcb": [],
+ "wiresWrittenOk": 1135
+}

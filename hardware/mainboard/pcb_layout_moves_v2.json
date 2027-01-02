@@ -1,0 +1,2782 @@
+{
+ "originMil": [
+  10000.0,
+  10000.0
+ ],
+ "wMil": 9448.818897637795,
+ "hMil": 7086.614173228347,
+ "moves": [
+  {
+   "designator": "J8",
+   "primitiveId": "8178a48a4cb5fa99",
+   "x": 12375.0,
+   "y": 16765.77,
+   "rotation": 0
+  },
+  {
+   "designator": "J9",
+   "primitiveId": "e946121a002ebe66",
+   "x": 13556.1,
+   "y": 16765.77,
+   "rotation": 0
+  },
+  {
+   "designator": "J10",
+   "primitiveId": "b0418e030eb5357d",
+   "x": 14737.2,
+   "y": 16765.77,
+   "rotation": 0
+  },
+  {
+   "designator": "J11",
+   "primitiveId": "8d52055af910ff7e",
+   "x": 15918.31,
+   "y": 16765.77,
+   "rotation": 0
+  },
+  {
+   "designator": "J12",
+   "primitiveId": "a54ee3a963c8484f",
+   "x": 12375.0,
+   "y": 10324.82,
+   "rotation": 0
+  },
+  {
+   "designator": "J13",
+   "primitiveId": "c09c234d52f15393",
+   "x": 13556.1,
+   "y": 10324.82,
+   "rotation": 0
+  },
+  {
+   "designator": "J14",
+   "primitiveId": "2ade05c8d2b8f906",
+   "x": 14737.2,
+   "y": 10324.82,
+   "rotation": 0
+  },
+  {
+   "designator": "J15",
+   "primitiveId": "212a3ac46567dae3",
+   "x": 15918.31,
+   "y": 10324.82,
+   "rotation": 0
+  },
+  {
+   "designator": "J3",
+   "primitiveId": "9373bc42ff54f230",
+   "x": 10344.44,
+   "y": 15367.12,
+   "rotation": 90
+  },
+  {
+   "designator": "J4",
+   "primitiveId": "8dbacc30ccf556dc",
+   "x": 10344.44,
+   "y": 14422.24,
+   "rotation": 90
+  },
+  {
+   "designator": "J5",
+   "primitiveId": "dba43562b4cce8b6",
+   "x": 10344.44,
+   "y": 13477.36,
+   "rotation": 90
+  },
+  {
+   "designator": "J6",
+   "primitiveId": "20b450cf72ed7039",
+   "x": 10344.44,
+   "y": 12532.48,
+   "rotation": 90
+  },
+  {
+   "designator": "J1",
+   "primitiveId": "ac36f16b736e74c9",
+   "x": 10332.66,
+   "y": 11423.23,
+   "rotation": 90
+  },
+  {
+   "designator": "J16",
+   "primitiveId": "7e42f2f53156056d",
+   "x": 19100.38,
+   "y": 16305.12,
+   "rotation": 90
+  },
+  {
+   "designator": "J17",
+   "primitiveId": "09dc96f48c8f0482",
+   "x": 19100.38,
+   "y": 15804.04,
+   "rotation": 90
+  },
+  {
+   "designator": "J18",
+   "primitiveId": "c5cbe08007055b7b",
+   "x": 19100.38,
+   "y": 15302.97,
+   "rotation": 90
+  },
+  {
+   "designator": "J19",
+   "primitiveId": "195fe9793e8173f4",
+   "x": 19100.38,
+   "y": 14801.9,
+   "rotation": 90
+  },
+  {
+   "designator": "J20",
+   "primitiveId": "9fde0f541ad248d7",
+   "x": 19100.38,
+   "y": 14300.82,
+   "rotation": 90
+  },
+  {
+   "designator": "J21",
+   "primitiveId": "5f443204b51b9e63",
+   "x": 19100.38,
+   "y": 13799.75,
+   "rotation": 90
+  },
+  {
+   "designator": "J22",
+   "primitiveId": "143aaeeedd4763c7",
+   "x": 19100.38,
+   "y": 13298.68,
+   "rotation": 90
+  },
+  {
+   "designator": "J23",
+   "primitiveId": "3ee299b18bab2b63",
+   "x": 19100.38,
+   "y": 12797.6,
+   "rotation": 90
+  },
+  {
+   "designator": "J24",
+   "primitiveId": "7a6f4188cbdc7b7e",
+   "x": 19100.38,
+   "y": 12296.53,
+   "rotation": 90
+  },
+  {
+   "designator": "J25",
+   "primitiveId": "68dbe18a509e79c6",
+   "x": 19100.38,
+   "y": 11795.45,
+   "rotation": 90
+  },
+  {
+   "designator": "J26",
+   "primitiveId": "f618e9dc5f6e822d",
+   "x": 19100.38,
+   "y": 11294.38,
+   "rotation": 90
+  },
+  {
+   "designator": "J27",
+   "primitiveId": "1c106d14c9057f99",
+   "x": 19100.38,
+   "y": 10793.31,
+   "rotation": 90
+  },
+  {
+   "designator": "RL1",
+   "primitiveId": "ac82fdc601086df4",
+   "x": 18307.09,
+   "y": 16297.25,
+   "rotation": 0
+  },
+  {
+   "designator": "Q1",
+   "primitiveId": "fe41042ce852f69f",
+   "x": 16945.63,
+   "y": 16187.01,
+   "rotation": 0
+  },
+  {
+   "designator": "D39",
+   "primitiveId": "34140ee38290d551",
+   "x": 17303.15,
+   "y": 16181.1,
+   "rotation": 0
+  },
+  {
+   "designator": "R94",
+   "primitiveId": "77712bceafb53e0e",
+   "x": 17657.48,
+   "y": 16181.1,
+   "rotation": 0
+  },
+  {
+   "designator": "R95",
+   "primitiveId": "c2f6950f970a6189",
+   "x": 16948.82,
+   "y": 16417.32,
+   "rotation": 0
+  },
+  {
+   "designator": "LED1",
+   "primitiveId": "29c7bc98389525fd",
+   "x": 17307.66,
+   "y": 16417.32,
+   "rotation": 0
+  },
+  {
+   "designator": "R96",
+   "primitiveId": "3dd5bd9ab9582906",
+   "x": 17657.48,
+   "y": 16417.32,
+   "rotation": 0
+  },
+  {
+   "designator": "RL2",
+   "primitiveId": "d89f14acc9728bb7",
+   "x": 18307.09,
+   "y": 15796.17,
+   "rotation": 0
+  },
+  {
+   "designator": "Q2",
+   "primitiveId": "271d481fb96a3e43",
+   "x": 16945.63,
+   "y": 15685.94,
+   "rotation": 0
+  },
+  {
+   "designator": "D40",
+   "primitiveId": "db7a006f5d25ef30",
+   "x": 17303.15,
+   "y": 15680.03,
+   "rotation": 0
+  },
+  {
+   "designator": "R97",
+   "primitiveId": "8ac1cc0c72e74573",
+   "x": 17657.48,
+   "y": 15680.03,
+   "rotation": 0
+  },
+  {
+   "designator": "R98",
+   "primitiveId": "dac1a92f55f35717",
+   "x": 16948.82,
+   "y": 15916.25,
+   "rotation": 0
+  },
+  {
+   "designator": "LED2",
+   "primitiveId": "31fde3fa11539eda",
+   "x": 17307.66,
+   "y": 15916.25,
+   "rotation": 0
+  },
+  {
+   "designator": "R99",
+   "primitiveId": "bc7705e7f809519c",
+   "x": 17657.48,
+   "y": 15916.25,
+   "rotation": 0
+  },
+  {
+   "designator": "RL3",
+   "primitiveId": "bebac4a61f871d17",
+   "x": 18307.09,
+   "y": 15295.1,
+   "rotation": 0
+  },
+  {
+   "designator": "Q3",
+   "primitiveId": "762f86ef44ed3501",
+   "x": 16945.63,
+   "y": 15184.86,
+   "rotation": 0
+  },
+  {
+   "designator": "D41",
+   "primitiveId": "68fa1cef3866c1d0",
+   "x": 17303.15,
+   "y": 15178.95,
+   "rotation": 0
+  },
+  {
+   "designator": "R100",
+   "primitiveId": "739ba1382ffcad03",
+   "x": 17657.48,
+   "y": 15178.95,
+   "rotation": 0
+  },
+  {
+   "designator": "R101",
+   "primitiveId": "5d924d91d795d3ad",
+   "x": 16948.82,
+   "y": 15415.18,
+   "rotation": 0
+  },
+  {
+   "designator": "LED3",
+   "primitiveId": "919feb34f1885904",
+   "x": 17307.66,
+   "y": 15415.18,
+   "rotation": 0
+  },
+  {
+   "designator": "R102",
+   "primitiveId": "fe6868ce3bc9e226",
+   "x": 17657.48,
+   "y": 15415.18,
+   "rotation": 0
+  },
+  {
+   "designator": "RL4",
+   "primitiveId": "e0fe929f194e35b6",
+   "x": 18307.09,
+   "y": 14794.02,
+   "rotation": 0
+  },
+  {
+   "designator": "Q4",
+   "primitiveId": "b40375fe10d1cd28",
+   "x": 16945.63,
+   "y": 14683.79,
+   "rotation": 0
+  },
+  {
+   "designator": "D42",
+   "primitiveId": "63fc44fec211a6a4",
+   "x": 17303.15,
+   "y": 14677.88,
+   "rotation": 0
+  },
+  {
+   "designator": "R103",
+   "primitiveId": "6d6840ff5b4491a6",
+   "x": 17657.48,
+   "y": 14677.88,
+   "rotation": 0
+  },
+  {
+   "designator": "R104",
+   "primitiveId": "394eeed7bd64bde8",
+   "x": 16948.82,
+   "y": 14914.1,
+   "rotation": 0
+  },
+  {
+   "designator": "LED4",
+   "primitiveId": "a3cc069f39f690ae",
+   "x": 17307.66,
+   "y": 14914.1,
+   "rotation": 0
+  },
+  {
+   "designator": "R105",
+   "primitiveId": "3ad933c33af1416f",
+   "x": 17657.48,
+   "y": 14914.1,
+   "rotation": 0
+  },
+  {
+   "designator": "RL5",
+   "primitiveId": "69527a9769cff0a2",
+   "x": 18307.09,
+   "y": 14292.95,
+   "rotation": 0
+  },
+  {
+   "designator": "Q5",
+   "primitiveId": "424fda6102d18e6c",
+   "x": 16945.63,
+   "y": 14182.71,
+   "rotation": 0
+  },
+  {
+   "designator": "D43",
+   "primitiveId": "546cab67f7b5b7f1",
+   "x": 17303.15,
+   "y": 14176.81,
+   "rotation": 0
+  },
+  {
+   "designator": "R106",
+   "primitiveId": "0da496847b95e6c4",
+   "x": 17657.48,
+   "y": 14176.81,
+   "rotation": 0
+  },
+  {
+   "designator": "R107",
+   "primitiveId": "a8e456baf05bfcfc",
+   "x": 16948.82,
+   "y": 14413.03,
+   "rotation": 0
+  },
+  {
+   "designator": "LED5",
+   "primitiveId": "ea0d83b22b6fee35",
+   "x": 17307.66,
+   "y": 14413.03,
+   "rotation": 0
+  },
+  {
+   "designator": "R108",
+   "primitiveId": "8c32c82a559d4676",
+   "x": 17657.48,
+   "y": 14413.03,
+   "rotation": 0
+  },
+  {
+   "designator": "RL6",
+   "primitiveId": "b1cc316998267aef",
+   "x": 18307.09,
+   "y": 13791.88,
+   "rotation": 0
+  },
+  {
+   "designator": "Q6",
+   "primitiveId": "7172cbdb63adde9f",
+   "x": 16945.63,
+   "y": 13681.64,
+   "rotation": 0
+  },
+  {
+   "designator": "D44",
+   "primitiveId": "ec1598c98eac6adc",
+   "x": 17303.15,
+   "y": 13675.73,
+   "rotation": 0
+  },
+  {
+   "designator": "R109",
+   "primitiveId": "381538054f04b295",
+   "x": 17657.48,
+   "y": 13675.73,
+   "rotation": 0
+  },
+  {
+   "designator": "R110",
+   "primitiveId": "a549fb3ad004c1cd",
+   "x": 16948.82,
+   "y": 13911.95,
+   "rotation": 0
+  },
+  {
+   "designator": "LED6",
+   "primitiveId": "4a1759c83d47e3af",
+   "x": 17307.66,
+   "y": 13911.96,
+   "rotation": 0
+  },
+  {
+   "designator": "R111",
+   "primitiveId": "4ce612b17e6bcb11",
+   "x": 17657.48,
+   "y": 13911.95,
+   "rotation": 0
+  },
+  {
+   "designator": "RL7",
+   "primitiveId": "841b11be98a595a4",
+   "x": 18307.09,
+   "y": 13290.8,
+   "rotation": 0
+  },
+  {
+   "designator": "Q7",
+   "primitiveId": "547d9b8450aa69d1",
+   "x": 16945.63,
+   "y": 13180.57,
+   "rotation": 0
+  },
+  {
+   "designator": "D45",
+   "primitiveId": "ee2bb3b163dc0326",
+   "x": 17303.15,
+   "y": 13174.66,
+   "rotation": 0
+  },
+  {
+   "designator": "R112",
+   "primitiveId": "6b8db9caf057486c",
+   "x": 17657.48,
+   "y": 13174.66,
+   "rotation": 0
+  },
+  {
+   "designator": "R113",
+   "primitiveId": "b5cc524cb7bf0365",
+   "x": 16948.82,
+   "y": 13410.88,
+   "rotation": 0
+  },
+  {
+   "designator": "LED7",
+   "primitiveId": "6c3b7cb2f3beb47b",
+   "x": 17307.66,
+   "y": 13410.88,
+   "rotation": 0
+  },
+  {
+   "designator": "R114",
+   "primitiveId": "d6d93f016dcddf7b",
+   "x": 17657.48,
+   "y": 13410.88,
+   "rotation": 0
+  },
+  {
+   "designator": "RL8",
+   "primitiveId": "d400fe4bcd0d42c7",
+   "x": 18307.09,
+   "y": 12789.73,
+   "rotation": 0
+  },
+  {
+   "designator": "Q8",
+   "primitiveId": "630bb98bc2018a26",
+   "x": 16945.63,
+   "y": 12679.49,
+   "rotation": 0
+  },
+  {
+   "designator": "D46",
+   "primitiveId": "efa3ea0ba425216b",
+   "x": 17303.15,
+   "y": 12673.59,
+   "rotation": 0
+  },
+  {
+   "designator": "R115",
+   "primitiveId": "a6c476c384ddd6c9",
+   "x": 17657.48,
+   "y": 12673.59,
+   "rotation": 0
+  },
+  {
+   "designator": "R116",
+   "primitiveId": "f21c25ff989fd040",
+   "x": 16948.82,
+   "y": 12909.81,
+   "rotation": 0
+  },
+  {
+   "designator": "LED8",
+   "primitiveId": "a718d60b7d700848",
+   "x": 17307.66,
+   "y": 12909.81,
+   "rotation": 0
+  },
+  {
+   "designator": "R117",
+   "primitiveId": "42f0915ab8f1eede",
+   "x": 17657.48,
+   "y": 12909.81,
+   "rotation": 0
+  },
+  {
+   "designator": "RL9",
+   "primitiveId": "4bf72af70221adb7",
+   "x": 18307.09,
+   "y": 12288.66,
+   "rotation": 0
+  },
+  {
+   "designator": "Q9",
+   "primitiveId": "b6949d9b4b7c9890",
+   "x": 16945.63,
+   "y": 12178.42,
+   "rotation": 0
+  },
+  {
+   "designator": "D47",
+   "primitiveId": "0d91cece003fe5e2",
+   "x": 17303.15,
+   "y": 12172.51,
+   "rotation": 0
+  },
+  {
+   "designator": "R118",
+   "primitiveId": "8efbd30e62de3687",
+   "x": 17657.48,
+   "y": 12172.51,
+   "rotation": 0
+  },
+  {
+   "designator": "R119",
+   "primitiveId": "691c7b49da1a13c1",
+   "x": 16948.82,
+   "y": 12408.73,
+   "rotation": 0
+  },
+  {
+   "designator": "LED9",
+   "primitiveId": "dbea59d82bd66a0d",
+   "x": 17307.66,
+   "y": 12408.73,
+   "rotation": 0
+  },
+  {
+   "designator": "R120",
+   "primitiveId": "bba6d13aa89082e9",
+   "x": 17657.48,
+   "y": 12408.73,
+   "rotation": 0
+  },
+  {
+   "designator": "RL10",
+   "primitiveId": "e7c3e73b8201b7ce",
+   "x": 18307.09,
+   "y": 11787.58,
+   "rotation": 0
+  },
+  {
+   "designator": "Q10",
+   "primitiveId": "45f697b0b47c485f",
+   "x": 16945.63,
+   "y": 11677.35,
+   "rotation": 0
+  },
+  {
+   "designator": "D48",
+   "primitiveId": "9232918e7f8dc2a7",
+   "x": 17303.15,
+   "y": 11671.44,
+   "rotation": 0
+  },
+  {
+   "designator": "R121",
+   "primitiveId": "dc91a4e0fd86104f",
+   "x": 17657.48,
+   "y": 11671.44,
+   "rotation": 0
+  },
+  {
+   "designator": "R122",
+   "primitiveId": "81916fb184e6a901",
+   "x": 16948.82,
+   "y": 11907.66,
+   "rotation": 0
+  },
+  {
+   "designator": "LED10",
+   "primitiveId": "9a4cbcf74688c7d3",
+   "x": 17307.66,
+   "y": 11907.66,
+   "rotation": 0
+  },
+  {
+   "designator": "R123",
+   "primitiveId": "8abc8204e93cbf4d",
+   "x": 17657.48,
+   "y": 11907.66,
+   "rotation": 0
+  },
+  {
+   "designator": "RL11",
+   "primitiveId": "c138d14929d2b395",
+   "x": 18307.09,
+   "y": 11286.51,
+   "rotation": 0
+  },
+  {
+   "designator": "Q11",
+   "primitiveId": "a57269f9e1edd3b0",
+   "x": 16945.63,
+   "y": 11176.27,
+   "rotation": 0
+  },
+  {
+   "designator": "D49",
+   "primitiveId": "43bacdc47d0e1864",
+   "x": 17303.15,
+   "y": 11170.37,
+   "rotation": 0
+  },
+  {
+   "designator": "R124",
+   "primitiveId": "ebafeceacd5fde11",
+   "x": 17657.48,
+   "y": 11170.37,
+   "rotation": 0
+  },
+  {
+   "designator": "R125",
+   "primitiveId": "fabd1023ea838dea",
+   "x": 16948.82,
+   "y": 11406.59,
+   "rotation": 0
+  },
+  {
+   "designator": "LED11",
+   "primitiveId": "09e9342bc82d26b9",
+   "x": 17307.66,
+   "y": 11406.59,
+   "rotation": 0
+  },
+  {
+   "designator": "R126",
+   "primitiveId": "99ad97e49a42715b",
+   "x": 17657.48,
+   "y": 11406.59,
+   "rotation": 0
+  },
+  {
+   "designator": "RL12",
+   "primitiveId": "84b3e54c24bfeea6",
+   "x": 18307.09,
+   "y": 10785.43,
+   "rotation": 0
+  },
+  {
+   "designator": "Q12",
+   "primitiveId": "4e47bdc86ef81d0e",
+   "x": 16945.63,
+   "y": 10675.2,
+   "rotation": 0
+  },
+  {
+   "designator": "D50",
+   "primitiveId": "5ca1c29a3ad909a6",
+   "x": 17303.15,
+   "y": 10669.29,
+   "rotation": 0
+  },
+  {
+   "designator": "R127",
+   "primitiveId": "d53296e61abde074",
+   "x": 17657.48,
+   "y": 10669.29,
+   "rotation": 0
+  },
+  {
+   "designator": "R128",
+   "primitiveId": "51ac1e2f478a13b7",
+   "x": 16948.82,
+   "y": 10905.51,
+   "rotation": 0
+  },
+  {
+   "designator": "LED12",
+   "primitiveId": "ea75d315c258ec54",
+   "x": 17307.66,
+   "y": 10905.51,
+   "rotation": 0
+  },
+  {
+   "designator": "R129",
+   "primitiveId": "57d74baf5b2963af",
+   "x": 17657.48,
+   "y": 10905.51,
+   "rotation": 0
+  },
+  {
+   "designator": "U9",
+   "primitiveId": "815bc7e3136aeef6",
+   "x": 11730.93,
+   "y": 16072.72,
+   "rotation": 90
+  },
+  {
+   "designator": "R30",
+   "primitiveId": "a0645d10e81ff42e",
+   "x": 11574.8,
+   "y": 15708.66,
+   "rotation": 0
+  },
+  {
+   "designator": "D7",
+   "primitiveId": "e17594a58cb018fc",
+   "x": 11889.76,
+   "y": 15708.67,
+   "rotation": 0
+  },
+  {
+   "designator": "R31",
+   "primitiveId": "9fed6b6e12b6f7ef",
+   "x": 11574.8,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "C58",
+   "primitiveId": "1eab4e46787c0411",
+   "x": 11889.76,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "U10",
+   "primitiveId": "cccb24975abdd621",
+   "x": 12360.85,
+   "y": 16072.72,
+   "rotation": 90
+  },
+  {
+   "designator": "R32",
+   "primitiveId": "57bc6792abcd157f",
+   "x": 12204.72,
+   "y": 15708.66,
+   "rotation": 0
+  },
+  {
+   "designator": "D8",
+   "primitiveId": "45018fecddf8a710",
+   "x": 12519.69,
+   "y": 15708.67,
+   "rotation": 0
+  },
+  {
+   "designator": "R33",
+   "primitiveId": "b6d7fe988c8d64a5",
+   "x": 12204.72,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "C59",
+   "primitiveId": "0b7e872353d05fd6",
+   "x": 12519.68,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "U11",
+   "primitiveId": "8241e6c29ed51bf8",
+   "x": 12990.77,
+   "y": 16072.72,
+   "rotation": 90
+  },
+  {
+   "designator": "R34",
+   "primitiveId": "9c37d84915626708",
+   "x": 12834.65,
+   "y": 15708.66,
+   "rotation": 0
+  },
+  {
+   "designator": "D9",
+   "primitiveId": "24b424a491825456",
+   "x": 13149.61,
+   "y": 15708.67,
+   "rotation": 0
+  },
+  {
+   "designator": "R35",
+   "primitiveId": "9807cf923e82dbc8",
+   "x": 12834.65,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "C60",
+   "primitiveId": "4008bdb367329bf2",
+   "x": 13149.6,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "U12",
+   "primitiveId": "f6c80d1e82fbba59",
+   "x": 13620.69,
+   "y": 16072.72,
+   "rotation": 90
+  },
+  {
+   "designator": "R36",
+   "primitiveId": "a87e958a872354e6",
+   "x": 13464.57,
+   "y": 15708.66,
+   "rotation": 0
+  },
+  {
+   "designator": "D10",
+   "primitiveId": "e9ff4cb6cefe0829",
+   "x": 13779.53,
+   "y": 15708.67,
+   "rotation": 0
+  },
+  {
+   "designator": "R37",
+   "primitiveId": "098598943f4936c2",
+   "x": 13464.57,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "C61",
+   "primitiveId": "f1788182d2d87b05",
+   "x": 13779.53,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "U13",
+   "primitiveId": "e596db41898fea20",
+   "x": 14250.61,
+   "y": 16072.72,
+   "rotation": 90
+  },
+  {
+   "designator": "R38",
+   "primitiveId": "48b7da35d0b6ed70",
+   "x": 14094.49,
+   "y": 15708.66,
+   "rotation": 0
+  },
+  {
+   "designator": "D11",
+   "primitiveId": "59269d3723d7852c",
+   "x": 14409.45,
+   "y": 15708.67,
+   "rotation": 0
+  },
+  {
+   "designator": "R39",
+   "primitiveId": "35ccaf74ed468f2f",
+   "x": 14094.49,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "C62",
+   "primitiveId": "0f6897fd9a04bd3b",
+   "x": 14409.45,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "U14",
+   "primitiveId": "61066d818efdaa82",
+   "x": 14880.53,
+   "y": 16072.72,
+   "rotation": 90
+  },
+  {
+   "designator": "R40",
+   "primitiveId": "af92aa33db636ae7",
+   "x": 14724.41,
+   "y": 15708.66,
+   "rotation": 0
+  },
+  {
+   "designator": "D12",
+   "primitiveId": "e24f458a3268f9b6",
+   "x": 15039.37,
+   "y": 15708.67,
+   "rotation": 0
+  },
+  {
+   "designator": "R41",
+   "primitiveId": "7be18f00dcb191d0",
+   "x": 14724.41,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "C63",
+   "primitiveId": "6deb8330769fb30c",
+   "x": 15039.37,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "U15",
+   "primitiveId": "29730677440aa7c7",
+   "x": 15510.45,
+   "y": 16072.72,
+   "rotation": 90
+  },
+  {
+   "designator": "R42",
+   "primitiveId": "5f87f3a4998f8e9b",
+   "x": 15354.33,
+   "y": 15708.66,
+   "rotation": 0
+  },
+  {
+   "designator": "D13",
+   "primitiveId": "606f75fcec931294",
+   "x": 15669.29,
+   "y": 15708.67,
+   "rotation": 0
+  },
+  {
+   "designator": "R43",
+   "primitiveId": "e9eee368f922eb54",
+   "x": 15354.33,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "C64",
+   "primitiveId": "d01ea569157ebef4",
+   "x": 15669.29,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "U16",
+   "primitiveId": "a24b1c1fe518d51d",
+   "x": 16140.37,
+   "y": 16072.72,
+   "rotation": 90
+  },
+  {
+   "designator": "R44",
+   "primitiveId": "f82a77f464694826",
+   "x": 15984.25,
+   "y": 15708.66,
+   "rotation": 0
+  },
+  {
+   "designator": "D14",
+   "primitiveId": "c348b6eb2f3431c6",
+   "x": 16299.21,
+   "y": 15708.67,
+   "rotation": 0
+  },
+  {
+   "designator": "R45",
+   "primitiveId": "6cc11e3c38227d93",
+   "x": 15984.25,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "C65",
+   "primitiveId": "1661ed41873879d8",
+   "x": 16299.21,
+   "y": 15472.44,
+   "rotation": 0
+  },
+  {
+   "designator": "U17",
+   "primitiveId": "970ca5ce2e34ec0f",
+   "x": 11730.93,
+   "y": 15049.09,
+   "rotation": 90
+  },
+  {
+   "designator": "R46",
+   "primitiveId": "99e585f3e5b0f03c",
+   "x": 11574.8,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "D15",
+   "primitiveId": "1d108a7fd3ea5163",
+   "x": 11889.76,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "R47",
+   "primitiveId": "f65854d89a07c93c",
+   "x": 11574.8,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "C66",
+   "primitiveId": "0716c9351dc86bd9",
+   "x": 11889.76,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "U18",
+   "primitiveId": "083382823d492516",
+   "x": 12360.85,
+   "y": 15049.09,
+   "rotation": 90
+  },
+  {
+   "designator": "R48",
+   "primitiveId": "e1a95e9004befb05",
+   "x": 12204.72,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "D16",
+   "primitiveId": "2e448fba7d64fa3e",
+   "x": 12519.69,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "R49",
+   "primitiveId": "5148585bb01ba65e",
+   "x": 12204.72,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "C67",
+   "primitiveId": "3821b6b4a72bf246",
+   "x": 12519.68,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "U19",
+   "primitiveId": "ed578e74140a1931",
+   "x": 12990.77,
+   "y": 15049.09,
+   "rotation": 90
+  },
+  {
+   "designator": "R50",
+   "primitiveId": "732ce9d6a0c7ec94",
+   "x": 12834.65,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "D17",
+   "primitiveId": "fd1f26af1eb1b5fb",
+   "x": 13149.61,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "R51",
+   "primitiveId": "9d2435373b9aaff3",
+   "x": 12834.65,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "C68",
+   "primitiveId": "52484b717e100c17",
+   "x": 13149.6,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "U20",
+   "primitiveId": "9553135e6dcdb712",
+   "x": 13620.69,
+   "y": 15049.09,
+   "rotation": 90
+  },
+  {
+   "designator": "R52",
+   "primitiveId": "4f880823865853b0",
+   "x": 13464.57,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "D18",
+   "primitiveId": "2ebb5c3f4c32222e",
+   "x": 13779.53,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "R53",
+   "primitiveId": "cacc76a83bc6e396",
+   "x": 13464.57,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "C69",
+   "primitiveId": "33b395179721df2e",
+   "x": 13779.53,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "U21",
+   "primitiveId": "1c265df213f55004",
+   "x": 14250.61,
+   "y": 15049.09,
+   "rotation": 90
+  },
+  {
+   "designator": "R54",
+   "primitiveId": "578d78952958f7bf",
+   "x": 14094.49,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "D19",
+   "primitiveId": "2c262e079179488a",
+   "x": 14409.45,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "R55",
+   "primitiveId": "3c779136f6fb2c43",
+   "x": 14094.49,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "C70",
+   "primitiveId": "ba4edb145d8afd8d",
+   "x": 14409.45,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "U22",
+   "primitiveId": "51e1728535462536",
+   "x": 14880.53,
+   "y": 15049.09,
+   "rotation": 90
+  },
+  {
+   "designator": "R56",
+   "primitiveId": "08f12205223696fa",
+   "x": 14724.41,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "D20",
+   "primitiveId": "d032ebe9d7812691",
+   "x": 15039.37,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "R57",
+   "primitiveId": "6ca03f09e921f4a8",
+   "x": 14724.41,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "C71",
+   "primitiveId": "f621b05667b12757",
+   "x": 15039.37,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "U23",
+   "primitiveId": "aa3d50196c935840",
+   "x": 15510.45,
+   "y": 15049.09,
+   "rotation": 90
+  },
+  {
+   "designator": "R58",
+   "primitiveId": "f759836fcf407823",
+   "x": 15354.33,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "D21",
+   "primitiveId": "981d6e20e45e1aa2",
+   "x": 15669.29,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "R59",
+   "primitiveId": "8beb45b9116577b2",
+   "x": 15354.33,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "C72",
+   "primitiveId": "ca946e7a1d88d4c6",
+   "x": 15669.29,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "U24",
+   "primitiveId": "18f7ffb51e4e6554",
+   "x": 16140.37,
+   "y": 15049.09,
+   "rotation": 90
+  },
+  {
+   "designator": "R60",
+   "primitiveId": "3c069e6a15dc9df7",
+   "x": 15984.25,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "D22",
+   "primitiveId": "6e1f52bc1286283b",
+   "x": 16299.21,
+   "y": 14685.04,
+   "rotation": 0
+  },
+  {
+   "designator": "R61",
+   "primitiveId": "3449c3e51872625c",
+   "x": 15984.25,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "C73",
+   "primitiveId": "6c38f29436801711",
+   "x": 16299.21,
+   "y": 14448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "U25",
+   "primitiveId": "f7462d4dd2bf21b4",
+   "x": 11730.93,
+   "y": 11820.75,
+   "rotation": 90
+  },
+  {
+   "designator": "R62",
+   "primitiveId": "180f739c9dd28daf",
+   "x": 11574.8,
+   "y": 11456.69,
+   "rotation": 0
+  },
+  {
+   "designator": "D23",
+   "primitiveId": "f105c416417b60c3",
+   "x": 11889.76,
+   "y": 11456.7,
+   "rotation": 0
+  },
+  {
+   "designator": "R63",
+   "primitiveId": "154034c8ec619136",
+   "x": 11574.8,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "C74",
+   "primitiveId": "572c4eea1a1a3a45",
+   "x": 11889.76,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "U26",
+   "primitiveId": "5ce518232a258a8b",
+   "x": 12360.85,
+   "y": 11820.75,
+   "rotation": 90
+  },
+  {
+   "designator": "R64",
+   "primitiveId": "84ddbce11fb9067b",
+   "x": 12204.72,
+   "y": 11456.69,
+   "rotation": 0
+  },
+  {
+   "designator": "D24",
+   "primitiveId": "47959647910e946a",
+   "x": 12519.69,
+   "y": 11456.7,
+   "rotation": 0
+  },
+  {
+   "designator": "R65",
+   "primitiveId": "be94fbf63363577d",
+   "x": 12204.72,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "C75",
+   "primitiveId": "536541715095251d",
+   "x": 12519.68,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "U27",
+   "primitiveId": "be67efbc0d33e8e6",
+   "x": 12990.77,
+   "y": 11820.75,
+   "rotation": 90
+  },
+  {
+   "designator": "R66",
+   "primitiveId": "b26c159036579a5a",
+   "x": 12834.65,
+   "y": 11456.69,
+   "rotation": 0
+  },
+  {
+   "designator": "D25",
+   "primitiveId": "ca172db2aa541252",
+   "x": 13149.61,
+   "y": 11456.7,
+   "rotation": 0
+  },
+  {
+   "designator": "R67",
+   "primitiveId": "ab8a25c93b8689af",
+   "x": 12834.65,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "C76",
+   "primitiveId": "9a69294205429a3d",
+   "x": 13149.6,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "U28",
+   "primitiveId": "4893c7891d36cea1",
+   "x": 13620.69,
+   "y": 11820.75,
+   "rotation": 90
+  },
+  {
+   "designator": "R68",
+   "primitiveId": "8d0806801173f427",
+   "x": 13464.57,
+   "y": 11456.69,
+   "rotation": 0
+  },
+  {
+   "designator": "D26",
+   "primitiveId": "93a237177e334668",
+   "x": 13779.53,
+   "y": 11456.7,
+   "rotation": 0
+  },
+  {
+   "designator": "R69",
+   "primitiveId": "8207553564cbed22",
+   "x": 13464.57,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "C77",
+   "primitiveId": "cd124dd0e137ea53",
+   "x": 13779.53,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "U29",
+   "primitiveId": "13733ec0ce25b717",
+   "x": 14250.61,
+   "y": 11820.75,
+   "rotation": 90
+  },
+  {
+   "designator": "R70",
+   "primitiveId": "c8e6c71063dc93bc",
+   "x": 14094.49,
+   "y": 11456.69,
+   "rotation": 0
+  },
+  {
+   "designator": "D27",
+   "primitiveId": "68910257d1f2115d",
+   "x": 14409.45,
+   "y": 11456.7,
+   "rotation": 0
+  },
+  {
+   "designator": "R71",
+   "primitiveId": "e2992852b0382fe5",
+   "x": 14094.49,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "C78",
+   "primitiveId": "20492cf1c18a3bd7",
+   "x": 14409.45,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "U30",
+   "primitiveId": "8d3de754b7066363",
+   "x": 14880.53,
+   "y": 11820.75,
+   "rotation": 90
+  },
+  {
+   "designator": "R72",
+   "primitiveId": "a0d7564248730fe5",
+   "x": 14724.41,
+   "y": 11456.69,
+   "rotation": 0
+  },
+  {
+   "designator": "D28",
+   "primitiveId": "dc978381747d1651",
+   "x": 15039.37,
+   "y": 11456.7,
+   "rotation": 0
+  },
+  {
+   "designator": "R73",
+   "primitiveId": "cbc8763036a9678b",
+   "x": 14724.41,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "C79",
+   "primitiveId": "63979b561bfbfd33",
+   "x": 15039.37,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "U31",
+   "primitiveId": "b370170427262cb4",
+   "x": 15510.45,
+   "y": 11820.75,
+   "rotation": 90
+  },
+  {
+   "designator": "R74",
+   "primitiveId": "4346b85174b7c4ed",
+   "x": 15354.33,
+   "y": 11456.69,
+   "rotation": 0
+  },
+  {
+   "designator": "D29",
+   "primitiveId": "835eed8c9a1ebb87",
+   "x": 15669.29,
+   "y": 11456.7,
+   "rotation": 0
+  },
+  {
+   "designator": "R75",
+   "primitiveId": "e60cf44e77acda76",
+   "x": 15354.33,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "C80",
+   "primitiveId": "0f66ea7c8fcd0978",
+   "x": 15669.29,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "U32",
+   "primitiveId": "ef1a3a9dedcc2d0c",
+   "x": 16140.37,
+   "y": 11820.75,
+   "rotation": 90
+  },
+  {
+   "designator": "R76",
+   "primitiveId": "6668253124dca483",
+   "x": 15984.25,
+   "y": 11456.69,
+   "rotation": 0
+  },
+  {
+   "designator": "D30",
+   "primitiveId": "e0c3dbb26cbd3a45",
+   "x": 16299.21,
+   "y": 11456.7,
+   "rotation": 0
+  },
+  {
+   "designator": "R77",
+   "primitiveId": "5d96622637fc3f23",
+   "x": 15984.25,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "C81",
+   "primitiveId": "82db01505bdae628",
+   "x": 16299.21,
+   "y": 11220.47,
+   "rotation": 0
+  },
+  {
+   "designator": "U33",
+   "primitiveId": "953d4205e3bd373b",
+   "x": 11730.93,
+   "y": 12765.63,
+   "rotation": 90
+  },
+  {
+   "designator": "R78",
+   "primitiveId": "943027f4726ca433",
+   "x": 11574.8,
+   "y": 12401.57,
+   "rotation": 0
+  },
+  {
+   "designator": "D31",
+   "primitiveId": "a99fd773bcf57278",
+   "x": 11889.76,
+   "y": 12401.58,
+   "rotation": 0
+  },
+  {
+   "designator": "R79",
+   "primitiveId": "397f0ccc2df1cd5f",
+   "x": 11574.8,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "C82",
+   "primitiveId": "5e0148151a720034",
+   "x": 11889.76,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "U34",
+   "primitiveId": "a6702d9e55859188",
+   "x": 12360.85,
+   "y": 12765.63,
+   "rotation": 90
+  },
+  {
+   "designator": "R80",
+   "primitiveId": "8e048e8da93cf10d",
+   "x": 12204.72,
+   "y": 12401.57,
+   "rotation": 0
+  },
+  {
+   "designator": "D32",
+   "primitiveId": "e89b9dd8c13ba847",
+   "x": 12519.69,
+   "y": 12401.58,
+   "rotation": 0
+  },
+  {
+   "designator": "R81",
+   "primitiveId": "e59f0afa7b543e35",
+   "x": 12204.72,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "C83",
+   "primitiveId": "6cbfabc011048183",
+   "x": 12519.68,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "U35",
+   "primitiveId": "adfda992cf7d5dc1",
+   "x": 12990.77,
+   "y": 12765.63,
+   "rotation": 90
+  },
+  {
+   "designator": "R82",
+   "primitiveId": "c3333ca6964c7781",
+   "x": 12834.65,
+   "y": 12401.57,
+   "rotation": 0
+  },
+  {
+   "designator": "D33",
+   "primitiveId": "c2b587c74bc9221e",
+   "x": 13149.61,
+   "y": 12401.58,
+   "rotation": 0
+  },
+  {
+   "designator": "R83",
+   "primitiveId": "e13c2b86af7aced6",
+   "x": 12834.65,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "C84",
+   "primitiveId": "c35b9822a8de8ad4",
+   "x": 13149.6,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "U36",
+   "primitiveId": "86bf6277491b777f",
+   "x": 13620.69,
+   "y": 12765.63,
+   "rotation": 90
+  },
+  {
+   "designator": "R84",
+   "primitiveId": "d9da3533914b0030",
+   "x": 13464.57,
+   "y": 12401.57,
+   "rotation": 0
+  },
+  {
+   "designator": "D34",
+   "primitiveId": "79989f6b91747e7b",
+   "x": 13779.53,
+   "y": 12401.58,
+   "rotation": 0
+  },
+  {
+   "designator": "R85",
+   "primitiveId": "464a3200fa20515a",
+   "x": 13464.57,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "C85",
+   "primitiveId": "96916b9b241004b7",
+   "x": 13779.53,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "U37",
+   "primitiveId": "d5b619d83040f7e2",
+   "x": 14250.61,
+   "y": 12765.63,
+   "rotation": 90
+  },
+  {
+   "designator": "R86",
+   "primitiveId": "8eee903794558df9",
+   "x": 14094.49,
+   "y": 12401.57,
+   "rotation": 0
+  },
+  {
+   "designator": "D35",
+   "primitiveId": "6497dfe158aa7161",
+   "x": 14409.45,
+   "y": 12401.58,
+   "rotation": 0
+  },
+  {
+   "designator": "R87",
+   "primitiveId": "5e38b7859744cef3",
+   "x": 14094.49,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "C86",
+   "primitiveId": "5dc31934a89e0687",
+   "x": 14409.45,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "U38",
+   "primitiveId": "e16e7f18d6516625",
+   "x": 14880.53,
+   "y": 12765.63,
+   "rotation": 90
+  },
+  {
+   "designator": "R88",
+   "primitiveId": "896ae64d72729c88",
+   "x": 14724.41,
+   "y": 12401.57,
+   "rotation": 0
+  },
+  {
+   "designator": "D36",
+   "primitiveId": "adc9ad23786e53a1",
+   "x": 15039.37,
+   "y": 12401.58,
+   "rotation": 0
+  },
+  {
+   "designator": "R89",
+   "primitiveId": "b685380780580cce",
+   "x": 14724.41,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "C87",
+   "primitiveId": "6e9de7aa91fc7693",
+   "x": 15039.37,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "U39",
+   "primitiveId": "51465c4e4945d78e",
+   "x": 15510.45,
+   "y": 12765.63,
+   "rotation": 90
+  },
+  {
+   "designator": "R90",
+   "primitiveId": "99e573f586960a61",
+   "x": 15354.33,
+   "y": 12401.57,
+   "rotation": 0
+  },
+  {
+   "designator": "D37",
+   "primitiveId": "8b2a08088aaeab03",
+   "x": 15669.29,
+   "y": 12401.58,
+   "rotation": 0
+  },
+  {
+   "designator": "R91",
+   "primitiveId": "41c29d5dbeac6d67",
+   "x": 15354.33,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "C88",
+   "primitiveId": "6399180edfc015fd",
+   "x": 15669.29,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "U40",
+   "primitiveId": "0123d74c1f6cba0f",
+   "x": 16140.37,
+   "y": 12765.63,
+   "rotation": 90
+  },
+  {
+   "designator": "R92",
+   "primitiveId": "18070602ffe4a74e",
+   "x": 15984.25,
+   "y": 12401.57,
+   "rotation": 0
+  },
+  {
+   "designator": "D38",
+   "primitiveId": "7c138c41c2608227",
+   "x": 16299.21,
+   "y": 12401.58,
+   "rotation": 0
+  },
+  {
+   "designator": "R93",
+   "primitiveId": "5da2f236ed355329",
+   "x": 15984.25,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "C89",
+   "primitiveId": "01027a5dced3e57c",
+   "x": 16299.21,
+   "y": 12165.35,
+   "rotation": 0
+  },
+  {
+   "designator": "U3",
+   "primitiveId": "0f786d3016625436",
+   "x": 14173.23,
+   "y": 13783.46,
+   "rotation": 0
+  },
+  {
+   "designator": "J2",
+   "primitiveId": "90db833947e8dca4",
+   "x": 13866.14,
+   "y": 14818.9,
+   "rotation": 0
+  },
+  {
+   "designator": "SW1",
+   "primitiveId": "d6078d03955ac659",
+   "x": 13425.2,
+   "y": 12992.12,
+   "rotation": 0
+  },
+  {
+   "designator": "C15",
+   "primitiveId": "a1becb2100789c3b",
+   "x": 13444.88,
+   "y": 13700.79,
+   "rotation": 90
+  },
+  {
+   "designator": "C16",
+   "primitiveId": "ecfb2631ac02592d",
+   "x": 14901.58,
+   "y": 13700.79,
+   "rotation": 90
+  },
+  {
+   "designator": "C17",
+   "primitiveId": "97ca1a78e4fdc386",
+   "x": 13740.16,
+   "y": 13169.29,
+   "rotation": 90
+  },
+  {
+   "designator": "C18",
+   "primitiveId": "980fc475c84735b7",
+   "x": 14645.67,
+   "y": 13169.29,
+   "rotation": 90
+  },
+  {
+   "designator": "C19",
+   "primitiveId": "97e46d032b0059d5",
+   "x": 13602.36,
+   "y": 13700.79,
+   "rotation": 90
+  },
+  {
+   "designator": "C20",
+   "primitiveId": "43b2a0f9ba49a33a",
+   "x": 15059.06,
+   "y": 13700.79,
+   "rotation": 90
+  },
+  {
+   "designator": "C21",
+   "primitiveId": "2f07fe9e40ae43f7",
+   "x": 13897.64,
+   "y": 13169.29,
+   "rotation": 90
+  },
+  {
+   "designator": "C22",
+   "primitiveId": "1d18a4dac9de4d37",
+   "x": 14803.15,
+   "y": 13169.29,
+   "rotation": 90
+  },
+  {
+   "designator": "C23",
+   "primitiveId": "c24599f5ef083727",
+   "x": 13287.4,
+   "y": 13700.79,
+   "rotation": 90
+  },
+  {
+   "designator": "C24",
+   "primitiveId": "94179a792ba921dc",
+   "x": 14744.1,
+   "y": 13700.79,
+   "rotation": 90
+  },
+  {
+   "designator": "C25",
+   "primitiveId": "ba53de5aa265fa35",
+   "x": 13582.68,
+   "y": 13169.29,
+   "rotation": 90
+  },
+  {
+   "designator": "C26",
+   "primitiveId": "b0e6f453667597a2",
+   "x": 14488.19,
+   "y": 13169.29,
+   "rotation": 90
+  },
+  {
+   "designator": "C27",
+   "primitiveId": "574c43a6e38173ce",
+   "x": 13444.88,
+   "y": 13937.01,
+   "rotation": 90
+  },
+  {
+   "designator": "C28",
+   "primitiveId": "35b66d5eaa4057af",
+   "x": 14901.57,
+   "y": 13937.01,
+   "rotation": 90
+  },
+  {
+   "designator": "C29",
+   "primitiveId": "c216ebe4501f45c5",
+   "x": 14055.12,
+   "y": 13169.29,
+   "rotation": 90
+  },
+  {
+   "designator": "C30",
+   "primitiveId": "3f3e1a1d812b9c70",
+   "x": 14960.63,
+   "y": 13169.29,
+   "rotation": 90
+  },
+  {
+   "designator": "C31",
+   "primitiveId": "81343e39a7424e5a",
+   "x": 13444.88,
+   "y": 13464.56,
+   "rotation": 90
+  },
+  {
+   "designator": "C32",
+   "primitiveId": "b61b2d3639322916",
+   "x": 14901.58,
+   "y": 13464.56,
+   "rotation": 90
+  },
+  {
+   "designator": "Y1",
+   "primitiveId": "31a91a7670b9c439",
+   "x": 13240.16,
+   "y": 13202.22,
+   "rotation": 0
+  },
+  {
+   "designator": "FB1",
+   "primitiveId": "6750f9cea6ff5fcf",
+   "x": 14251.97,
+   "y": 13110.26,
+   "rotation": 0
+  },
+  {
+   "designator": "R5",
+   "primitiveId": "8c25df9cbfd8bcd3",
+   "x": 14141.73,
+   "y": 13000.0,
+   "rotation": 0
+  },
+  {
+   "designator": "R7",
+   "primitiveId": "acd32345a32bd822",
+   "x": 14362.2,
+   "y": 13000.0,
+   "rotation": 0
+  },
+  {
+   "designator": "R6",
+   "primitiveId": "236fcd074bd92dac",
+   "x": 13870.08,
+   "y": 13015.75,
+   "rotation": 0
+  },
+  {
+   "designator": "L2",
+   "primitiveId": "cdcba5c2fdfb62bb",
+   "x": 11574.8,
+   "y": 13622.05,
+   "rotation": 0
+  },
+  {
+   "designator": "L1",
+   "primitiveId": "96083b3bb4971490",
+   "x": 11622.05,
+   "y": 14011.81,
+   "rotation": 0
+  },
+  {
+   "designator": "U2",
+   "primitiveId": "e53a5c7ad48b0a25",
+   "x": 11604.1,
+   "y": 13232.28,
+   "rotation": 0
+  },
+  {
+   "designator": "F2",
+   "primitiveId": "74456d591deb7f04",
+   "x": 12051.18,
+   "y": 13437.01,
+   "rotation": 0
+  },
+  {
+   "designator": "F1",
+   "primitiveId": "bf08c429989e1355",
+   "x": 11137.8,
+   "y": 13889.76,
+   "rotation": 0
+  },
+  {
+   "designator": "U1",
+   "primitiveId": "08985e056616e9a6",
+   "x": 11205.71,
+   "y": 13528.97,
+   "rotation": 0
+  },
+  {
+   "designator": "D2",
+   "primitiveId": "1698644e9b2ae3ea",
+   "x": 12051.18,
+   "y": 13807.09,
+   "rotation": 0
+  },
+  {
+   "designator": "D1",
+   "primitiveId": "a0ac171f6c76327e",
+   "x": 11114.17,
+   "y": 13192.92,
+   "rotation": 0
+  },
+  {
+   "designator": "C1",
+   "primitiveId": "f34002e0b096d8d4",
+   "x": 11968.5,
+   "y": 14114.17,
+   "rotation": 0
+  },
+  {
+   "designator": "C2",
+   "primitiveId": "3dad0a4d45675caa",
+   "x": 11968.5,
+   "y": 13129.92,
+   "rotation": 0
+  },
+  {
+   "designator": "C10",
+   "primitiveId": "8824f0ad9c9df8dc",
+   "x": 11259.84,
+   "y": 14169.29,
+   "rotation": 0
+  },
+  {
+   "designator": "C7",
+   "primitiveId": "24f2116effe7a722",
+   "x": 11622.05,
+   "y": 12992.13,
+   "rotation": 0
+  },
+  {
+   "designator": "C8",
+   "primitiveId": "94ab359d3268b96e",
+   "x": 12338.58,
+   "y": 13811.02,
+   "rotation": 0
+  },
+  {
+   "designator": "C11",
+   "primitiveId": "9e7c4c9fb2199944",
+   "x": 10811.02,
+   "y": 13811.02,
+   "rotation": 0
+  },
+  {
+   "designator": "C13",
+   "primitiveId": "b7ea9d0eab453012",
+   "x": 10811.02,
+   "y": 13433.07,
+   "rotation": 0
+  },
+  {
+   "designator": "C6",
+   "primitiveId": "5d1a0a9c0713c40a",
+   "x": 12271.65,
+   "y": 13988.19,
+   "rotation": 0
+  },
+  {
+   "designator": "C3",
+   "primitiveId": "4aae623b8cf874f1",
+   "x": 12362.2,
+   "y": 13622.05,
+   "rotation": 0
+  },
+  {
+   "designator": "C5",
+   "primitiveId": "0ff8710de35b9b1b",
+   "x": 10787.4,
+   "y": 13622.05,
+   "rotation": 0
+  },
+  {
+   "designator": "C4",
+   "primitiveId": "bff1321bb821861d",
+   "x": 11295.27,
+   "y": 14358.27,
+   "rotation": 0
+  },
+  {
+   "designator": "C9",
+   "primitiveId": "f62a8c76af338493",
+   "x": 11295.27,
+   "y": 12885.83,
+   "rotation": 0
+  },
+  {
+   "designator": "C14",
+   "primitiveId": "465b1751a55e9838",
+   "x": 12165.35,
+   "y": 14145.67,
+   "rotation": 0
+  },
+  {
+   "designator": "C12",
+   "primitiveId": "962c429b107c339f",
+   "x": 10984.25,
+   "y": 14145.67,
+   "rotation": 0
+  },
+  {
+   "designator": "R2",
+   "primitiveId": "0e758a142be63c7e",
+   "x": 12165.35,
+   "y": 13098.43,
+   "rotation": 0
+  },
+  {
+   "designator": "R3",
+   "primitiveId": "4927b9dc2a26ff50",
+   "x": 12023.62,
+   "y": 14271.65,
+   "rotation": 0
+  },
+  {
+   "designator": "R1",
+   "primitiveId": "0388504e79577e02",
+   "x": 12023.62,
+   "y": 12972.44,
+   "rotation": 0
+  },
+  {
+   "designator": "R4",
+   "primitiveId": "3b3066e8b200b6f2",
+   "x": 11389.76,
+   "y": 14547.24,
+   "rotation": 0
+  },
+  {
+   "designator": "U4",
+   "primitiveId": "24b95f2f72d42e9d",
+   "x": 11153.79,
+   "y": 15464.57,
+   "rotation": 0
+  },
+  {
+   "designator": "U5",
+   "primitiveId": "946de88c4dfdf7e3",
+   "x": 10882.14,
+   "y": 14503.94,
+   "rotation": 0
+  },
+  {
+   "designator": "U6",
+   "primitiveId": "1afb56e32f66d8b3",
+   "x": 11078.99,
+   "y": 12539.37,
+   "rotation": 0
+  },
+  {
+   "designator": "U7",
+   "primitiveId": "f2ae374add75e323",
+   "x": 11122.29,
+   "y": 11905.51,
+   "rotation": 0
+  },
+  {
+   "designator": "SW2",
+   "primitiveId": "1b2ac69d3d5e747f",
+   "x": 10771.5,
+   "y": 15559.06,
+   "rotation": 0
+  },
+  {
+   "designator": "SW3",
+   "primitiveId": "aac03745fa3637c9",
+   "x": 10558.9,
+   "y": 16043.31,
+   "rotation": 0
+  },
+  {
+   "designator": "SW4",
+   "primitiveId": "9b4823ff1fa9ba65",
+   "x": 10696.69,
+   "y": 12444.88,
+   "rotation": 0
+  },
+  {
+   "designator": "SW5",
+   "primitiveId": "f4b2267d28642764",
+   "x": 10740.0,
+   "y": 11811.02,
+   "rotation": 0
+  },
+  {
+   "designator": "D3",
+   "primitiveId": "9c5857d8af9fc00f",
+   "x": 11193.7,
+   "y": 15854.33,
+   "rotation": 0
+  },
+  {
+   "designator": "D4",
+   "primitiveId": "086a2aab738b5b71",
+   "x": 10922.05,
+   "y": 14893.7,
+   "rotation": 0
+  },
+  {
+   "designator": "D5",
+   "primitiveId": "e9d90e05ed415144",
+   "x": 11465.35,
+   "y": 12539.37,
+   "rotation": 0
+  },
+  {
+   "designator": "D6",
+   "primitiveId": "a7e0b32e572c5360",
+   "x": 11162.2,
+   "y": 11515.75,
+   "rotation": 0
+  },
+  {
+   "designator": "C36",
+   "primitiveId": "d64cf9c11ec63201",
+   "x": 11196.85,
+   "y": 15074.8,
+   "rotation": 0
+  },
+  {
+   "designator": "C44",
+   "primitiveId": "ae1d652476d534a8",
+   "x": 10937.01,
+   "y": 12909.45,
+   "rotation": 0
+  },
+  {
+   "designator": "C48",
+   "primitiveId": "37e6b73ccc0da301",
+   "x": 10811.02,
+   "y": 11496.06,
+   "rotation": 0
+  },
+  {
+   "designator": "C40",
+   "primitiveId": "27e7ed975fd75016",
+   "x": 10740.16,
+   "y": 14133.86,
+   "rotation": 0
+  },
+  {
+   "designator": "C38",
+   "primitiveId": "7296103f86037715",
+   "x": 11354.33,
+   "y": 14688.98,
+   "rotation": 0
+  },
+  {
+   "designator": "C42",
+   "primitiveId": "b30847e44f3dcfd3",
+   "x": 10614.17,
+   "y": 12968.5,
+   "rotation": 0
+  },
+  {
+   "designator": "C46",
+   "primitiveId": "f1f1bb5349a9b00e",
+   "x": 10496.06,
+   "y": 12000.0,
+   "rotation": 0
+  },
+  {
+   "designator": "C34",
+   "primitiveId": "3a3a0600a85efe82",
+   "x": 11625.98,
+   "y": 15279.53,
+   "rotation": 0
+  },
+  {
+   "designator": "R8",
+   "primitiveId": "6517c449532bb205",
+   "x": 10842.52,
+   "y": 15874.02,
+   "rotation": 0
+  },
+  {
+   "designator": "R12",
+   "primitiveId": "f94151d9a76bdd12",
+   "x": 10842.52,
+   "y": 15055.12,
+   "rotation": 0
+  },
+  {
+   "designator": "R13",
+   "primitiveId": "75937ed12adf0983",
+   "x": 10570.87,
+   "y": 14913.39,
+   "rotation": 0
+  },
+  {
+   "designator": "R14",
+   "primitiveId": "00997f4188e1882d",
+   "x": 11255.91,
+   "y": 14850.39,
+   "rotation": 0
+  },
+  {
+   "designator": "R18",
+   "primitiveId": "4a226f5e0f0bcab7",
+   "x": 11704.72,
+   "y": 12539.37,
+   "rotation": 0
+  },
+  {
+   "designator": "R19",
+   "primitiveId": "4cc7ad8f9f0144fc",
+   "x": 10795.28,
+   "y": 13275.59,
+   "rotation": 0
+  },
+  {
+   "designator": "R22",
+   "primitiveId": "e4a9adef640f0be5",
+   "x": 11665.35,
+   "y": 12015.75,
+   "rotation": 0
+  },
+  {
+   "designator": "R9",
+   "primitiveId": "c72f6337a0f4f4fd",
+   "x": 10712.6,
+   "y": 15196.85,
+   "rotation": 0
+  },
+  {
+   "designator": "R17",
+   "primitiveId": "a4fe7d396d3958a6",
+   "x": 10562.99,
+   "y": 13956.69,
+   "rotation": 0
+  },
+  {
+   "designator": "R23",
+   "primitiveId": "58785dd1dad58102",
+   "x": 10496.06,
+   "y": 11811.02,
+   "rotation": 0
+  },
+  {
+   "designator": "R24",
+   "primitiveId": "4e270d1dbeeb5a49",
+   "x": 11346.46,
+   "y": 11318.9,
+   "rotation": 0
+  },
+  {
+   "designator": "R27",
+   "primitiveId": "f4cef50bf44f577e",
+   "x": 10976.38,
+   "y": 11291.34,
+   "rotation": 0
+  },
+  {
+   "designator": "C33",
+   "primitiveId": "ab14458894e53976",
+   "x": 11374.01,
+   "y": 15787.4,
+   "rotation": 0
+  },
+  {
+   "designator": "C37",
+   "primitiveId": "b4431d05a9220cac",
+   "x": 11480.31,
+   "y": 14318.9,
+   "rotation": 0
+  },
+  {
+   "designator": "C41",
+   "primitiveId": "640b52e469197bbb",
+   "x": 11122.05,
+   "y": 13047.24,
+   "rotation": 0
+  },
+  {
+   "designator": "C45",
+   "primitiveId": "81c50dbfbdc6b1b4",
+   "x": 11342.52,
+   "y": 11582.68,
+   "rotation": 0
+  },
+  {
+   "designator": "C39",
+   "primitiveId": "6eba29653944cf4f",
+   "x": 10181.1,
+   "y": 14870.08,
+   "rotation": 0
+  },
+  {
+   "designator": "C43",
+   "primitiveId": "b29f1c1454e7e980",
+   "x": 12019.68,
+   "y": 12539.37,
+   "rotation": 0
+  },
+  {
+   "designator": "C47",
+   "primitiveId": "88d74491aa5485b0",
+   "x": 11346.45,
+   "y": 11448.82,
+   "rotation": 0
+  },
+  {
+   "designator": "C35",
+   "primitiveId": "be0d44df38a4a46f",
+   "x": 11669.29,
+   "y": 15818.9,
+   "rotation": 0
+  },
+  {
+   "designator": "R15",
+   "primitiveId": "bdd70a0932052811",
+   "x": 10287.4,
+   "y": 13980.31,
+   "rotation": 0
+  },
+  {
+   "designator": "R16",
+   "primitiveId": "0fa52f62738f69b9",
+   "x": 11803.15,
+   "y": 14318.9,
+   "rotation": 0
+  },
+  {
+   "designator": "R20",
+   "primitiveId": "ec82cca7a7678825",
+   "x": 10933.07,
+   "y": 13031.5,
+   "rotation": 0
+  },
+  {
+   "designator": "R21",
+   "primitiveId": "f068e6310024a916",
+   "x": 10287.4,
+   "y": 13062.99,
+   "rotation": 0
+  },
+  {
+   "designator": "R25",
+   "primitiveId": "caf7d0722a35df1f",
+   "x": 11165.35,
+   "y": 11275.59,
+   "rotation": 0
+  },
+  {
+   "designator": "R26",
+   "primitiveId": "b0bd05dd89d180b7",
+   "x": 10838.58,
+   "y": 11169.29,
+   "rotation": 0
+  },
+  {
+   "designator": "R10",
+   "primitiveId": "0130a0c08a4d0545",
+   "x": 11007.87,
+   "y": 16078.74,
+   "rotation": 0
+  },
+  {
+   "designator": "R11",
+   "primitiveId": "c6ab00b1f573ae56",
+   "x": 10834.65,
+   "y": 16011.81,
+   "rotation": 0
+  },
+  {
+   "designator": "J29",
+   "primitiveId": "949a297819af55ad",
+   "x": 16312.01,
+   "y": 13781.52,
+   "rotation": 0
+  },
+  {
+   "designator": "LS1",
+   "primitiveId": "795cd331a5314fa8",
+   "x": 16141.74,
+   "y": 13228.35,
+   "rotation": 0
+  },
+  {
+   "designator": "U42",
+   "primitiveId": "e80716c57e5d5e70",
+   "x": 15515.4,
+   "y": 13700.79,
+   "rotation": 0
+  },
+  {
+   "designator": "J28",
+   "primitiveId": "6c80a7a2fb0fa3d2",
+   "x": 15407.48,
+   "y": 13198.84,
+   "rotation": 0
+  },
+  {
+   "designator": "U41",
+   "primitiveId": "9b49d9cad1d4259f",
+   "x": 15438.14,
+   "y": 14173.23,
+   "rotation": 0
+  },
+  {
+   "designator": "U43",
+   "primitiveId": "8d1603468ed26c99",
+   "x": 15905.51,
+   "y": 14196.85,
+   "rotation": 0
+  },
+  {
+   "designator": "J30",
+   "primitiveId": "15f3d71c71bf349d",
+   "x": 16507.87,
+   "y": 14158.63,
+   "rotation": 0
+  },
+  {
+   "designator": "D52",
+   "primitiveId": "7377b069cb80d9b4",
+   "x": 16618.11,
+   "y": 13413.39,
+   "rotation": 0
+  },
+  {
+   "designator": "U44",
+   "primitiveId": "21eaf9a6e33e7f40",
+   "x": 16149.61,
+   "y": 14264.33,
+   "rotation": 0
+  },
+  {
+   "designator": "Q13",
+   "primitiveId": "f3decce66054cc3c",
+   "x": 15756.65,
+   "y": 13328.74,
+   "rotation": 0
+  },
+  {
+   "designator": "LED14",
+   "primitiveId": "19ba9aadfec9d63d",
+   "x": 15752.55,
+   "y": 13070.87,
+   "rotation": 0
+  },
+  {
+   "designator": "D51",
+   "primitiveId": "bc10cbd41a4537f6",
+   "x": 14814.96,
+   "y": 12940.95,
+   "rotation": 0
+  },
+  {
+   "designator": "C90",
+   "primitiveId": "d88103de84f69190",
+   "x": 15669.29,
+   "y": 14094.49,
+   "rotation": 0
+  },
+  {
+   "designator": "C91",
+   "primitiveId": "50ba988ffa7be4ae",
+   "x": 15204.72,
+   "y": 14110.23,
+   "rotation": 0
+  },
+  {
+   "designator": "C92",
+   "primitiveId": "f56e98ed2fd98483",
+   "x": 15074.8,
+   "y": 13968.5,
+   "rotation": 0
+  },
+  {
+   "designator": "C93",
+   "primitiveId": "66d50979bb155771",
+   "x": 16141.73,
+   "y": 14094.49,
+   "rotation": 0
+  },
+  {
+   "designator": "LED13",
+   "primitiveId": "c0fa1ca5203b96b2",
+   "x": 15797.23,
+   "y": 12562.78,
+   "rotation": 0
+  },
+  {
+   "designator": "LED15",
+   "primitiveId": "da524817bf263920",
+   "x": 16535.43,
+   "y": 13070.87,
+   "rotation": 0
+  },
+  {
+   "designator": "R132",
+   "primitiveId": "7829bf5c9f13d982",
+   "x": 15074.8,
+   "y": 13433.07,
+   "rotation": 0
+  },
+  {
+   "designator": "R134",
+   "primitiveId": "6407d0488dcab0c9",
+   "x": 15433.07,
+   "y": 12523.62,
+   "rotation": 0
+  },
+  {
+   "designator": "R135",
+   "primitiveId": "343473d805ed0622",
+   "x": 16031.5,
+   "y": 12562.99,
+   "rotation": 0
+  },
+  {
+   "designator": "R136",
+   "primitiveId": "517354dcb6b50a6e",
+   "x": 16570.87,
+   "y": 13251.97,
+   "rotation": 0
+  },
+  {
+   "designator": "R137",
+   "primitiveId": "c54b0de5c3fb0000",
+   "x": 16519.69,
+   "y": 12881.89,
+   "rotation": 0
+  },
+  {
+   "designator": "R138",
+   "primitiveId": "cd2783e208a0cb9d",
+   "x": 16771.65,
+   "y": 13228.35,
+   "rotation": 0
+  },
+  {
+   "designator": "R130",
+   "primitiveId": "7fe01ba42fa6454b",
+   "x": 15688.98,
+   "y": 14279.53,
+   "rotation": 0
+  },
+  {
+   "designator": "R131",
+   "primitiveId": "4ab7c772a79f59b1",
+   "x": 15196.85,
+   "y": 14248.03,
+   "rotation": 0
+  },
+  {
+   "designator": "R133",
+   "primitiveId": "5d266e0105c5addf",
+   "x": 16503.94,
+   "y": 14448.82,
+   "rotation": 0
+  }
+ ]
+}

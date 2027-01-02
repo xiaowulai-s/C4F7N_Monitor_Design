@@ -1,0 +1,5710 @@
+{
+ "pages": [
+  "01_Power",
+  "02_MCU_Core",
+  "03_RS485_x4",
+  "04_Ethernet_DNP",
+  "05_DI_1_16",
+  "06_DI_17_32",
+  "07_DO_1_6",
+  "08_DO_7_12",
+  "09_MEM_RTC_WDG",
+  "10_TTS_North_IO"
+ ],
+ "components": [
+  {
+   "designator": "J1",
+   "partKey": "CONN_2P",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RAW",
+    "2": "GND"
+   },
+   "group": "PWR_IN"
+  },
+  {
+   "designator": "F1",
+   "partKey": "PPTC",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RAW",
+    "2": "+24V_FUSED"
+   },
+   "group": "PWR_IN"
+  },
+  {
+   "designator": "D1",
+   "partKey": "D_SS34",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "+24V_FUSED",
+    "K": "VIN_24V_PROT"
+   },
+   "group": "PWR_IN"
+  },
+  {
+   "designator": "D2",
+   "partKey": "TVS_33V",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "C": "VIN_24V_PROT",
+    "A": "GND"
+   },
+   "group": "PWR_IN"
+  },
+  {
+   "designator": "L1",
+   "partKey": "IND_10U",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_24V_PROT",
+    "2": "VIN_DCDC"
+   },
+   "group": "PWR_IN"
+  },
+  {
+   "designator": "C1",
+   "partKey": "C_4U7_50V",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_24V_PROT",
+    "2": "GND"
+   },
+   "group": "PWR_IN"
+  },
+  {
+   "designator": "C2",
+   "partKey": "C_4U7_50V",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_DCDC",
+    "2": "GND"
+   },
+   "group": "PWR_IN"
+  },
+  {
+   "designator": "C3",
+   "partKey": "C_100N",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_DCDC",
+    "2": "GND"
+   },
+   "group": "PWR_IN"
+  },
+  {
+   "designator": "U1",
+   "partKey": "DCDC",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "BOOT": "BOOT_24_5",
+    "VIN": "VIN_DCDC",
+    "EN": "VIN_DCDC",
+    "RT/CLK": "RT_CLK_5V",
+    "FB": "FB_5V",
+    "COMP": "COMP_5V",
+    "GND": "GND",
+    "SW": "SW_24_5",
+    "EP": "GND"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "C4",
+   "partKey": "C_100N",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "BOOT_24_5",
+    "2": "SW_24_5"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "R1",
+   "partKey": "R_200K",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RT_CLK_5V",
+    "2": "GND"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "R2",
+   "partKey": "R_20K",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "COMP_5V",
+    "2": "COMP_C_5V"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "C5",
+   "partKey": "C_3N3",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "COMP_C_5V",
+    "2": "GND"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "R3",
+   "partKey": "R_53K6",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+5V_SYS",
+    "2": "FB_5V"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "R4",
+   "partKey": "R_10K2",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "FB_5V",
+    "2": "GND"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "L2",
+   "partKey": "IND_10U",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "SW_24_5",
+    "2": "+5V_SYS"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "C6",
+   "partKey": "C_4U7_50V",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_DCDC",
+    "2": "GND"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "C7",
+   "partKey": "C_22U_0805",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+5V_SYS",
+    "2": "GND"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "C8",
+   "partKey": "C_22U_0805",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+5V_SYS",
+    "2": "GND"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "C9",
+   "partKey": "C_100N",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+5V_SYS",
+    "2": "GND"
+   },
+   "group": "BUCK_5V"
+  },
+  {
+   "designator": "F2",
+   "partKey": "PPTC",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_24V_PROT",
+    "2": "+24V_RELAY"
+   },
+   "group": "PWR_RELAY"
+  },
+  {
+   "designator": "C10",
+   "partKey": "C_4U7_50V",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "GND"
+   },
+   "group": "PWR_RELAY"
+  },
+  {
+   "designator": "U2",
+   "partKey": "LDO",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "3": "+5V_SYS",
+    "1": "GND",
+    "2": "+3V3",
+    "4": "+3V3"
+   },
+   "group": "LDO_3V3"
+  },
+  {
+   "designator": "C11",
+   "partKey": "C_10U_0805",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+5V_SYS",
+    "2": "GND"
+   },
+   "group": "LDO_3V3"
+  },
+  {
+   "designator": "C12",
+   "partKey": "C_100N",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+5V_SYS",
+    "2": "GND"
+   },
+   "group": "LDO_3V3"
+  },
+  {
+   "designator": "C13",
+   "partKey": "C_22U_0805",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "LDO_3V3"
+  },
+  {
+   "designator": "C14",
+   "partKey": "C_100N",
+   "page": "01_Power",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "LDO_3V3"
+  },
+  {
+   "designator": "U3",
+   "partKey": "MCU",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "VDD": "+3V3",
+    "VSS": "GND",
+    "PDR_ON": "+3V3",
+    "VSSA": "GND",
+    "VDDA": "VDDA_3V3",
+    "VREF+": "VDDA_3V3",
+    "VBAT": "VBAT",
+    "VCAP_1": "VCAP1",
+    "VCAP_2": "VCAP2",
+    "NRST": "NRST",
+    "BOOT0": "BOOT0",
+    "PH0": "OSC_IN_8M",
+    "PH1": "OSC_OUT_8M",
+    "PC12": "UART5_TX",
+    "PD2": "UART5_RX",
+    "PC6": "USART6_TX",
+    "PC7": "USART6_RX",
+    "PC8": "TTS_BUSY",
+    "PB13": "SPI2_SCK",
+    "PB14": "SPI2_MISO",
+    "PB15": "SPI2_MOSI",
+    "PG7": "FLASH_CS",
+    "PB8": "I2C1_SCL",
+    "PB9": "I2C1_SDA",
+    "PB12": "WDT_WDI",
+    "PF11": "LED_RUN",
+    "PF12": "LED_FAULT",
+    "PF13": "LED_COMM",
+    "PF14": "BUZZER_DRV",
+    "PA9": "USART1_TX",
+    "PA10": "USART1_RX",
+    "PA8": "USART1_DE",
+    "PD5": "USART2_TX",
+    "PD6": "USART2_RX",
+    "PD4": "USART2_DE",
+    "PB10": "USART3_TX",
+    "PB11": "USART3_RX",
+    "PD11": "USART3_DE",
+    "PC10": "UART4_TX",
+    "PC11": "UART4_RX",
+    "PD12": "UART4_DE",
+    "PE0": "DI1_MCU",
+    "PE1": "DI2_MCU",
+    "PE4": "DI3_MCU",
+    "PE5": "DI4_MCU",
+    "PE6": "DI5_MCU",
+    "PE7": "DI6_MCU",
+    "PE8": "DI7_MCU",
+    "PE9": "DI8_MCU",
+    "PE10": "DI9_MCU",
+    "PE11": "DI10_MCU",
+    "PE12": "DI11_MCU",
+    "PE13": "DI12_MCU",
+    "PE14": "DI13_MCU",
+    "PE15": "DI14_MCU",
+    "PB5": "DI15_MCU",
+    "PD3": "DI16_MCU",
+    "PE2": "DI17_MCU",
+    "PB7": "DI18_MCU",
+    "PD0": "DI19_MCU",
+    "PD1": "DI20_MCU",
+    "PD8": "DI21_MCU",
+    "PD9": "DI22_MCU",
+    "PD10": "DI23_MCU",
+    "PD13": "DI24_MCU",
+    "PD14": "DI25_MCU",
+    "PD15": "DI26_MCU",
+    "PF0": "DI27_MCU",
+    "PF1": "DI28_MCU",
+    "PF2": "DI29_MCU",
+    "PF3": "DI30_MCU",
+    "PF4": "DI31_MCU",
+    "PF5": "DI32_MCU",
+    "PF6": "DO1_MCU",
+    "PF7": "DO2_MCU",
+    "PF8": "DO3_MCU",
+    "PG0": "DO4_MCU",
+    "PG1": "DO5_MCU",
+    "PG2": "DO6_MCU",
+    "PG3": "DO7_MCU",
+    "PG4": "DO8_MCU",
+    "PG5": "DO9_MCU",
+    "PG6": "DO10_MCU",
+    "PB0": "DO11_MCU",
+    "PB1": "DO12_MCU",
+    "PA13": "SWDIO",
+    "PA14": "SWCLK",
+    "PB2": "BOOT1_PB2"
+   },
+   "group": "MCU_CORE"
+  },
+  {
+   "designator": "C15",
+   "partKey": "C_2U2",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VCAP1",
+    "2": "GND"
+   },
+   "group": "MCU_CORE"
+  },
+  {
+   "designator": "C16",
+   "partKey": "C_2U2",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VCAP2",
+    "2": "GND"
+   },
+   "group": "MCU_CORE"
+  },
+  {
+   "designator": "C17",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "MCU_DECAP"
+  },
+  {
+   "designator": "C18",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "MCU_DECAP"
+  },
+  {
+   "designator": "C19",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "MCU_DECAP"
+  },
+  {
+   "designator": "C20",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "MCU_DECAP"
+  },
+  {
+   "designator": "C21",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "MCU_DECAP"
+  },
+  {
+   "designator": "C22",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "MCU_DECAP"
+  },
+  {
+   "designator": "C23",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "MCU_DECAP"
+  },
+  {
+   "designator": "C24",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "MCU_DECAP"
+  },
+  {
+   "designator": "C25",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "MCU_DECAP"
+  },
+  {
+   "designator": "C26",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "MCU_DECAP"
+  },
+  {
+   "designator": "C27",
+   "partKey": "C_1U_0805",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "MCU_DECAP"
+  },
+  {
+   "designator": "FB1",
+   "partKey": "BEAD",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "VDDA_3V3"
+   },
+   "group": "MCU_VDDA"
+  },
+  {
+   "designator": "C28",
+   "partKey": "C_1U_0805",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VDDA_3V3",
+    "2": "GND"
+   },
+   "group": "MCU_VDDA"
+  },
+  {
+   "designator": "C29",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VDDA_3V3",
+    "2": "GND"
+   },
+   "group": "MCU_VDDA"
+  },
+  {
+   "designator": "R5",
+   "partKey": "R_10K",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "NRST"
+   },
+   "group": "MCU_RST"
+  },
+  {
+   "designator": "C30",
+   "partKey": "C_100N",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "NRST",
+    "2": "GND"
+   },
+   "group": "MCU_RST"
+  },
+  {
+   "designator": "SW1",
+   "partKey": "SW_TACT",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "NRST",
+    "2": "GND"
+   },
+   "group": "MCU_RST"
+  },
+  {
+   "designator": "R6",
+   "partKey": "R_10K",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "BOOT0",
+    "2": "GND"
+   },
+   "group": "MCU_BOOT"
+  },
+  {
+   "designator": "R7",
+   "partKey": "R_10K",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "BOOT1_PB2",
+    "2": "GND"
+   },
+   "group": "MCU_BOOT"
+  },
+  {
+   "designator": "Y1",
+   "partKey": "XTAL_8M",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "OSC_IN_8M",
+    "2": "OSC_OUT_8M"
+   },
+   "group": "MCU_XTAL"
+  },
+  {
+   "designator": "C31",
+   "partKey": "C_18P",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "OSC_IN_8M",
+    "2": "GND"
+   },
+   "group": "MCU_XTAL"
+  },
+  {
+   "designator": "C32",
+   "partKey": "C_18P",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "OSC_OUT_8M",
+    "2": "GND"
+   },
+   "group": "MCU_XTAL"
+  },
+  {
+   "designator": "J2",
+   "partKey": "HDR_5P",
+   "page": "02_MCU_Core",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "SWDIO",
+    "3": "SWCLK",
+    "4": "NRST",
+    "5": "GND"
+   },
+   "group": "MCU_SWD"
+  },
+  {
+   "designator": "U4",
+   "partKey": "RS485",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "2": "+3V3",
+    "8": "+3V3",
+    "1": "GND",
+    "3": "GND",
+    "9": "GND",
+    "10": "GND",
+    "4": "USART1_RX",
+    "7": "USART1_TX",
+    "5": "USART1_DE",
+    "6": "USART1_DE",
+    "11": "GND_ISO_1",
+    "14": "GND_ISO_1",
+    "16": "GND_ISO_1",
+    "20": "GND_ISO_1",
+    "12": "VISO_1",
+    "19": "VISO_1",
+    "13": "RS1_A_INT",
+    "18": "RS1_A_INT",
+    "15": "RS1_B_INT",
+    "17": "RS1_B_INT"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "C33",
+   "partKey": "C_100N",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "C34",
+   "partKey": "C_10U_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "C35",
+   "partKey": "C_100N",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_1",
+    "2": "GND_ISO_1"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "C36",
+   "partKey": "C_10U_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_1",
+    "2": "GND_ISO_1"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "R8",
+   "partKey": "R_10R_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS1_A_INT",
+    "2": "RS485_1_A"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "R9",
+   "partKey": "R_10R_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS1_B_INT",
+    "2": "RS485_1_B"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "R10",
+   "partKey": "R_680R",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_1",
+    "2": "RS485_1_A"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "R11",
+   "partKey": "R_680R",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_1_B",
+    "2": "GND_ISO_1"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "D3",
+   "partKey": "TVS_485",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_1_A",
+    "2": "RS485_1_B",
+    "3": "GND_ISO_1"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "R12",
+   "partKey": "R_120",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_1_A",
+    "2": "TERM_SW_1"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "SW2",
+   "partKey": "SW_DIP1",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "TERM_SW_1",
+    "2": "RS485_1_B"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "J3",
+   "partKey": "CONN_3P",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_1_A",
+    "2": "RS485_1_B",
+    "3": "GND_ISO_1"
+   },
+   "group": "RS485_CH1"
+  },
+  {
+   "designator": "U5",
+   "partKey": "RS485",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "2": "+3V3",
+    "8": "+3V3",
+    "1": "GND",
+    "3": "GND",
+    "9": "GND",
+    "10": "GND",
+    "4": "USART2_RX",
+    "7": "USART2_TX",
+    "5": "USART2_DE",
+    "6": "USART2_DE",
+    "11": "GND_ISO_2",
+    "14": "GND_ISO_2",
+    "16": "GND_ISO_2",
+    "20": "GND_ISO_2",
+    "12": "VISO_2",
+    "19": "VISO_2",
+    "13": "RS2_A_INT",
+    "18": "RS2_A_INT",
+    "15": "RS2_B_INT",
+    "17": "RS2_B_INT"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "C37",
+   "partKey": "C_100N",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "C38",
+   "partKey": "C_10U_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "C39",
+   "partKey": "C_100N",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_2",
+    "2": "GND_ISO_2"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "C40",
+   "partKey": "C_10U_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_2",
+    "2": "GND_ISO_2"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "R13",
+   "partKey": "R_10R_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS2_A_INT",
+    "2": "RS485_2_A"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "R14",
+   "partKey": "R_10R_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS2_B_INT",
+    "2": "RS485_2_B"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "R15",
+   "partKey": "R_680R",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_2",
+    "2": "RS485_2_A"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "R16",
+   "partKey": "R_680R",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_2_B",
+    "2": "GND_ISO_2"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "D4",
+   "partKey": "TVS_485",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_2_A",
+    "2": "RS485_2_B",
+    "3": "GND_ISO_2"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "R17",
+   "partKey": "R_120",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_2_A",
+    "2": "TERM_SW_2"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "SW3",
+   "partKey": "SW_DIP1",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "TERM_SW_2",
+    "2": "RS485_2_B"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "J4",
+   "partKey": "CONN_3P",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_2_A",
+    "2": "RS485_2_B",
+    "3": "GND_ISO_2"
+   },
+   "group": "RS485_CH2"
+  },
+  {
+   "designator": "U6",
+   "partKey": "RS485",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "2": "+3V3",
+    "8": "+3V3",
+    "1": "GND",
+    "3": "GND",
+    "9": "GND",
+    "10": "GND",
+    "4": "USART3_RX",
+    "7": "USART3_TX",
+    "5": "USART3_DE",
+    "6": "USART3_DE",
+    "11": "GND_ISO_3",
+    "14": "GND_ISO_3",
+    "16": "GND_ISO_3",
+    "20": "GND_ISO_3",
+    "12": "VISO_3",
+    "19": "VISO_3",
+    "13": "RS3_A_INT",
+    "18": "RS3_A_INT",
+    "15": "RS3_B_INT",
+    "17": "RS3_B_INT"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "C41",
+   "partKey": "C_100N",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "C42",
+   "partKey": "C_10U_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "C43",
+   "partKey": "C_100N",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_3",
+    "2": "GND_ISO_3"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "C44",
+   "partKey": "C_10U_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_3",
+    "2": "GND_ISO_3"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "R18",
+   "partKey": "R_10R_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS3_A_INT",
+    "2": "RS485_3_A"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "R19",
+   "partKey": "R_10R_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS3_B_INT",
+    "2": "RS485_3_B"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "R20",
+   "partKey": "R_680R",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_3",
+    "2": "RS485_3_A"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "R21",
+   "partKey": "R_680R",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_3_B",
+    "2": "GND_ISO_3"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "D5",
+   "partKey": "TVS_485",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_3_A",
+    "2": "RS485_3_B",
+    "3": "GND_ISO_3"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "R22",
+   "partKey": "R_120",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_3_A",
+    "2": "TERM_SW_3"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "SW4",
+   "partKey": "SW_DIP1",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "TERM_SW_3",
+    "2": "RS485_3_B"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "J5",
+   "partKey": "CONN_3P",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_3_A",
+    "2": "RS485_3_B",
+    "3": "GND_ISO_3"
+   },
+   "group": "RS485_CH3"
+  },
+  {
+   "designator": "U7",
+   "partKey": "RS485",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "2": "+3V3",
+    "8": "+3V3",
+    "1": "GND",
+    "3": "GND",
+    "9": "GND",
+    "10": "GND",
+    "4": "UART4_RX",
+    "7": "UART4_TX",
+    "5": "UART4_DE",
+    "6": "UART4_DE",
+    "11": "GND_ISO_4",
+    "14": "GND_ISO_4",
+    "16": "GND_ISO_4",
+    "20": "GND_ISO_4",
+    "12": "VISO_4",
+    "19": "VISO_4",
+    "13": "RS4_A_INT",
+    "18": "RS4_A_INT",
+    "15": "RS4_B_INT",
+    "17": "RS4_B_INT"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "C45",
+   "partKey": "C_100N",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "C46",
+   "partKey": "C_10U_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "C47",
+   "partKey": "C_100N",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_4",
+    "2": "GND_ISO_4"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "C48",
+   "partKey": "C_10U_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_4",
+    "2": "GND_ISO_4"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "R23",
+   "partKey": "R_10R_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS4_A_INT",
+    "2": "RS485_4_A"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "R24",
+   "partKey": "R_10R_0805",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS4_B_INT",
+    "2": "RS485_4_B"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "R25",
+   "partKey": "R_680R",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VISO_4",
+    "2": "RS485_4_A"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "R26",
+   "partKey": "R_680R",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_4_B",
+    "2": "GND_ISO_4"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "D6",
+   "partKey": "TVS_485",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_4_A",
+    "2": "RS485_4_B",
+    "3": "GND_ISO_4"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "R27",
+   "partKey": "R_120",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_4_A",
+    "2": "TERM_SW_4"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "SW5",
+   "partKey": "SW_DIP1",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "TERM_SW_4",
+    "2": "RS485_4_B"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "J6",
+   "partKey": "CONN_3P",
+   "page": "03_RS485_x4",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "RS485_4_A",
+    "2": "RS485_4_B",
+    "3": "GND_ISO_4"
+   },
+   "group": "RS485_CH4"
+  },
+  {
+   "designator": "U8",
+   "partKey": "ETH_PHY",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_3V3A",
+    "19": "ETHR_3V3A",
+    "9": "ETHR_3V3",
+    "6": "ETHR_VDDCR",
+    "2": "ETHR_3V3",
+    "3": "GND",
+    "10": "GND",
+    "11": "ETHR_CRS_DV",
+    "12": "ETHR_MDIO",
+    "13": "ETHR_MDC",
+    "14": "ETHR_REFCLKO",
+    "15": "ETHR_NRST",
+    "16": "ETHR_TXEN",
+    "17": "ETHR_TXD0",
+    "18": "ETHR_TXD1",
+    "20": "ETHR_TXN",
+    "21": "ETHR_TXP",
+    "22": "ETHR_RXN",
+    "23": "ETHR_RXP",
+    "24": "ETHR_RBIAS",
+    "25": "GND",
+    "4": "ETHR_XTAL2",
+    "5": "ETHR_XTAL1",
+    "7": "GND",
+    "8": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "C49",
+   "partKey": "C_100N",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_VDDCR",
+    "2": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "C50",
+   "partKey": "C_100N",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_VDDCR",
+    "2": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "C51",
+   "partKey": "C_100N",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_3V3",
+    "2": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "C52",
+   "partKey": "C_100N",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_3V3A",
+    "2": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "C53",
+   "partKey": "C_100N",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_3V3",
+    "2": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "C54",
+   "partKey": "C_10U",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_VDDCR",
+    "2": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "R28",
+   "partKey": "R_10K",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_RBIAS",
+    "2": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "R29",
+   "partKey": "R_10K",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_3V3",
+    "2": "ETHR_NRST"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "C55",
+   "partKey": "C_100N",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_NRST",
+    "2": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "Y2",
+   "partKey": "XTAL_25M",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "OSC1": "ETHR_XTAL1",
+    "OSC2": "ETHR_XTAL2",
+    "1": "ETHR_XTAL1",
+    "3": "ETHR_XTAL2",
+    "2": "GND",
+    "4": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "C56",
+   "partKey": "C_18P",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_XTAL1",
+    "2": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "C57",
+   "partKey": "C_18P",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "1": "ETHR_XTAL2",
+    "2": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "J7",
+   "partKey": "RJ45",
+   "page": "04_Ethernet_DNP",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": true,
+   "pinMap": {
+    "TD+": "ETHR_TXP",
+    "TD-": "ETHR_TXN",
+    "RD+": "ETHR_RXP",
+    "RD-": "ETHR_RXN",
+    "SH1": "CHASSIS_GND",
+    "SH2": "CHASSIS_GND",
+    "9": "GND",
+    "10": "GND",
+    "11": "GND",
+    "12": "GND",
+    "4": "GND",
+    "5": "GND",
+    "7": "GND"
+   },
+   "group": "ETH_DNP"
+  },
+  {
+   "designator": "U9",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI1_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI1_MCU"
+   },
+   "group": "DI1"
+  },
+  {
+   "designator": "R30",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI1_IN",
+    "2": "DI1_LED"
+   },
+   "group": "DI1"
+  },
+  {
+   "designator": "D7",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI1_LED",
+    "A": "GND"
+   },
+   "group": "DI1"
+  },
+  {
+   "designator": "R31",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI1_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI1"
+  },
+  {
+   "designator": "C58",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI1_MCU",
+    "2": "GND"
+   },
+   "group": "DI1"
+  },
+  {
+   "designator": "J8",
+   "partKey": "CONN_5P",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_24V_PROT",
+    "2": "DI1_IN",
+    "3": "DI2_IN",
+    "4": "DI3_IN",
+    "5": "DI4_IN"
+   },
+   "group": "DI_TERM_1"
+  },
+  {
+   "designator": "U10",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI2_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI2_MCU"
+   },
+   "group": "DI2"
+  },
+  {
+   "designator": "R32",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI2_IN",
+    "2": "DI2_LED"
+   },
+   "group": "DI2"
+  },
+  {
+   "designator": "D8",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI2_LED",
+    "A": "GND"
+   },
+   "group": "DI2"
+  },
+  {
+   "designator": "R33",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI2_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI2"
+  },
+  {
+   "designator": "C59",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI2_MCU",
+    "2": "GND"
+   },
+   "group": "DI2"
+  },
+  {
+   "designator": "U11",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI3_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI3_MCU"
+   },
+   "group": "DI3"
+  },
+  {
+   "designator": "R34",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI3_IN",
+    "2": "DI3_LED"
+   },
+   "group": "DI3"
+  },
+  {
+   "designator": "D9",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI3_LED",
+    "A": "GND"
+   },
+   "group": "DI3"
+  },
+  {
+   "designator": "R35",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI3_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI3"
+  },
+  {
+   "designator": "C60",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI3_MCU",
+    "2": "GND"
+   },
+   "group": "DI3"
+  },
+  {
+   "designator": "U12",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI4_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI4_MCU"
+   },
+   "group": "DI4"
+  },
+  {
+   "designator": "R36",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI4_IN",
+    "2": "DI4_LED"
+   },
+   "group": "DI4"
+  },
+  {
+   "designator": "D10",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI4_LED",
+    "A": "GND"
+   },
+   "group": "DI4"
+  },
+  {
+   "designator": "R37",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI4_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI4"
+  },
+  {
+   "designator": "C61",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI4_MCU",
+    "2": "GND"
+   },
+   "group": "DI4"
+  },
+  {
+   "designator": "U13",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI5_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI5_MCU"
+   },
+   "group": "DI5"
+  },
+  {
+   "designator": "R38",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI5_IN",
+    "2": "DI5_LED"
+   },
+   "group": "DI5"
+  },
+  {
+   "designator": "D11",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI5_LED",
+    "A": "GND"
+   },
+   "group": "DI5"
+  },
+  {
+   "designator": "R39",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI5_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI5"
+  },
+  {
+   "designator": "C62",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI5_MCU",
+    "2": "GND"
+   },
+   "group": "DI5"
+  },
+  {
+   "designator": "J9",
+   "partKey": "CONN_5P",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_24V_PROT",
+    "2": "DI5_IN",
+    "3": "DI6_IN",
+    "4": "DI7_IN",
+    "5": "DI8_IN"
+   },
+   "group": "DI_TERM_5"
+  },
+  {
+   "designator": "U14",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI6_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI6_MCU"
+   },
+   "group": "DI6"
+  },
+  {
+   "designator": "R40",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI6_IN",
+    "2": "DI6_LED"
+   },
+   "group": "DI6"
+  },
+  {
+   "designator": "D12",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI6_LED",
+    "A": "GND"
+   },
+   "group": "DI6"
+  },
+  {
+   "designator": "R41",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI6_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI6"
+  },
+  {
+   "designator": "C63",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI6_MCU",
+    "2": "GND"
+   },
+   "group": "DI6"
+  },
+  {
+   "designator": "U15",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI7_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI7_MCU"
+   },
+   "group": "DI7"
+  },
+  {
+   "designator": "R42",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI7_IN",
+    "2": "DI7_LED"
+   },
+   "group": "DI7"
+  },
+  {
+   "designator": "D13",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI7_LED",
+    "A": "GND"
+   },
+   "group": "DI7"
+  },
+  {
+   "designator": "R43",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI7_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI7"
+  },
+  {
+   "designator": "C64",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI7_MCU",
+    "2": "GND"
+   },
+   "group": "DI7"
+  },
+  {
+   "designator": "U16",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI8_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI8_MCU"
+   },
+   "group": "DI8"
+  },
+  {
+   "designator": "R44",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI8_IN",
+    "2": "DI8_LED"
+   },
+   "group": "DI8"
+  },
+  {
+   "designator": "D14",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI8_LED",
+    "A": "GND"
+   },
+   "group": "DI8"
+  },
+  {
+   "designator": "R45",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI8_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI8"
+  },
+  {
+   "designator": "C65",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI8_MCU",
+    "2": "GND"
+   },
+   "group": "DI8"
+  },
+  {
+   "designator": "U17",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI9_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI9_MCU"
+   },
+   "group": "DI9"
+  },
+  {
+   "designator": "R46",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI9_IN",
+    "2": "DI9_LED"
+   },
+   "group": "DI9"
+  },
+  {
+   "designator": "D15",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI9_LED",
+    "A": "GND"
+   },
+   "group": "DI9"
+  },
+  {
+   "designator": "R47",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI9_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI9"
+  },
+  {
+   "designator": "C66",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI9_MCU",
+    "2": "GND"
+   },
+   "group": "DI9"
+  },
+  {
+   "designator": "J10",
+   "partKey": "CONN_5P",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_24V_PROT",
+    "2": "DI9_IN",
+    "3": "DI10_IN",
+    "4": "DI11_IN",
+    "5": "DI12_IN"
+   },
+   "group": "DI_TERM_9"
+  },
+  {
+   "designator": "U18",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI10_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI10_MCU"
+   },
+   "group": "DI10"
+  },
+  {
+   "designator": "R48",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI10_IN",
+    "2": "DI10_LED"
+   },
+   "group": "DI10"
+  },
+  {
+   "designator": "D16",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI10_LED",
+    "A": "GND"
+   },
+   "group": "DI10"
+  },
+  {
+   "designator": "R49",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI10_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI10"
+  },
+  {
+   "designator": "C67",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI10_MCU",
+    "2": "GND"
+   },
+   "group": "DI10"
+  },
+  {
+   "designator": "U19",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI11_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI11_MCU"
+   },
+   "group": "DI11"
+  },
+  {
+   "designator": "R50",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI11_IN",
+    "2": "DI11_LED"
+   },
+   "group": "DI11"
+  },
+  {
+   "designator": "D17",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI11_LED",
+    "A": "GND"
+   },
+   "group": "DI11"
+  },
+  {
+   "designator": "R51",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI11_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI11"
+  },
+  {
+   "designator": "C68",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI11_MCU",
+    "2": "GND"
+   },
+   "group": "DI11"
+  },
+  {
+   "designator": "U20",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI12_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI12_MCU"
+   },
+   "group": "DI12"
+  },
+  {
+   "designator": "R52",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI12_IN",
+    "2": "DI12_LED"
+   },
+   "group": "DI12"
+  },
+  {
+   "designator": "D18",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI12_LED",
+    "A": "GND"
+   },
+   "group": "DI12"
+  },
+  {
+   "designator": "R53",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI12_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI12"
+  },
+  {
+   "designator": "C69",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI12_MCU",
+    "2": "GND"
+   },
+   "group": "DI12"
+  },
+  {
+   "designator": "U21",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI13_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI13_MCU"
+   },
+   "group": "DI13"
+  },
+  {
+   "designator": "R54",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI13_IN",
+    "2": "DI13_LED"
+   },
+   "group": "DI13"
+  },
+  {
+   "designator": "D19",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI13_LED",
+    "A": "GND"
+   },
+   "group": "DI13"
+  },
+  {
+   "designator": "R55",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI13_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI13"
+  },
+  {
+   "designator": "C70",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI13_MCU",
+    "2": "GND"
+   },
+   "group": "DI13"
+  },
+  {
+   "designator": "J11",
+   "partKey": "CONN_5P",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_24V_PROT",
+    "2": "DI13_IN",
+    "3": "DI14_IN",
+    "4": "DI15_IN",
+    "5": "DI16_IN"
+   },
+   "group": "DI_TERM_13"
+  },
+  {
+   "designator": "U22",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI14_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI14_MCU"
+   },
+   "group": "DI14"
+  },
+  {
+   "designator": "R56",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI14_IN",
+    "2": "DI14_LED"
+   },
+   "group": "DI14"
+  },
+  {
+   "designator": "D20",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI14_LED",
+    "A": "GND"
+   },
+   "group": "DI14"
+  },
+  {
+   "designator": "R57",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI14_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI14"
+  },
+  {
+   "designator": "C71",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI14_MCU",
+    "2": "GND"
+   },
+   "group": "DI14"
+  },
+  {
+   "designator": "U23",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI15_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI15_MCU"
+   },
+   "group": "DI15"
+  },
+  {
+   "designator": "R58",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI15_IN",
+    "2": "DI15_LED"
+   },
+   "group": "DI15"
+  },
+  {
+   "designator": "D21",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI15_LED",
+    "A": "GND"
+   },
+   "group": "DI15"
+  },
+  {
+   "designator": "R59",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI15_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI15"
+  },
+  {
+   "designator": "C72",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI15_MCU",
+    "2": "GND"
+   },
+   "group": "DI15"
+  },
+  {
+   "designator": "U24",
+   "partKey": "OPTO",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI16_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI16_MCU"
+   },
+   "group": "DI16"
+  },
+  {
+   "designator": "R60",
+   "partKey": "R_2K2",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI16_IN",
+    "2": "DI16_LED"
+   },
+   "group": "DI16"
+  },
+  {
+   "designator": "D22",
+   "partKey": "D_1N4148",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI16_LED",
+    "A": "GND"
+   },
+   "group": "DI16"
+  },
+  {
+   "designator": "R61",
+   "partKey": "R_10K",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI16_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI16"
+  },
+  {
+   "designator": "C73",
+   "partKey": "C_1N",
+   "page": "05_DI_1_16",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI16_MCU",
+    "2": "GND"
+   },
+   "group": "DI16"
+  },
+  {
+   "designator": "U25",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI17_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI17_MCU"
+   },
+   "group": "DI17"
+  },
+  {
+   "designator": "R62",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI17_IN",
+    "2": "DI17_LED"
+   },
+   "group": "DI17"
+  },
+  {
+   "designator": "D23",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI17_LED",
+    "A": "GND"
+   },
+   "group": "DI17"
+  },
+  {
+   "designator": "R63",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI17_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI17"
+  },
+  {
+   "designator": "C74",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI17_MCU",
+    "2": "GND"
+   },
+   "group": "DI17"
+  },
+  {
+   "designator": "J12",
+   "partKey": "CONN_5P",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_24V_PROT",
+    "2": "DI17_IN",
+    "3": "DI18_IN",
+    "4": "DI19_IN",
+    "5": "DI20_IN"
+   },
+   "group": "DI_TERM_17"
+  },
+  {
+   "designator": "U26",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI18_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI18_MCU"
+   },
+   "group": "DI18"
+  },
+  {
+   "designator": "R64",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI18_IN",
+    "2": "DI18_LED"
+   },
+   "group": "DI18"
+  },
+  {
+   "designator": "D24",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI18_LED",
+    "A": "GND"
+   },
+   "group": "DI18"
+  },
+  {
+   "designator": "R65",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI18_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI18"
+  },
+  {
+   "designator": "C75",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI18_MCU",
+    "2": "GND"
+   },
+   "group": "DI18"
+  },
+  {
+   "designator": "U27",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI19_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI19_MCU"
+   },
+   "group": "DI19"
+  },
+  {
+   "designator": "R66",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI19_IN",
+    "2": "DI19_LED"
+   },
+   "group": "DI19"
+  },
+  {
+   "designator": "D25",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI19_LED",
+    "A": "GND"
+   },
+   "group": "DI19"
+  },
+  {
+   "designator": "R67",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI19_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI19"
+  },
+  {
+   "designator": "C76",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI19_MCU",
+    "2": "GND"
+   },
+   "group": "DI19"
+  },
+  {
+   "designator": "U28",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI20_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI20_MCU"
+   },
+   "group": "DI20"
+  },
+  {
+   "designator": "R68",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI20_IN",
+    "2": "DI20_LED"
+   },
+   "group": "DI20"
+  },
+  {
+   "designator": "D26",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI20_LED",
+    "A": "GND"
+   },
+   "group": "DI20"
+  },
+  {
+   "designator": "R69",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI20_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI20"
+  },
+  {
+   "designator": "C77",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI20_MCU",
+    "2": "GND"
+   },
+   "group": "DI20"
+  },
+  {
+   "designator": "U29",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI21_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI21_MCU"
+   },
+   "group": "DI21"
+  },
+  {
+   "designator": "R70",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI21_IN",
+    "2": "DI21_LED"
+   },
+   "group": "DI21"
+  },
+  {
+   "designator": "D27",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI21_LED",
+    "A": "GND"
+   },
+   "group": "DI21"
+  },
+  {
+   "designator": "R71",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI21_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI21"
+  },
+  {
+   "designator": "C78",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI21_MCU",
+    "2": "GND"
+   },
+   "group": "DI21"
+  },
+  {
+   "designator": "J13",
+   "partKey": "CONN_5P",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_24V_PROT",
+    "2": "DI21_IN",
+    "3": "DI22_IN",
+    "4": "DI23_IN",
+    "5": "DI24_IN"
+   },
+   "group": "DI_TERM_21"
+  },
+  {
+   "designator": "U30",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI22_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI22_MCU"
+   },
+   "group": "DI22"
+  },
+  {
+   "designator": "R72",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI22_IN",
+    "2": "DI22_LED"
+   },
+   "group": "DI22"
+  },
+  {
+   "designator": "D28",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI22_LED",
+    "A": "GND"
+   },
+   "group": "DI22"
+  },
+  {
+   "designator": "R73",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI22_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI22"
+  },
+  {
+   "designator": "C79",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI22_MCU",
+    "2": "GND"
+   },
+   "group": "DI22"
+  },
+  {
+   "designator": "U31",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI23_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI23_MCU"
+   },
+   "group": "DI23"
+  },
+  {
+   "designator": "R74",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI23_IN",
+    "2": "DI23_LED"
+   },
+   "group": "DI23"
+  },
+  {
+   "designator": "D29",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI23_LED",
+    "A": "GND"
+   },
+   "group": "DI23"
+  },
+  {
+   "designator": "R75",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI23_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI23"
+  },
+  {
+   "designator": "C80",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI23_MCU",
+    "2": "GND"
+   },
+   "group": "DI23"
+  },
+  {
+   "designator": "U32",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI24_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI24_MCU"
+   },
+   "group": "DI24"
+  },
+  {
+   "designator": "R76",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI24_IN",
+    "2": "DI24_LED"
+   },
+   "group": "DI24"
+  },
+  {
+   "designator": "D30",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI24_LED",
+    "A": "GND"
+   },
+   "group": "DI24"
+  },
+  {
+   "designator": "R77",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI24_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI24"
+  },
+  {
+   "designator": "C81",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI24_MCU",
+    "2": "GND"
+   },
+   "group": "DI24"
+  },
+  {
+   "designator": "U33",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI25_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI25_MCU"
+   },
+   "group": "DI25"
+  },
+  {
+   "designator": "R78",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI25_IN",
+    "2": "DI25_LED"
+   },
+   "group": "DI25"
+  },
+  {
+   "designator": "D31",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI25_LED",
+    "A": "GND"
+   },
+   "group": "DI25"
+  },
+  {
+   "designator": "R79",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI25_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI25"
+  },
+  {
+   "designator": "C82",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI25_MCU",
+    "2": "GND"
+   },
+   "group": "DI25"
+  },
+  {
+   "designator": "J14",
+   "partKey": "CONN_5P",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_24V_PROT",
+    "2": "DI25_IN",
+    "3": "DI26_IN",
+    "4": "DI27_IN",
+    "5": "DI28_IN"
+   },
+   "group": "DI_TERM_25"
+  },
+  {
+   "designator": "U34",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI26_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI26_MCU"
+   },
+   "group": "DI26"
+  },
+  {
+   "designator": "R80",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI26_IN",
+    "2": "DI26_LED"
+   },
+   "group": "DI26"
+  },
+  {
+   "designator": "D32",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI26_LED",
+    "A": "GND"
+   },
+   "group": "DI26"
+  },
+  {
+   "designator": "R81",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI26_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI26"
+  },
+  {
+   "designator": "C83",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI26_MCU",
+    "2": "GND"
+   },
+   "group": "DI26"
+  },
+  {
+   "designator": "U35",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI27_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI27_MCU"
+   },
+   "group": "DI27"
+  },
+  {
+   "designator": "R82",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI27_IN",
+    "2": "DI27_LED"
+   },
+   "group": "DI27"
+  },
+  {
+   "designator": "D33",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI27_LED",
+    "A": "GND"
+   },
+   "group": "DI27"
+  },
+  {
+   "designator": "R83",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI27_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI27"
+  },
+  {
+   "designator": "C84",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI27_MCU",
+    "2": "GND"
+   },
+   "group": "DI27"
+  },
+  {
+   "designator": "U36",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI28_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI28_MCU"
+   },
+   "group": "DI28"
+  },
+  {
+   "designator": "R84",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI28_IN",
+    "2": "DI28_LED"
+   },
+   "group": "DI28"
+  },
+  {
+   "designator": "D34",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI28_LED",
+    "A": "GND"
+   },
+   "group": "DI28"
+  },
+  {
+   "designator": "R85",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI28_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI28"
+  },
+  {
+   "designator": "C85",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI28_MCU",
+    "2": "GND"
+   },
+   "group": "DI28"
+  },
+  {
+   "designator": "U37",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI29_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI29_MCU"
+   },
+   "group": "DI29"
+  },
+  {
+   "designator": "R86",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI29_IN",
+    "2": "DI29_LED"
+   },
+   "group": "DI29"
+  },
+  {
+   "designator": "D35",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI29_LED",
+    "A": "GND"
+   },
+   "group": "DI29"
+  },
+  {
+   "designator": "R87",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI29_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI29"
+  },
+  {
+   "designator": "C86",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI29_MCU",
+    "2": "GND"
+   },
+   "group": "DI29"
+  },
+  {
+   "designator": "J15",
+   "partKey": "CONN_5P",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VIN_24V_PROT",
+    "2": "DI29_IN",
+    "3": "DI30_IN",
+    "4": "DI31_IN",
+    "5": "DI32_IN"
+   },
+   "group": "DI_TERM_29"
+  },
+  {
+   "designator": "U38",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI30_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI30_MCU"
+   },
+   "group": "DI30"
+  },
+  {
+   "designator": "R88",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI30_IN",
+    "2": "DI30_LED"
+   },
+   "group": "DI30"
+  },
+  {
+   "designator": "D36",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI30_LED",
+    "A": "GND"
+   },
+   "group": "DI30"
+  },
+  {
+   "designator": "R89",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI30_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI30"
+  },
+  {
+   "designator": "C87",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI30_MCU",
+    "2": "GND"
+   },
+   "group": "DI30"
+  },
+  {
+   "designator": "U39",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI31_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI31_MCU"
+   },
+   "group": "DI31"
+  },
+  {
+   "designator": "R90",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI31_IN",
+    "2": "DI31_LED"
+   },
+   "group": "DI31"
+  },
+  {
+   "designator": "D37",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI31_LED",
+    "A": "GND"
+   },
+   "group": "DI31"
+  },
+  {
+   "designator": "R91",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI31_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI31"
+  },
+  {
+   "designator": "C88",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI31_MCU",
+    "2": "GND"
+   },
+   "group": "DI31"
+  },
+  {
+   "designator": "U40",
+   "partKey": "OPTO",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI32_LED",
+    "2": "GND",
+    "3": "GND",
+    "4": "DI32_MCU"
+   },
+   "group": "DI32"
+  },
+  {
+   "designator": "R92",
+   "partKey": "R_2K2",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI32_IN",
+    "2": "DI32_LED"
+   },
+   "group": "DI32"
+  },
+  {
+   "designator": "D38",
+   "partKey": "D_1N4148",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "DI32_LED",
+    "A": "GND"
+   },
+   "group": "DI32"
+  },
+  {
+   "designator": "R93",
+   "partKey": "R_10K",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI32_MCU",
+    "2": "+3V3"
+   },
+   "group": "DI32"
+  },
+  {
+   "designator": "C89",
+   "partKey": "C_1N",
+   "page": "06_DI_17_32",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DI32_MCU",
+    "2": "GND"
+   },
+   "group": "DI32"
+  },
+  {
+   "designator": "R94",
+   "partKey": "R_1K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO1_MCU",
+    "2": "DO1_BASE"
+   },
+   "group": "DO1"
+  },
+  {
+   "designator": "R95",
+   "partKey": "R_10K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO1_BASE",
+    "2": "GND"
+   },
+   "group": "DO1"
+  },
+  {
+   "designator": "Q1",
+   "partKey": "Q_NPN",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO1_BASE",
+    "E": "GND",
+    "C": "DO1_COIL"
+   },
+   "group": "DO1"
+  },
+  {
+   "designator": "RL1",
+   "partKey": "RELAY_24V",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO1_COIL",
+    "2": "DO1_COM",
+    "3": "DO1_NO"
+   },
+   "group": "DO1"
+  },
+  {
+   "designator": "D39",
+   "partKey": "D_1N4007",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO1_COIL"
+   },
+   "group": "DO1"
+  },
+  {
+   "designator": "LED1",
+   "partKey": "LED_R",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO1_LED",
+    "K": "DO1_COIL"
+   },
+   "group": "DO1"
+  },
+  {
+   "designator": "R96",
+   "partKey": "R_4K7",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO1_LED"
+   },
+   "group": "DO1"
+  },
+  {
+   "designator": "J16",
+   "partKey": "CONN_2P",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO1_COM",
+    "2": "DO1_NO"
+   },
+   "group": "DO1_TERM"
+  },
+  {
+   "designator": "R97",
+   "partKey": "R_1K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO2_MCU",
+    "2": "DO2_BASE"
+   },
+   "group": "DO2"
+  },
+  {
+   "designator": "R98",
+   "partKey": "R_10K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO2_BASE",
+    "2": "GND"
+   },
+   "group": "DO2"
+  },
+  {
+   "designator": "Q2",
+   "partKey": "Q_NPN",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO2_BASE",
+    "E": "GND",
+    "C": "DO2_COIL"
+   },
+   "group": "DO2"
+  },
+  {
+   "designator": "RL2",
+   "partKey": "RELAY_24V",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO2_COIL",
+    "2": "DO2_COM",
+    "3": "DO2_NO"
+   },
+   "group": "DO2"
+  },
+  {
+   "designator": "D40",
+   "partKey": "D_1N4007",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO2_COIL"
+   },
+   "group": "DO2"
+  },
+  {
+   "designator": "LED2",
+   "partKey": "LED_R",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO2_LED",
+    "K": "DO2_COIL"
+   },
+   "group": "DO2"
+  },
+  {
+   "designator": "R99",
+   "partKey": "R_4K7",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO2_LED"
+   },
+   "group": "DO2"
+  },
+  {
+   "designator": "J17",
+   "partKey": "CONN_2P",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO2_COM",
+    "2": "DO2_NO"
+   },
+   "group": "DO2_TERM"
+  },
+  {
+   "designator": "R100",
+   "partKey": "R_1K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO3_MCU",
+    "2": "DO3_BASE"
+   },
+   "group": "DO3"
+  },
+  {
+   "designator": "R101",
+   "partKey": "R_10K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO3_BASE",
+    "2": "GND"
+   },
+   "group": "DO3"
+  },
+  {
+   "designator": "Q3",
+   "partKey": "Q_NPN",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO3_BASE",
+    "E": "GND",
+    "C": "DO3_COIL"
+   },
+   "group": "DO3"
+  },
+  {
+   "designator": "RL3",
+   "partKey": "RELAY_24V",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO3_COIL",
+    "2": "DO3_COM",
+    "3": "DO3_NO"
+   },
+   "group": "DO3"
+  },
+  {
+   "designator": "D41",
+   "partKey": "D_1N4007",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO3_COIL"
+   },
+   "group": "DO3"
+  },
+  {
+   "designator": "LED3",
+   "partKey": "LED_R",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO3_LED",
+    "K": "DO3_COIL"
+   },
+   "group": "DO3"
+  },
+  {
+   "designator": "R102",
+   "partKey": "R_4K7",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO3_LED"
+   },
+   "group": "DO3"
+  },
+  {
+   "designator": "J18",
+   "partKey": "CONN_2P",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO3_COM",
+    "2": "DO3_NO"
+   },
+   "group": "DO3_TERM"
+  },
+  {
+   "designator": "R103",
+   "partKey": "R_1K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO4_MCU",
+    "2": "DO4_BASE"
+   },
+   "group": "DO4"
+  },
+  {
+   "designator": "R104",
+   "partKey": "R_10K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO4_BASE",
+    "2": "GND"
+   },
+   "group": "DO4"
+  },
+  {
+   "designator": "Q4",
+   "partKey": "Q_NPN",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO4_BASE",
+    "E": "GND",
+    "C": "DO4_COIL"
+   },
+   "group": "DO4"
+  },
+  {
+   "designator": "RL4",
+   "partKey": "RELAY_24V",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO4_COIL",
+    "2": "DO4_COM",
+    "3": "DO4_NO"
+   },
+   "group": "DO4"
+  },
+  {
+   "designator": "D42",
+   "partKey": "D_1N4007",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO4_COIL"
+   },
+   "group": "DO4"
+  },
+  {
+   "designator": "LED4",
+   "partKey": "LED_R",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO4_LED",
+    "K": "DO4_COIL"
+   },
+   "group": "DO4"
+  },
+  {
+   "designator": "R105",
+   "partKey": "R_4K7",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO4_LED"
+   },
+   "group": "DO4"
+  },
+  {
+   "designator": "J19",
+   "partKey": "CONN_2P",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO4_COM",
+    "2": "DO4_NO"
+   },
+   "group": "DO4_TERM"
+  },
+  {
+   "designator": "R106",
+   "partKey": "R_1K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO5_MCU",
+    "2": "DO5_BASE"
+   },
+   "group": "DO5"
+  },
+  {
+   "designator": "R107",
+   "partKey": "R_10K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO5_BASE",
+    "2": "GND"
+   },
+   "group": "DO5"
+  },
+  {
+   "designator": "Q5",
+   "partKey": "Q_NPN",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO5_BASE",
+    "E": "GND",
+    "C": "DO5_COIL"
+   },
+   "group": "DO5"
+  },
+  {
+   "designator": "RL5",
+   "partKey": "RELAY_24V",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO5_COIL",
+    "2": "DO5_COM",
+    "3": "DO5_NO"
+   },
+   "group": "DO5"
+  },
+  {
+   "designator": "D43",
+   "partKey": "D_1N4007",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO5_COIL"
+   },
+   "group": "DO5"
+  },
+  {
+   "designator": "LED5",
+   "partKey": "LED_R",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO5_LED",
+    "K": "DO5_COIL"
+   },
+   "group": "DO5"
+  },
+  {
+   "designator": "R108",
+   "partKey": "R_4K7",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO5_LED"
+   },
+   "group": "DO5"
+  },
+  {
+   "designator": "J20",
+   "partKey": "CONN_2P",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO5_COM",
+    "2": "DO5_NO"
+   },
+   "group": "DO5_TERM"
+  },
+  {
+   "designator": "R109",
+   "partKey": "R_1K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO6_MCU",
+    "2": "DO6_BASE"
+   },
+   "group": "DO6"
+  },
+  {
+   "designator": "R110",
+   "partKey": "R_10K",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO6_BASE",
+    "2": "GND"
+   },
+   "group": "DO6"
+  },
+  {
+   "designator": "Q6",
+   "partKey": "Q_NPN",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO6_BASE",
+    "E": "GND",
+    "C": "DO6_COIL"
+   },
+   "group": "DO6"
+  },
+  {
+   "designator": "RL6",
+   "partKey": "RELAY_24V",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO6_COIL",
+    "2": "DO6_COM",
+    "3": "DO6_NO"
+   },
+   "group": "DO6"
+  },
+  {
+   "designator": "D44",
+   "partKey": "D_1N4007",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO6_COIL"
+   },
+   "group": "DO6"
+  },
+  {
+   "designator": "LED6",
+   "partKey": "LED_R",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO6_LED",
+    "K": "DO6_COIL"
+   },
+   "group": "DO6"
+  },
+  {
+   "designator": "R111",
+   "partKey": "R_4K7",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO6_LED"
+   },
+   "group": "DO6"
+  },
+  {
+   "designator": "J21",
+   "partKey": "CONN_2P",
+   "page": "07_DO_1_6",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO6_COM",
+    "2": "DO6_NO"
+   },
+   "group": "DO6_TERM"
+  },
+  {
+   "designator": "R112",
+   "partKey": "R_1K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO7_MCU",
+    "2": "DO7_BASE"
+   },
+   "group": "DO7"
+  },
+  {
+   "designator": "R113",
+   "partKey": "R_10K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO7_BASE",
+    "2": "GND"
+   },
+   "group": "DO7"
+  },
+  {
+   "designator": "Q7",
+   "partKey": "Q_NPN",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO7_BASE",
+    "E": "GND",
+    "C": "DO7_COIL"
+   },
+   "group": "DO7"
+  },
+  {
+   "designator": "RL7",
+   "partKey": "RELAY_24V",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO7_COIL",
+    "2": "DO7_COM",
+    "3": "DO7_NO"
+   },
+   "group": "DO7"
+  },
+  {
+   "designator": "D45",
+   "partKey": "D_1N4007",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO7_COIL"
+   },
+   "group": "DO7"
+  },
+  {
+   "designator": "LED7",
+   "partKey": "LED_R",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO7_LED",
+    "K": "DO7_COIL"
+   },
+   "group": "DO7"
+  },
+  {
+   "designator": "R114",
+   "partKey": "R_4K7",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO7_LED"
+   },
+   "group": "DO7"
+  },
+  {
+   "designator": "J22",
+   "partKey": "CONN_2P",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO7_COM",
+    "2": "DO7_NO"
+   },
+   "group": "DO7_TERM"
+  },
+  {
+   "designator": "R115",
+   "partKey": "R_1K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO8_MCU",
+    "2": "DO8_BASE"
+   },
+   "group": "DO8"
+  },
+  {
+   "designator": "R116",
+   "partKey": "R_10K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO8_BASE",
+    "2": "GND"
+   },
+   "group": "DO8"
+  },
+  {
+   "designator": "Q8",
+   "partKey": "Q_NPN",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO8_BASE",
+    "E": "GND",
+    "C": "DO8_COIL"
+   },
+   "group": "DO8"
+  },
+  {
+   "designator": "RL8",
+   "partKey": "RELAY_24V",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO8_COIL",
+    "2": "DO8_COM",
+    "3": "DO8_NO"
+   },
+   "group": "DO8"
+  },
+  {
+   "designator": "D46",
+   "partKey": "D_1N4007",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO8_COIL"
+   },
+   "group": "DO8"
+  },
+  {
+   "designator": "LED8",
+   "partKey": "LED_R",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO8_LED",
+    "K": "DO8_COIL"
+   },
+   "group": "DO8"
+  },
+  {
+   "designator": "R117",
+   "partKey": "R_4K7",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO8_LED"
+   },
+   "group": "DO8"
+  },
+  {
+   "designator": "J23",
+   "partKey": "CONN_2P",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO8_COM",
+    "2": "DO8_NO"
+   },
+   "group": "DO8_TERM"
+  },
+  {
+   "designator": "R118",
+   "partKey": "R_1K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO9_MCU",
+    "2": "DO9_BASE"
+   },
+   "group": "DO9"
+  },
+  {
+   "designator": "R119",
+   "partKey": "R_10K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO9_BASE",
+    "2": "GND"
+   },
+   "group": "DO9"
+  },
+  {
+   "designator": "Q9",
+   "partKey": "Q_NPN",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO9_BASE",
+    "E": "GND",
+    "C": "DO9_COIL"
+   },
+   "group": "DO9"
+  },
+  {
+   "designator": "RL9",
+   "partKey": "RELAY_24V",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO9_COIL",
+    "2": "DO9_COM",
+    "3": "DO9_NO"
+   },
+   "group": "DO9"
+  },
+  {
+   "designator": "D47",
+   "partKey": "D_1N4007",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO9_COIL"
+   },
+   "group": "DO9"
+  },
+  {
+   "designator": "LED9",
+   "partKey": "LED_R",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO9_LED",
+    "K": "DO9_COIL"
+   },
+   "group": "DO9"
+  },
+  {
+   "designator": "R120",
+   "partKey": "R_4K7",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO9_LED"
+   },
+   "group": "DO9"
+  },
+  {
+   "designator": "J24",
+   "partKey": "CONN_2P",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO9_COM",
+    "2": "DO9_NO"
+   },
+   "group": "DO9_TERM"
+  },
+  {
+   "designator": "R121",
+   "partKey": "R_1K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO10_MCU",
+    "2": "DO10_BASE"
+   },
+   "group": "DO10"
+  },
+  {
+   "designator": "R122",
+   "partKey": "R_10K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO10_BASE",
+    "2": "GND"
+   },
+   "group": "DO10"
+  },
+  {
+   "designator": "Q10",
+   "partKey": "Q_NPN",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO10_BASE",
+    "E": "GND",
+    "C": "DO10_COIL"
+   },
+   "group": "DO10"
+  },
+  {
+   "designator": "RL10",
+   "partKey": "RELAY_24V",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO10_COIL",
+    "2": "DO10_COM",
+    "3": "DO10_NO"
+   },
+   "group": "DO10"
+  },
+  {
+   "designator": "D48",
+   "partKey": "D_1N4007",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO10_COIL"
+   },
+   "group": "DO10"
+  },
+  {
+   "designator": "LED10",
+   "partKey": "LED_R",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO10_LED",
+    "K": "DO10_COIL"
+   },
+   "group": "DO10"
+  },
+  {
+   "designator": "R123",
+   "partKey": "R_4K7",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO10_LED"
+   },
+   "group": "DO10"
+  },
+  {
+   "designator": "J25",
+   "partKey": "CONN_2P",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO10_COM",
+    "2": "DO10_NO"
+   },
+   "group": "DO10_TERM"
+  },
+  {
+   "designator": "R124",
+   "partKey": "R_1K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO11_MCU",
+    "2": "DO11_BASE"
+   },
+   "group": "DO11"
+  },
+  {
+   "designator": "R125",
+   "partKey": "R_10K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO11_BASE",
+    "2": "GND"
+   },
+   "group": "DO11"
+  },
+  {
+   "designator": "Q11",
+   "partKey": "Q_NPN",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO11_BASE",
+    "E": "GND",
+    "C": "DO11_COIL"
+   },
+   "group": "DO11"
+  },
+  {
+   "designator": "RL11",
+   "partKey": "RELAY_24V",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO11_COIL",
+    "2": "DO11_COM",
+    "3": "DO11_NO"
+   },
+   "group": "DO11"
+  },
+  {
+   "designator": "D49",
+   "partKey": "D_1N4007",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO11_COIL"
+   },
+   "group": "DO11"
+  },
+  {
+   "designator": "LED11",
+   "partKey": "LED_R",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO11_LED",
+    "K": "DO11_COIL"
+   },
+   "group": "DO11"
+  },
+  {
+   "designator": "R126",
+   "partKey": "R_4K7",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO11_LED"
+   },
+   "group": "DO11"
+  },
+  {
+   "designator": "J26",
+   "partKey": "CONN_2P",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO11_COM",
+    "2": "DO11_NO"
+   },
+   "group": "DO11_TERM"
+  },
+  {
+   "designator": "R127",
+   "partKey": "R_1K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO12_MCU",
+    "2": "DO12_BASE"
+   },
+   "group": "DO12"
+  },
+  {
+   "designator": "R128",
+   "partKey": "R_10K",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO12_BASE",
+    "2": "GND"
+   },
+   "group": "DO12"
+  },
+  {
+   "designator": "Q12",
+   "partKey": "Q_NPN",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "DO12_BASE",
+    "E": "GND",
+    "C": "DO12_COIL"
+   },
+   "group": "DO12"
+  },
+  {
+   "designator": "RL12",
+   "partKey": "RELAY_24V",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "4": "DO12_COIL",
+    "2": "DO12_COM",
+    "3": "DO12_NO"
+   },
+   "group": "DO12"
+  },
+  {
+   "designator": "D50",
+   "partKey": "D_1N4007",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+24V_RELAY",
+    "A": "DO12_COIL"
+   },
+   "group": "DO12"
+  },
+  {
+   "designator": "LED12",
+   "partKey": "LED_R",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "DO12_LED",
+    "K": "DO12_COIL"
+   },
+   "group": "DO12"
+  },
+  {
+   "designator": "R129",
+   "partKey": "R_4K7",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+24V_RELAY",
+    "2": "DO12_LED"
+   },
+   "group": "DO12"
+  },
+  {
+   "designator": "J27",
+   "partKey": "CONN_2P",
+   "page": "08_DO_7_12",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "DO12_COM",
+    "2": "DO12_NO"
+   },
+   "group": "DO12_TERM"
+  },
+  {
+   "designator": "U41",
+   "partKey": "FLASH",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "FLASH_CS",
+    "2": "SPI2_MISO",
+    "3": "+3V3",
+    "4": "GND",
+    "5": "SPI2_MOSI",
+    "6": "SPI2_SCK",
+    "7": "+3V3",
+    "8": "+3V3"
+   },
+   "group": "SPI_FLASH"
+  },
+  {
+   "designator": "C90",
+   "partKey": "C_100N",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "SPI_FLASH"
+  },
+  {
+   "designator": "R130",
+   "partKey": "R_10K",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "FLASH_CS"
+   },
+   "group": "SPI_FLASH"
+  },
+  {
+   "designator": "U42",
+   "partKey": "RTC",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "16": "I2C1_SCL",
+    "15": "I2C1_SDA",
+    "14": "VBAT",
+    "13": "GND",
+    "2": "+3V3"
+   },
+   "group": "RTC_EEPROM"
+  },
+  {
+   "designator": "C91",
+   "partKey": "C_100N",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "RTC_EEPROM"
+  },
+  {
+   "designator": "U43",
+   "partKey": "EEPROM",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "GND",
+    "2": "GND",
+    "3": "GND",
+    "4": "GND",
+    "5": "I2C1_SDA",
+    "6": "I2C1_SCL",
+    "7": "GND",
+    "8": "+3V3"
+   },
+   "group": "RTC_EEPROM"
+  },
+  {
+   "designator": "C92",
+   "partKey": "C_100N",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "RTC_EEPROM"
+  },
+  {
+   "designator": "R131",
+   "partKey": "R_4K7",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "I2C1_SCL",
+    "2": "+3V3"
+   },
+   "group": "RTC_EEPROM"
+  },
+  {
+   "designator": "R132",
+   "partKey": "R_4K7",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "I2C1_SDA",
+    "2": "+3V3"
+   },
+   "group": "RTC_EEPROM"
+  },
+  {
+   "designator": "J28",
+   "partKey": "CONN_2P",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "VBAT",
+    "2": "GND"
+   },
+   "group": "VBAT_IN"
+  },
+  {
+   "designator": "D51",
+   "partKey": "D_BAT54S",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "VBAT",
+    "A": "+3V3"
+   },
+   "group": "VBAT_IN"
+  },
+  {
+   "designator": "U44",
+   "partKey": "WDT",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND",
+    "3": "WD_DELAY",
+    "4": "WDT_WDI",
+    "6": "NRST"
+   },
+   "group": "EXT_WDG"
+  },
+  {
+   "designator": "R133",
+   "partKey": "R_16K9",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "WD_DELAY",
+    "2": "GND"
+   },
+   "group": "EXT_WDG"
+  },
+  {
+   "designator": "C93",
+   "partKey": "C_100N",
+   "page": "09_MEM_RTC_WDG",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "EXT_WDG"
+  },
+  {
+   "designator": "J29",
+   "partKey": "CONN_5P",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND",
+    "3": "USART6_TX",
+    "4": "USART6_RX",
+    "5": "TTS_BUSY"
+   },
+   "group": "TTS_IF"
+  },
+  {
+   "designator": "J30",
+   "partKey": "HDR_4P",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+3V3",
+    "2": "GND",
+    "3": "UART5_TX",
+    "4": "UART5_RX"
+   },
+   "group": "NORTH_IF"
+  },
+  {
+   "designator": "LED13",
+   "partKey": "LED_G",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "LED_RUN_A",
+    "K": "GND"
+   },
+   "group": "LED_RUN"
+  },
+  {
+   "designator": "R134",
+   "partKey": "R_1K",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "LED_RUN",
+    "2": "LED_RUN_A"
+   },
+   "group": "LED_RUN"
+  },
+  {
+   "designator": "LED14",
+   "partKey": "LED_R",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "LED_FLT_A",
+    "K": "GND"
+   },
+   "group": "LED_FLT"
+  },
+  {
+   "designator": "R135",
+   "partKey": "R_1K",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "LED_FAULT",
+    "2": "LED_FLT_A"
+   },
+   "group": "LED_FLT"
+  },
+  {
+   "designator": "LED15",
+   "partKey": "LED_Y",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "A": "LED_COM_A",
+    "K": "GND"
+   },
+   "group": "LED_COM"
+  },
+  {
+   "designator": "R136",
+   "partKey": "R_1K",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "LED_COMM",
+    "2": "LED_COM_A"
+   },
+   "group": "LED_COM"
+  },
+  {
+   "designator": "R137",
+   "partKey": "R_1K",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "BUZZER_DRV",
+    "2": "BZ_BASE"
+   },
+   "group": "BUZZER_DRV"
+  },
+  {
+   "designator": "R138",
+   "partKey": "R_10K",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "BZ_BASE",
+    "2": "GND"
+   },
+   "group": "BUZZER_DRV"
+  },
+  {
+   "designator": "Q13",
+   "partKey": "Q_NPN",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "B": "BZ_BASE",
+    "E": "GND",
+    "C": "BZ_COIL_LOW"
+   },
+   "group": "BUZZER_DRV"
+  },
+  {
+   "designator": "LS1",
+   "partKey": "BUZZER",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "1": "+5V_SYS",
+    "2": "BZ_COIL_LOW"
+   },
+   "group": "BUZZER_DRV"
+  },
+  {
+   "designator": "D52",
+   "partKey": "D_1N4007",
+   "page": "10_TTS_North_IO",
+   "rotation": 0,
+   "mirror": false,
+   "dnp": false,
+   "pinMap": {
+    "K": "+5V_SYS",
+    "A": "BZ_COIL_LOW"
+   },
+   "group": "BUZZER_DRV"
+  }
+ ]
+}

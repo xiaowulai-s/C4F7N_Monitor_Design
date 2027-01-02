@@ -1,0 +1,58 @@
+{
+  "toolchain": {
+    "eda": "JLCEDA Pro (嘉立创EDA专业版) 4.1.148.7025a4ca official CLI (lceda-pro.exe)",
+    "autorouter": "Freerouting CLI v2.6.0 (autoroute DSN -> SES, score 1000.00, 0 unrouted, 0 violations in router)"
+  },
+  "schematic": {
+    "schematicName": "MainCtrl",
+    "pages": 10,
+    "componentsPlacedTotal": 410,
+    "componentsPcbBoundNonDnp": 396,
+    "componentsEthernetReserveDnp": 14,
+    "pcbBoundPinReconciliation": {
+      "assignedPinsChecked": 1071,
+      "mismatches": 0,
+      "unexpectedConnectedPins": 0,
+      "note": "100% match against EDA-exported JLCEDA netlist for all non-DNP components. (netlist_reconcile_report.json also lists 64 non-applicable entries for DNP devices excluded from PCB netlist.)"
+    },
+    "schDrc": {
+      "errorCount": 0,
+      "note": "0 error-level issues. Warnings are schematic border/layout hints (default A4 border vs large canvas), short-stub naming hints (SHOWDANGLING/SHOWFLOATING), and NC pin hints (CHECKFLOATPIN); connectivity proven by full netlist reconciliation."
+    }
+  },
+  "pcb": {
+    "pcbName": "PCB3 (Board MainCtrl)",
+    "sizeMm": [
+      240.0,
+      180.0
+    ],
+    "copperLayers": 4,
+    "stackupNote": "Top/Bottom signal + GND pours, 4 signal copper layers routed; native EDA layers 1,2,15,16",
+    "componentsInPcb": 396,
+    "placementOverlaps": 0,
+    "outsideBoardComponents": 0,
+    "copperTracks": 3687,
+    "viasImported": 683,
+    "signalTrackWidthMil": 6,
+    "signalViaOuterInnerMil": [
+      20,
+      12
+    ],
+    "mountingHoles": "4x M3 (hole 3.2mm / pad 5.6mm) GND copper vias at corners",
+    "nativeDrc": {
+      "checkResult": "passed",
+      "totalCount": 0,
+      "remainingRatlinesItems": 0
+    }
+  },
+  "manufacturingExports": {
+    "gerberZip": "manufacturing/C4F7N_MainCtrl_RevA_Gerber.zip",
+    "gerberZipValid": true,
+    "gerberZipEntries": 17,
+    "bomCsv": "manufacturing/C4F7N_MainCtrl_RevA_BOM.csv",
+    "bomXlsx": "manufacturing/C4F7N_MainCtrl_RevA_BOM.xlsx",
+    "bomTotalQuantityVerified": 396,
+    "pickAndPlaceCsv": "manufacturing/C4F7N_MainCtrl_RevA_PickAndPlace.csv",
+    "nativeProjectEpro2": "C4F7N_MainCtrl_RevA.epro2"
+  }
+}

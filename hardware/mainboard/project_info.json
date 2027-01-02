@@ -1,0 +1,50 @@
+{
+ "projectUuid": "73d89bfb8643ad076b1b524604d1898780ed2c9c671dc798d08c5a72be213986",
+ "opened": true,
+ "oldTestDeleted": false,
+ "schUuid": "766a06027264c952",
+ "schName": "MainCtrl",
+ "pages": {
+  "01_Power": {
+   "uuid": "28bd11435e9f8790",
+   "name": "01_Power"
+  },
+  "02_MCU_Core": {
+   "uuid": "3ae22f0927b39aaf",
+   "name": "02_MCU_Core"
+  },
+  "03_RS485_x4": {
+   "uuid": "7c7474b41bb43707",
+   "name": "03_RS485_x4"
+  },
+  "04_Ethernet_DNP": {
+   "uuid": "572c5afe4cb2fa9b",
+   "name": "04_Ethernet_DNP"
+  },
+  "05_DI_1_16": {
+   "uuid": "40e203cd74580ed4",
+   "name": "05_DI_1_16"
+  },
+  "06_DI_17_32": {
+   "uuid": "1035d4a06304cbd6",
+   "name": "06_DI_17_32"
+  },
+  "07_DO_1_6": {
+   "uuid": "8d3fa640d28bf4c3",
+   "name": "07_DO_1_6"
+  },
+  "08_DO_7_12": {
+   "uuid": "9c696b5bfe879239",
+   "name": "08_DO_7_12"
+  },
+  "09_MEM_RTC_WDG": {
+   "uuid": "7092f655e6e2dd59",
+   "name": "09_MEM_RTC_WDG"
+  },
+  "10_TTS_North_IO": {
+   "uuid": "24810ded3f2d3c82",
+   "name": "10_TTS_North_IO"
+  }
+ },
+ "missingPages": []
+}
