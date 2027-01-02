@@ -35,6 +35,7 @@
 | `docs/Project_Memory.md` | **项目记忆文档**：业务需求、安全底线、用户与环境硬约束、架构决策原因、历史踩坑排障（GBK、`useFile`、MicroLIB 等）、测试基线与 Backlog |
 | `docs/Development_Plan.md` | **开发计划表**：16 周基线排期（含春节停工缓冲与长交期备料策略）、M0～M8 里程碑门禁、WBS 工时与验收标准分解表、采购货期表、风险应对与 Git 协作规范（含 Mermaid 甘特图） |
 | `docs/Firmware_Completion_Audit.md` | **固件完成度审计报告**：基于源码交叉核查与实测编译测试的各模块完成度、P0/P1/P2 级缺口与缺陷（含文件行号）、测试盲区与整改工时估算 |
+| `docs/Probe_Firmware_Plan.md` | **探头端 STM32G0 固件开发方案**：STM32G071KBT6 硬件资源与引脚约束、与主控源码逐字节对齐的 Modbus 协议/状态字表、标定期间防误报缺氧/泄漏机制与吹扫保护、非阻塞标定状态机与容差保护、气压/温度补偿、双槽 EEPROM/FRAM 掉电保护、主从共测策略、主控配套小补丁清单与排期 |
 | `release/` | **已验证预编译固件**：Keil ARMCC V5.06 实测生成的 `STM32F407_C4F7N.hex`（直接烧录）、`.axf`（调试符号）、`.map` 及 `RELEASE_NOTES.md`（尺寸、SHA256 校验值） |
 | `.gitignore` | Git 忽略规则（忽略编译产物、Keil 临时文件，方便用 Git 管理源码并推送到私有仓库换机开发） |
 | `docs/Design_Specification.md` | **主设计方案文档**：《电力行业全氟异丁腈泄漏报警监控系统软硬件选型及详细设计方案》（已同步最新 MCU 型号、4PDT 继电器、滤波与快通道参数） |
