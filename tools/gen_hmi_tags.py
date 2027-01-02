@@ -30,7 +30,7 @@ for i in range(16):
     add(f"P{i+1}_Online", base + 5, "UINT16", "只读", 1, "", f"探头{i+1} 在线状态:0正常 1离线故障 2预热中 3未启用", 0, 3, tag_p)
     add(f"P{i+1}_TempX10", base + 6, "INT16", "只读", 0.1, "℃", f"探头{i+1} 温度(读值除以10显示)", -20, 70, tag_p)
 
-add("Sys_StatusWord", 0x0100, "UINT16", "只读", 1, "", "系统总状态字bit0一级报警 bit1二级报警 bit2故障 bit3预通风 bit4吹扫 bit5有人 bit6市电失电 bit8检修闭锁 bit9急停 bit10探头离线 bit11风机非自动 bit12远程排风 bit13已消音 bit14语音播放中 bit15标定到期", "", "", "全局")
+add("Sys_StatusWord", 0x0100, "UINT16", "只读", 1, "", "系统总状态字 bit0报警(L1/L2均置位) bit1二级报警 bit2综合故障 bit3预通风 bit4吹扫(含上电吹扫) bit5有人 bit6市电失电 bit8检修闭锁 bit9急停 bit10探头离线/故障 bit11风机非自动 bit12远程排风 bit13已消音 bit14语音播放中 bit15标定到期提醒 bit15标定到期", "", "", "全局")
 add("Sys_AlarmBitmap", 0x0101, "UINT16", "只读", 1, "", "报警探头位图(bit0~15对应槽1~16)", "", "", "第1页-主监控")
 add("Sys_FaultBitmap", 0x0102, "UINT16", "只读", 1, "", "故障探头位图(bit0~15对应槽1~16)", "", "", "第1页-主监控")
 add("Sys_PersonCount", 0x0103, "UINT16", "只读", 1, "人", "室内估计人数", 0, 99, "第1页-主监控")
